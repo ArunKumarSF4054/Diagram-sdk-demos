@@ -1,0 +1,1173 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.AspNetMvc.Notifications</name>
+    </assembly>
+    <members>
+        <member name="P:Syncfusion.EJ2.Notifications.Message.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Message.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Message.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Message.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Message.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Message.Content">
+            <summary>
+            Specifies the content to be displayed in the Message component. It can be a paragraph, a list, or any other HTML element.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Message.CssClass">
+            <summary>
+            Specifies the CSS class or multiple classes separated by space that can be appended to the root element of the Message component to customize the message.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Message.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Message.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Message.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Message.Severity">
+            <summary>
+            Specifies the severity of the message, which is used to define the appearance (icons and colors) of the message. The available severity messages are Normal, Success, Info, Warning, and Error.
+            </summary>
+            <value>
+            The default value is Severity.Normal
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Message.ShowCloseIcon">
+            <summary>
+            Shows or hides the close icon in the Message component. An end user can click the close icon to hide the message. The closed event is triggered when the message is closed.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Message.ShowIcon">
+            <summary>
+            Shows or hides the severity icon in the Message component. When set to true, the severity icon is displayed at the left edge of the Message component.
+            This icon will be distinctive based on the severity property.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Message.Variant">
+            <summary>
+            Specifies the variant from predefined appearance variants to display the content of the Message component. The available variants are Text, Outlined, and Filled.
+            </summary>
+            <value>
+            The default value is Variant.Text
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Message.Visible">
+            <summary>
+            Shows or hides the visibility of the Message component. When set to false, the Message component will be hidden.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Message.Closed">
+            <summary>
+            Triggers when the Message component is closed successfully.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Message.Created">
+            <summary>
+            Triggers when the Message component is created successfully.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Message.Destroyed">
+            <summary>
+            Triggers when the Message component is destroyed successfully.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Message.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Notifications.MessageBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.MessageBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.MessageBuilder.Content(System.String)">
+            <summary>
+            Specifies the content to be displayed in the Message component. It can be a paragraph, a list, or any other HTML element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.MessageBuilder.CssClass(System.String)">
+            <summary>
+            Specifies the CSS class or multiple classes separated by space that can be appended to the root element of the Message component to customize the message.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.MessageBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.MessageBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.MessageBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.MessageBuilder.Severity(Syncfusion.EJ2.Notifications.Severity)">
+            <summary>
+            Specifies the severity of the message, which is used to define the appearance (icons and colors) of the message. The available severity messages are Normal, Success, Info, Warning, and Error.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.MessageBuilder.ShowCloseIcon(System.Boolean)">
+            <summary>
+            Shows or hides the close icon in the Message component. An end user can click the close icon to hide the message. The closed event is triggered when the message is closed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.MessageBuilder.ShowIcon(System.Boolean)">
+            <summary>
+            Shows or hides the severity icon in the Message component. When set to true, the severity icon is displayed at the left edge of the Message component.
+            This icon will be distinctive based on the severity property.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.MessageBuilder.Variant(Syncfusion.EJ2.Notifications.Variant)">
+            <summary>
+            Specifies the variant from predefined appearance variants to display the content of the Message component. The available variants are Text, Outlined, and Filled.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.MessageBuilder.Visible(System.Boolean)">
+            <summary>
+            Shows or hides the visibility of the Message component. When set to false, the Message component will be hidden.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.MessageBuilder.Closed(System.String)">
+            <summary>
+            Triggers when the Message component is closed successfully.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.MessageBuilder.Created(System.String)">
+            <summary>
+            Triggers when the Message component is created successfully.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.MessageBuilder.Destroyed(System.String)">
+            <summary>
+            Triggers when the Message component is destroyed successfully.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Notifications.ProgressDirectionType">
+            <summary>
+            Specifies the direction for the Toast progressBar.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Notifications.PositionX">
+            <summary>
+            Specifies the options for positioning the Toast in X axis.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Notifications.PositionY">
+            <summary>
+            Specifies the options for positioning the Toast in Y axis.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Notifications.Severity">
+            <summary>
+            Specifies the type of severity to display the message with distinctive icons and colors.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Notifications.Severity.Error">
+            <summary>
+            The message is displayed with icons and colors to denote it as an error message.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Notifications.Severity.Info">
+            <summary>
+            The message is displayed with icons and colors to denote it as information.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Notifications.Severity.Normal">
+            <summary>
+            The message is displayed with icons and colors to denote it as a normal message.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Notifications.Severity.Success">
+            <summary>
+            The message is displayed with icons and colors to denote it as a success message.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Notifications.Severity.Warning">
+            <summary>
+            The message is displayed with icons and colors to denote it as a warning message.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Notifications.Variant">
+            <summary>
+            Specifies the predefined appearance variants for the component to display.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Notifications.Variant.Filled">
+            <summary>
+            Denotes the severity is differentiated using text color and dark background color.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Notifications.Variant.Outlined">
+            <summary>
+            Denotes the severity is differentiated using text color and border without background.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Notifications.Variant.Text">
+            <summary>
+            Denotes the severity is differentiated using text color and light background color.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Notifications.SkeletonType">
+            <summary>
+            Defines the shape of Skeleton.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Notifications.SkeletonType.Circle">
+            <summary>
+            Defines the skeleton shape as circle.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Notifications.SkeletonType.Rectangle">
+            <summary>
+            Defines the skeleton shape as rectangle.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Notifications.SkeletonType.Square">
+            <summary>
+            Defines the skeleton shape as square.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Notifications.SkeletonType.Text">
+            <summary>
+            Defines the skeleton shape as text.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Notifications.ShimmerEffect">
+            <summary>
+            Defines the animation effect of Skeleton.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Notifications.ShimmerEffect.Fade">
+            <summary>
+            Defines the animation as fade effect.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Notifications.ShimmerEffect.None">
+            <summary>
+            Defines the animation as no effect.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Notifications.ShimmerEffect.Pulse">
+            <summary>
+            Defines the animation as pulse effect.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Notifications.ShimmerEffect.Wave">
+            <summary>
+            Defines the animation as shimmer wave effect.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Skeleton.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Skeleton.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Skeleton.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Skeleton.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Skeleton.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Skeleton.CssClass">
+            <summary>
+            Defines single/multiple classes (separated by space) to be used for customization of Skeleton.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Skeleton.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Skeleton.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Skeleton.Height">
+            <summary>
+            Defines the height of the Skeleton.
+            Height is not required when shape is "Circle" and "Square".
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Skeleton.Label">
+            <summary>
+            Defines the 'aria-label' for Skeleton accessibility.
+            </summary>
+            <value>
+            The default value is "Loading..."
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Skeleton.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Skeleton.Shape">
+            <summary>
+            Defines the shape of the Skeleton.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is SkeletonType.Text
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Skeleton.ShimmerEffect">
+            <summary>
+            Defines the animation effect of the Skeleton.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is ShimmerEffect.Wave
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Skeleton.Visible">
+            <summary>
+            Defines the visibility state of Skeleton.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Skeleton.Width">
+            <summary>
+            Defines the width of the Skeleton.
+            Width will be prioritized and used as dimension when shape is "Circle" and "Square".
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="T:Syncfusion.EJ2.Notifications.SkeletonBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.SkeletonBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.SkeletonBuilder.CssClass(System.String)">
+            <summary>
+            Defines single/multiple classes (separated by space) to be used for customization of Skeleton.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.SkeletonBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.SkeletonBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.SkeletonBuilder.Height(System.String)">
+            <summary>
+            Defines the height of the Skeleton.
+            Height is not required when shape is "Circle" and "Square".
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.SkeletonBuilder.Label(System.String)">
+            <summary>
+            Defines the 'aria-label' for Skeleton accessibility.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.SkeletonBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.SkeletonBuilder.Shape(Syncfusion.EJ2.Notifications.SkeletonType)">
+            <summary>
+            Defines the shape of the Skeleton.
+            {% codeBlock src='skeleton/shape/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.SkeletonBuilder.ShimmerEffect(Syncfusion.EJ2.Notifications.ShimmerEffect)">
+            <summary>
+            Defines the animation effect of the Skeleton.
+            {% codeBlock src='skeleton/shimmerEffect/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.SkeletonBuilder.Visible(System.Boolean)">
+            <summary>
+            Defines the visibility state of Skeleton.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.SkeletonBuilder.Width(System.String)">
+            <summary>
+            Defines the width of the Skeleton.
+            Width will be prioritized and used as dimension when shape is "Circle" and "Square".
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.ToastButtonModelProp.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.ToastButtonModelProp.Click">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.ToastButtonModelProp.Model">
+            <summary>
+            Specifies the Button component model properties to render the Toast action buttons.
+            
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.ToastButtonModelProp.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.ToastButtonModelProps.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastButtonModelProps.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.ToastButtonModelProps.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.Animation">
+            <summary>
+            Specifies the animation configuration settings for showing and hiding the Toast.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.Buttons">
+            <summary>
+            Specifies the collection of Toast action `buttons` to be rendered with the given
+            Button model properties and its click action handler.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.Content">
+            <summary>
+            Specifies the content to be displayed on the Toast.
+            Accepts selectors, string values and HTML elements.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.CssClass">
+            <summary>
+            Defines single/multiple classes (separated by space) to be used for customization of Toast.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.EnableHtmlSanitizer">
+            <summary>
+            Defines whether to allow the cross-scripting site or not.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.ExtendedTimeout">
+            <summary>
+            Specifies the Toast display time duration after interacting with the Toast.
+            </summary>
+            <value>
+            The default value is 1000
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.Height">
+            <summary>
+            Specifies the height of the Toast in pixels/number/percentage. Number value is considered as pixels.
+            </summary>
+            <value>
+            The default value is "auto"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.Icon">
+            <summary>
+            Defines CSS classes to specify an icon for the Toast which is to be displayed at top left corner of the Toast.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.NewestOnTop">
+            <summary>
+            Specifies the newly created Toast message display order while multiple toast's are added to page one after another.
+            By default, newly added Toast will be added after old Toast's.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.Position">
+            <summary>
+            Specifies the position of the Toast message to be displayed within target container.
+            In the case of multiple Toast display, new Toast position will not update on dynamic change of property values
+            until the old Toast messages removed.
+            X values are: Left , Right ,Center
+            Y values are: Top , Bottom
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.ProgressDirection">
+            <summary>
+            Specifies whether to show the progress bar with left to right direction to denote the Toast message display timeout.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.ShowCloseButton">
+            <summary>
+            Specifies whether to show the close button in Toast message to close the Toast.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.ShowProgressBar">
+            <summary>
+            Specifies whether to show the progress bar to denote the Toast message display timeout.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <!-- Badly formed XML comment ignored for member "P:Syncfusion.EJ2.Notifications.Toast.Target" -->
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.Template">
+            <summary>
+            Specifies the HTML element/element ID as a string that can be displayed as a Toast.
+            The given template is taken as preference to render the Toast, even if the built-in properties such as title and content are defined.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.TimeOut">
+            <summary>
+            Specifies the Toast display time duration on the page in milliseconds.
+            - Once the time expires, Toast message will be removed.
+            - Setting 0 as a time out value displays the Toast on the page until the user closes it manually.
+            </summary>
+            <value>
+            The default value is 5000
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.Title">
+            <summary>
+            Specifies the title to be displayed on the Toast.
+            Accepts selectors, string values and HTML elements.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.Width">
+            <summary>
+            Specifies the width of the Toast in pixels/numbers/percentage. Number value is considered as pixels.
+            In mobile devices, default width is considered as `100%`.
+            </summary>
+            <value>
+            The default value is "300"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.BeforeClose">
+            <summary>
+            Triggers the event before the toast close.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.BeforeOpen">
+            <summary>
+            Triggers the event before the toast shown.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.BeforeSanitizeHtml">
+            <summary>
+            Event triggers before sanitize the value.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.Click">
+            <summary>
+            The event will be fired while clicking on the Toast.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.Close">
+            <summary>
+            Trigger the event after the Toast hides.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.Created">
+            <summary>
+            Triggers the event after the Toast gets created.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.Destroyed">
+            <summary>
+            Triggers the event after the Toast gets destroyed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.Open">
+            <summary>
+            Triggers the event after the Toast shown on the target container.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.Toast.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.ToastToastAnimations.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.ToastToastAnimations.Duration">
+            <summary>
+            Specifies the duration to animate.
+            </summary>
+            <value>
+            The default value is 600
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.ToastToastAnimations.Easing">
+            <summary>
+            Specifies the animation timing function.
+            </summary>
+            <value>
+            The default value is "ease"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.ToastToastAnimations.Effect">
+            <summary>
+            Specifies the type of animation.
+            </summary>
+            <value>
+            The default value is "FadeIn"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.ToastToastAnimations.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.ToastToastAnimations.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.ToastToastAnimationSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.ToastToastAnimationSettings.Hide">
+            <summary>
+            Specifies the animation to appear while hiding the Toast.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.ToastToastAnimationSettings.Show">
+            <summary>
+            Specifies the animation to appear while showing the Toast.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.ToastToastAnimationSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.ToastToastAnimationSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="T:Syncfusion.EJ2.Notifications.ToastBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.Animation(Syncfusion.EJ2.Notifications.ToastToastAnimationSettings)">
+            <summary>
+            Specifies the animation configuration settings for showing and hiding the Toast.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.Buttons(System.Collections.Generic.List{Syncfusion.EJ2.Notifications.ToastButtonModelProp})">
+            <summary>
+            Specifies the collection of Toast action `buttons` to be rendered with the given
+            Button model properties and its click action handler.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.Content(System.String)">
+            <summary>
+            Specifies the content to be displayed on the Toast.
+            Accepts selectors, string values and HTML elements.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.CssClass(System.String)">
+            <summary>
+            Defines single/multiple classes (separated by space) to be used for customization of Toast.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.EnableHtmlSanitizer(System.Boolean)">
+            <summary>
+            Defines whether to allow the cross-scripting site or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.ExtendedTimeout(System.Double)">
+            <summary>
+            Specifies the Toast display time duration after interacting with the Toast.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.Height(System.String)">
+            <summary>
+            Specifies the height of the Toast in pixels/number/percentage. Number value is considered as pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.Height(System.Double)">
+            <summary>
+            Specifies the height of the Toast in pixels/number/percentage. Number value is considered as pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.Icon(System.String)">
+            <summary>
+            Defines CSS classes to specify an icon for the Toast which is to be displayed at top left corner of the Toast.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.NewestOnTop(System.Boolean)">
+            <summary>
+            Specifies the newly created Toast message display order while multiple toast's are added to page one after another.
+            By default, newly added Toast will be added after old Toast's.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.Position(Syncfusion.EJ2.Notifications.ToastToastPosition)">
+            <summary>
+            Specifies the position of the Toast message to be displayed within target container.
+            In the case of multiple Toast display, new Toast position will not update on dynamic change of property values
+            until the old Toast messages removed.
+            X values are: Left , Right ,Center
+            Y values are: Top , Bottom
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.ProgressDirection(Syncfusion.EJ2.Notifications.ProgressDirectionType)">
+            <summary>
+            Specifies whether to show the progress bar with left to right direction to denote the Toast message display timeout.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.ShowCloseButton(System.Boolean)">
+            <summary>
+            Specifies whether to show the close button in Toast message to close the Toast.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.ShowProgressBar(System.Boolean)">
+            <summary>
+            Specifies whether to show the progress bar to denote the Toast message display timeout.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.Target(System.String)">
+            <summary>
+            Specifies the target container where the Toast to be displayed.
+            Based on the target, the positions such as `Left`, `Top` will be applied to the Toast.
+            The default value is null, which refers the `document.body` element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.Template(System.String)">
+            <summary>
+            Specifies the HTML element/element ID as a string that can be displayed as a Toast.
+            The given template is taken as preference to render the Toast, even if the built-in properties such as title and content are defined.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.TimeOut(System.Double)">
+            <summary>
+            Specifies the Toast display time duration on the page in milliseconds.
+            - Once the time expires, Toast message will be removed.
+            - Setting 0 as a time out value displays the Toast on the page until the user closes it manually.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.Title(System.String)">
+            <summary>
+            Specifies the title to be displayed on the Toast.
+            Accepts selectors, string values and HTML elements.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.Width(System.String)">
+            <summary>
+            Specifies the width of the Toast in pixels/numbers/percentage. Number value is considered as pixels.
+            In mobile devices, default width is considered as `100%`.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.Width(System.Double)">
+            <summary>
+            Specifies the width of the Toast in pixels/numbers/percentage. Number value is considered as pixels.
+            In mobile devices, default width is considered as `100%`.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.BeforeClose(System.String)">
+            <summary>
+            Triggers the event before the toast close.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.BeforeOpen(System.String)">
+            <summary>
+            Triggers the event before the toast shown.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.BeforeSanitizeHtml(System.String)">
+            <summary>
+            Event triggers before sanitize the value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.Click(System.String)">
+            <summary>
+            The event will be fired while clicking on the Toast.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.Close(System.String)">
+            <summary>
+            Trigger the event after the Toast hides.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.Created(System.String)">
+            <summary>
+            Triggers the event after the Toast gets created.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.Destroyed(System.String)">
+            <summary>
+            Triggers the event after the Toast gets destroyed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastBuilder.Open(System.String)">
+            <summary>
+            Triggers the event after the Toast shown on the target container.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastButtonModelPropBuilder.Click(System.String)">
+            <summary>
+            Specifies the click event binding of action buttons created within Toast.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastButtonModelPropBuilder.ModelValue(System.Object)">
+            <summary>
+            Specifies the Button component model properties to render the Toast action buttons.
+            
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.ToastToastPosition.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.ToastToastPosition.X">
+            <summary>
+            Specifies the position of the Toast notification with respect to the target container's left edge.
+            </summary>
+            <value>
+            The default value is "Left"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.ToastToastPosition.Y">
+            <summary>
+            Specifies the position of the Toast notification with respect to the target container's top edge.
+            </summary>
+            <value>
+            The default value is "Top"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.ToastToastPosition.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Notifications.ToastToastPosition.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastToastAnimationsBuilder.Duration(System.Double)">
+            <summary>
+            Specifies the duration to animate.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastToastAnimationsBuilder.Easing(System.String)">
+            <summary>
+            Specifies the animation timing function.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastToastAnimationsBuilder.Effect(System.String)">
+            <summary>
+            Specifies the type of animation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastToastAnimationSettingsBuilder.Hide(Syncfusion.EJ2.Notifications.ToastToastAnimations)">
+            <summary>
+            Specifies the animation to appear while hiding the Toast.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastToastAnimationSettingsBuilder.Show(Syncfusion.EJ2.Notifications.ToastToastAnimations)">
+            <summary>
+            Specifies the animation to appear while showing the Toast.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastToastPositionBuilder.X(System.String)">
+            <summary>
+            Specifies the position of the Toast notification with respect to the target container's left edge.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Notifications.ToastToastPositionBuilder.Y(System.String)">
+            <summary>
+            Specifies the position of the Toast notification with respect to the target container's top edge.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.EJ2">
+            <exclude />
+            <exclude />
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Message(System.String)">
+            <summary>
+             The Angular Message component displays messages with severity by differentiating icons and colors to denote the importance and context of the message to the end user. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Message(System.String,Syncfusion.EJ2.Notifications.Message)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Message(System.String,Syncfusion.EJ2.Notifications.Message,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Skeleton(System.String)">
+            <summary>
+             Represents the Angular Skeleton component 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Skeleton(System.String,Syncfusion.EJ2.Notifications.Skeleton)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Skeleton(System.String,Syncfusion.EJ2.Notifications.Skeleton,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Toast(System.String)">
+            <summary>
+             Represents the Angular Toast Component 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Toast(System.String,Syncfusion.EJ2.Notifications.Toast)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Toast(System.String,Syncfusion.EJ2.Notifications.Toast,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.NotificationsExtensions">
+            <summary>
+            Extension methods for Notifications components.
+            Resolves Html.EJS().X() calls after the project split by targeting EJ2Base,
+            which EJ2For&lt;TModel&gt; inherits — no view changes required.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.NotificationsExtensions.Message(Syncfusion.EJ2.EJ2Base,System.String)">
+            <summary>Message component — id only.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.NotificationsExtensions.Message(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Notifications.Message)">
+            <summary>Message component — id + Model.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.NotificationsExtensions.Message(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Notifications.Message,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>Message component — id + Model + htmlAttr.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.NotificationsExtensions.Skeleton(Syncfusion.EJ2.EJ2Base,System.String)">
+            <summary>Skeleton component — id only.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.NotificationsExtensions.Skeleton(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Notifications.Skeleton)">
+            <summary>Skeleton component — id + Model.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.NotificationsExtensions.Skeleton(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Notifications.Skeleton,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>Skeleton component — id + Model + htmlAttr.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.NotificationsExtensions.Toast(Syncfusion.EJ2.EJ2Base,System.String)">
+            <summary>Toast component — id only.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.NotificationsExtensions.Toast(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Notifications.Toast)">
+            <summary>Toast component — id + Model.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.NotificationsExtensions.Toast(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Notifications.Toast,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>Toast component — id + Model + htmlAttr.</summary>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,69 @@
+<div id="action-description">
+    <p>
+        This sample visualizes diagram elements created from database with diagram CRUD. Users can read, update, and
+        delete database entities as diagram elements.
+    </p>
+</div>
+<div class='control-section'>
+    <div style='width: 100%;height: 10%'>
+        <!-- Initializes ToolBar control. -->
+    <ejs-toolbar #toolbar id='toolbar' (clicked)='toolbarClick($event)' (created)='toolbarCreate($event)'>
+        <e-items>
+            <e-item id='Add' tooltipText='Add' prefixIcon='e-ddb-icons e-add' text='Add'></e-item>
+            <e-item type='Separator'></e-item>
+            <e-item id='Edit' tooltipText='Edit' prefixIcon='e-ddb-icons e-update' text='Edit'></e-item>
+            <e-item type='Separator'></e-item>
+            <e-item id='Delete' tooltipText='Delete' prefixIcon='e-ddb-icons e-delete' text='Delete'></e-item>
+            <e-item type='Separator'></e-item>
+            <e-item id='Reset' tooltipText='Reset' prefixIcon='e-ddb-icons e-reset' text='Reset'></e-item>
+        </e-items>
+    </ejs-toolbar>
+</div>
+<div style='width: 100%;height: 80%;border-width: 0 1px 1px 1px; border-style: solid; border-color:#D7D7D7'>
+    <div id='diagram-space' class='sb-mobile-diagram'>
+        <!-- Initializes Diagram control. -->
+    <ejs-diagram #diagram id='diagram' width='100%' height='600px' [layout]='layout' [dataSourceSettings]='data' [snapSettings]='snapSettings' [getConnectorDefaults]='getConnectorDefaults' [getNodeDefaults]='getNodeDefaults' [setNodeTemplate]='setNodeTemplate' (selectionChange)='selectionChange($event)'
+        (sourcePointChange)='connectionChange($event)' (targetPointChange)='connectionChange($event)'>
+    </ejs-diagram>
+   </div>
+  </div>
+</div>
+<!-- Initialize Dialog control -->
+<ejs-dialog #dialog id='editDialog' [buttons]='dlgButtons' width='300px' [visible]='false' isModal='true' showCloseIcon='true'>
+    <ng-template #content>
+            <div class='showLabel'>
+                <!-- Initialize Textbox control -->
+                <ejs-textbox #Description1 id='Description1' placeholder='Enter Description' floatLabelType='Always'></ejs-textbox>
+            </div>
+            <div class='showLabel' style='padding-top: 14px'>
+                <!-- Initialize Textbox control -->
+                <ejs-textbox #Color id='Color' placeholder='Enter Color' floatLabelType='Always'></ejs-textbox>
+            </div>
+            <div class='showDropdown'>
+                <!-- Initialize Dropdownlist control to display an sourceNodes in diagram. -->
+                <ejs-dropdownlist #SourceId id='SourceId' placeholder='select sourceId' [fields]='fields'
+                    popupHeight='220px' (change)='sourceDropdownChange($event)'(created)='sourceDropdownCreate($event)'>
+                </ejs-dropdownlist>
+            </div>
+            <div class='showDropdown' style='padding-top: 14px'>
+                <!-- Initialize Dropdownlist control to display an targetNodes in diagram. -->
+                <ejs-dropdownlist #TargetId id='TargetId' placeholder='select targetId' [fields]='fields'
+                    popupHeight='220px' (change)='targetDropdownChange($event)' (created)='targetDropdownCreate($event)'>
+                </ejs-dropdownlist>
+            </div>
+    </ng-template>
+</ejs-dialog>
+
+<div id="description">
+    <p>
+        This example shows how the user reads the data source and performs add, edit, delete of data in the data source
+        at runtime. The <code>crudAction</code> property of the <code>dataSourceSettings</code> and <code>crudAction</code> property of the
+        <code>connectionDataSource</code> allow you to define the server-side method name for <code>create</code>, <code>read</code>, <code>update</code>, and
+        <code>delete</code> operations.
+    </p>
+    <p>
+        The <code>insertData</code> method is used to send the newly added/inserted data from client to server side. Likewise,
+        <code>updateData</code> and <code>removeData</code> are used to send the updated and deleted diagram elements to the server.
+    </p>
+    <br>
+</div>

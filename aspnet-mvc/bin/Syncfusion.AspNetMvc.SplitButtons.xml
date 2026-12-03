@@ -1,0 +1,1191 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.AspNetMvc.SplitButtons</name>
+    </assembly>
+    <members>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.AnimationSettings">
+            <summary>
+            Specifies the animation settings for opening the sub menu in the DropDownMenu.
+            The settings control the duration, easing, and effect of the animation applied when the sub menu opens.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.CloseActionEvents">
+            <summary>
+            Specifies the event to close the DropDownButton popup.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.Content">
+            <summary>
+            Defines the content of the DropDownButton element that can either be a text or HTML elements.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.CreatePopupOnClick">
+            <summary>
+            Specifies the popup element creation on open.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.CssClass">
+            <summary>
+            Defines class/multiple classes separated by a space in the DropDownButton element. The
+            DropDownButton size and styles can be customized by using this.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.Disabled">
+            <summary>
+            Specifies a value that indicates whether the DropDownButton is `disabled` or not.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.EnableHtmlSanitizer">
+            <summary>
+            Specifies whether to enable the rendering of untrusted HTML values in the DropDownButton component.
+            If 'enableHtmlSanitizer' set to true, the component will sanitize any suspected untrusted strings and scripts before rendering them.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.IconCss">
+            <summary>
+            Defines class/multiple classes separated by a space for the DropDownButton that is used to
+            include an icon. DropDownButton can also include font icon and sprite image.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.IconPosition">
+            <summary>
+            Positions the icon before/top of the text content in the DropDownButton. The possible values are:
+             Left: The icon will be positioned to the left of the text content.
+             Top: The icon will be positioned to the top of the text content.
+            </summary>
+            <value>
+            The default value is SplitButtonIconPosition.Left
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.ItemTemplate">
+            <summary>
+            Specifies the template content to be displayed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.Items">
+            <summary>
+            Specifies action items with its properties which will be rendered as DropDownButton popup.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.PopupWidth">
+            <summary>
+            This property defines the width of the dropdown popup for the DropDownButton component.
+            </summary>
+            <value>
+            The default value is "auto"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.Target">
+            <summary>
+            Allows to specify the DropDownButton popup item element.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.BeforeClose">
+            <summary>
+            Triggers before closing the DropDownButton popup.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.BeforeItemRender">
+            <summary>
+            Triggers while rendering each Popup item of DropDownButton.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.BeforeOpen">
+            <summary>
+            Triggers before opening the DropDownButton popup.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.Close">
+            <summary>
+            Triggers while closing the DropDownButton popup.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.Created">
+            <summary>
+            Triggers once the component rendering is completed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.Open">
+            <summary>
+            Triggers while opening the DropDownButton popup.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.Select">
+            <summary>
+            Triggers while selecting action item in DropDownButton popup.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.DropDownButton.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.SplitButtons.DropDownButtonBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.DropDownButtonBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.DropDownButtonBuilder.AnimationSettings(System.Object)">
+            <summary>
+            Specifies the animation settings for opening the sub menu in the DropDownMenu.
+            The settings control the duration, easing, and effect of the animation applied when the sub menu opens.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.DropDownButtonBuilder.CloseActionEvents(System.String)">
+            <summary>
+            Specifies the event to close the DropDownButton popup.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.DropDownButtonBuilder.Content(System.String)">
+            <summary>
+            Defines the content of the DropDownButton element that can either be a text or HTML elements.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.DropDownButtonBuilder.CreatePopupOnClick(System.Boolean)">
+            <summary>
+            Specifies the popup element creation on open.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.DropDownButtonBuilder.CssClass(System.String)">
+            <summary>
+            Defines class/multiple classes separated by a space in the DropDownButton element. The
+            DropDownButton size and styles can be customized by using this.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.DropDownButtonBuilder.Disabled(System.Boolean)">
+            <summary>
+            Specifies a value that indicates whether the DropDownButton is `disabled` or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.DropDownButtonBuilder.EnableHtmlSanitizer(System.Boolean)">
+            <summary>
+            Specifies whether to enable the rendering of untrusted HTML values in the DropDownButton component.
+            If 'enableHtmlSanitizer' set to true, the component will sanitize any suspected untrusted strings and scripts before rendering them.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.DropDownButtonBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.DropDownButtonBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.DropDownButtonBuilder.IconCss(System.String)">
+            <summary>
+            Defines class/multiple classes separated by a space for the DropDownButton that is used to
+            include an icon. DropDownButton can also include font icon and sprite image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.DropDownButtonBuilder.IconPosition(Syncfusion.EJ2.SplitButtons.SplitButtonIconPosition)">
+            <summary>
+            Positions the icon before/top of the text content in the DropDownButton. The possible values are:
+             Left: The icon will be positioned to the left of the text content.
+             Top: The icon will be positioned to the top of the text content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.DropDownButtonBuilder.ItemTemplate(System.String)">
+            <summary>
+            Specifies the template content to be displayed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.DropDownButtonBuilder.Items(System.Object)">
+            <summary>
+            Specifies action items with its properties which will be rendered as DropDownButton popup.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.DropDownButtonBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.DropDownButtonBuilder.PopupWidth(System.String)">
+            <summary>
+            This property defines the width of the dropdown popup for the DropDownButton component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.DropDownButtonBuilder.PopupWidth(System.Double)">
+            <summary>
+            This property defines the width of the dropdown popup for the DropDownButton component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.DropDownButtonBuilder.Target(System.String)">
+            <summary>
+            Allows to specify the DropDownButton popup item element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.DropDownButtonBuilder.BeforeClose(System.String)">
+            <summary>
+            Triggers before closing the DropDownButton popup.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.DropDownButtonBuilder.BeforeItemRender(System.String)">
+            <summary>
+            Triggers while rendering each Popup item of DropDownButton.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.DropDownButtonBuilder.BeforeOpen(System.String)">
+            <summary>
+            Triggers before opening the DropDownButton popup.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.DropDownButtonBuilder.Close(System.String)">
+            <summary>
+            Triggers while closing the DropDownButton popup.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.DropDownButtonBuilder.Created(System.String)">
+            <summary>
+            Triggers once the component rendering is completed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.DropDownButtonBuilder.Open(System.String)">
+            <summary>
+            Triggers while opening the DropDownButton popup.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.DropDownButtonBuilder.Select(System.String)">
+            <summary>
+            Triggers while selecting action item in DropDownButton popup.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButtonAnimationSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButtonAnimationSettings.Duration">
+            <summary>
+            Specifies the duration taken to animate.
+            </summary>
+            <value>
+            The default value is 400
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButtonAnimationSettings.Easing">
+            <summary>
+            Specifies the animation timing function.
+            </summary>
+            <value>
+            The default value is "ease"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButtonAnimationSettings.Effect">
+            <summary>
+            Specifies the effect of animation.
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.SplitButtons.AnimationEffect.None
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButtonAnimationSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButtonAnimationSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButton.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButton.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButton.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButton.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButton.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButton.AnimationSettings">
+            <summary>
+            Specifies the animation settings.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButton.Content">
+            <summary>
+            Defines the text `content` of the progress button element.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButton.CssClass">
+            <summary>
+            Specifies the root CSS class of the progress button that allows customization of component’s appearance.
+            The progress button types, styles, and size can be achieved by using this property.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButton.Disabled">
+            <summary>
+            Enables or disables the progress button.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButton.Duration">
+            <summary>
+            Specifies the duration of progression in the progress button.
+            </summary>
+            <value>
+            The default value is 2000
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButton.EnableHtmlSanitizer">
+            <summary>
+            Specifies whether to enable the rendering of untrusted HTML values in the Progress button component.
+            If 'enableHtmlSanitizer' set to true, the component will sanitize any suspected untrusted strings and scripts before rendering them.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButton.EnableProgress">
+            <summary>
+            Enables or disables the background filler UI in the progress button.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButton.IconCss">
+            <summary>
+            Defines class/multiple classes separated by a space for the progress button that is used to include an icon.
+            Progress button can also include font icon and sprite image.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButton.IconPosition">
+            <summary>
+            Positions an icon in the progress button. The possible values are:
+             Left: The icon will be positioned to the left of the text content.
+             Right: The icon will be positioned to the right of the text content.
+             Top: The icon will be positioned at the top of the text content.
+             Bottom: The icon will be positioned at the bottom of the text content.
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.Buttons.IconPosition.Left
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButton.IsPrimary">
+            <summary>
+            Allows the appearance of the progress button to be enhanced and visually appealing when set to `true`.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButton.IsToggle">
+            <summary>
+            Makes the progress button toggle, when set to `true`. When you click it, the state changes from normal to active.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButton.SpinSettings">
+            <summary>
+            Specifies a spinner and its related properties.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButton.Begin">
+            <summary>
+            Triggers when the progress starts.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButton.Created">
+            <summary>
+            Triggers once the component rendering is completed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButton.End">
+            <summary>
+            Triggers when the progress is completed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButton.Fail">
+            <summary>
+            Triggers when the progress is incomplete.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButton.Progress">
+            <summary>
+            Triggers in specified intervals.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButton.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.ProgressButtonAnimationSettingsBuilder.Duration(System.Double)">
+            <summary>
+            Specifies the duration taken to animate.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.ProgressButtonAnimationSettingsBuilder.Easing(System.String)">
+            <summary>
+            Specifies the animation timing function.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.ProgressButtonAnimationSettingsBuilder.Effect(Syncfusion.EJ2.SplitButtons.AnimationEffect)">
+            <summary>
+            Specifies the effect of animation.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.SplitButtons.ProgressButtonBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.ProgressButtonBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.ProgressButtonBuilder.AnimationSettings(Syncfusion.EJ2.SplitButtons.ProgressButtonAnimationSettings)">
+            <summary>
+            Specifies the animation settings.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.ProgressButtonBuilder.Content(System.String)">
+            <summary>
+            Defines the text `content` of the progress button element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.ProgressButtonBuilder.CssClass(System.String)">
+            <summary>
+            Specifies the root CSS class of the progress button that allows customization of component’s appearance.
+            The progress button types, styles, and size can be achieved by using this property.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.ProgressButtonBuilder.Disabled(System.Boolean)">
+            <summary>
+            Enables or disables the progress button.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.ProgressButtonBuilder.Duration(System.Double)">
+            <summary>
+            Specifies the duration of progression in the progress button.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.ProgressButtonBuilder.EnableHtmlSanitizer(System.Boolean)">
+            <summary>
+            Specifies whether to enable the rendering of untrusted HTML values in the Progress button component.
+            If 'enableHtmlSanitizer' set to true, the component will sanitize any suspected untrusted strings and scripts before rendering them.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.ProgressButtonBuilder.EnableProgress(System.Boolean)">
+            <summary>
+            Enables or disables the background filler UI in the progress button.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.ProgressButtonBuilder.IconCss(System.String)">
+            <summary>
+            Defines class/multiple classes separated by a space for the progress button that is used to include an icon.
+            Progress button can also include font icon and sprite image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.ProgressButtonBuilder.IconPosition(Syncfusion.EJ2.Buttons.IconPosition)">
+            <summary>
+            Positions an icon in the progress button. The possible values are:
+             Left: The icon will be positioned to the left of the text content.
+             Right: The icon will be positioned to the right of the text content.
+             Top: The icon will be positioned at the top of the text content.
+             Bottom: The icon will be positioned at the bottom of the text content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.ProgressButtonBuilder.IsPrimary(System.Boolean)">
+            <summary>
+            Allows the appearance of the progress button to be enhanced and visually appealing when set to `true`.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.ProgressButtonBuilder.IsToggle(System.Boolean)">
+            <summary>
+            Makes the progress button toggle, when set to `true`. When you click it, the state changes from normal to active.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.ProgressButtonBuilder.SpinSettings(Syncfusion.EJ2.SplitButtons.ProgressButtonSpinSettings)">
+            <summary>
+            Specifies a spinner and its related properties.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.ProgressButtonBuilder.Begin(System.String)">
+            <summary>
+            Triggers when the progress starts.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.ProgressButtonBuilder.Created(System.String)">
+            <summary>
+            Triggers once the component rendering is completed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.ProgressButtonBuilder.End(System.String)">
+            <summary>
+            Triggers when the progress is completed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.ProgressButtonBuilder.Fail(System.String)">
+            <summary>
+            Triggers when the progress is incomplete.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.ProgressButtonBuilder.Progress(System.String)">
+            <summary>
+            Triggers in specified intervals.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.ProgressButtonSpinSettingsBuilder.Position(Syncfusion.EJ2.SplitButtons.SpinPosition)">
+            <summary>
+            Specifies the position of a spinner in the progress button. The possible values are:
+             Left: The spinner will be positioned to the left of the text content.
+             Right: The spinner will be positioned to the right of the text content.
+             Top: The spinner will be positioned at the top of the text content.
+             Bottom: The spinner will be positioned at the bottom of the text content.
+             Center: The spinner will be positioned at the center of the progress button.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.ProgressButtonSpinSettingsBuilder.Template(System.String)">
+            <summary>
+            Specifies the template content to be displayed in a spinner.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.ProgressButtonSpinSettingsBuilder.Width(System.String)">
+            <summary>
+            Sets the width of a spinner.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.ProgressButtonSpinSettingsBuilder.Width(System.Double)">
+            <summary>
+            Sets the width of a spinner.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButtonSpinSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButtonSpinSettings.Position">
+            <summary>
+            Specifies the position of a spinner in the progress button. The possible values are:
+             Left: The spinner will be positioned to the left of the text content.
+             Right: The spinner will be positioned to the right of the text content.
+             Top: The spinner will be positioned at the top of the text content.
+             Bottom: The spinner will be positioned at the bottom of the text content.
+             Center: The spinner will be positioned at the center of the progress button.
+            </summary>
+            <value>
+            The default value is Syncfusion.EJ2.SplitButtons.SpinPosition.Left
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButtonSpinSettings.Template">
+            <summary>
+            Specifies the template content to be displayed in a spinner.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButtonSpinSettings.Width">
+            <summary>
+            Sets the width of a spinner.
+            </summary>
+            <value>
+            The default value is "16"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButtonSpinSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.ProgressButtonSpinSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.AnimationSettings">
+            <summary>
+            Specifies the animation settings for opening the sub menu in the DropDownMenu.
+            The settings control the duration, easing, and effect of the animation applied when the sub menu opens.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.CloseActionEvents">
+            <summary>
+            Specifies the event to close the DropDownButton popup.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.Content">
+            <summary>
+            Defines the content of the SplitButton primary action button can either be a text or HTML elements.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.CreatePopupOnClick">
+            <summary>
+            Specifies the popup element creation on open.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.CssClass">
+            <summary>
+            Defines class/multiple classes separated by a space in the SplitButton element. The SplitButton
+            size and styles can be customized by using this.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.Disabled">
+            <summary>
+            Specifies a value that indicates whether the SplitButton is disabled or not.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.EnableHtmlSanitizer">
+            <summary>
+            Specifies whether to enable the rendering of untrusted HTML values in the DropDownButton component.
+            If 'enableHtmlSanitizer' set to true, the component will sanitize any suspected untrusted strings and scripts before rendering them.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.IconCss">
+            <summary>
+            Defines class/multiple classes separated by a space for the SplitButton that is used to include an
+            icon. SplitButton can also include font icon and sprite image.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.IconPosition">
+            <summary>
+            Positions the icon before/top of the text content in the SplitButton. The possible values are
+             Left: The icon will be positioned to the left of the text content.
+             Top: The icon will be positioned to the top of the text content.
+            </summary>
+            <value>
+            The default value is SplitButtonIconPosition.Left
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.ItemTemplate">
+            <summary>
+            Specifies the template content to be displayed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.Items">
+            <summary>
+            Specifies action items with its properties which will be rendered as SplitButton secondary button popup.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.PopupWidth">
+            <summary>
+            This property defines the width of the dropdown popup for the DropDownButton component.
+            </summary>
+            <value>
+            The default value is "auto"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.Target">
+            <summary>
+            Allows to specify the SplitButton popup item element.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.BeforeClose">
+            <summary>
+            Triggers before closing the SplitButton popup.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.BeforeItemRender">
+            <summary>
+            Triggers while rendering each Popup item of SplitButton.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.BeforeOpen">
+            <summary>
+            Triggers before opening the SplitButton popup.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.Click">
+            <summary>
+            Triggers when the primary button of SplitButton has been clicked.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.Close">
+            <summary>
+            Triggers while closing the SplitButton popup.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.Created">
+            <summary>
+            Triggers once the component rendering is completed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.Open">
+            <summary>
+            Triggers while opening the SplitButton popup.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.Select">
+            <summary>
+            Triggers while selecting action item of SplitButton popup.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.SplitButtons.SplitButton.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.SplitButtons.SplitButtonBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.SplitButtonBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.SplitButtonBuilder.AnimationSettings(System.Object)">
+            <summary>
+            Specifies the animation settings for opening the sub menu in the DropDownMenu.
+            The settings control the duration, easing, and effect of the animation applied when the sub menu opens.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.SplitButtonBuilder.CloseActionEvents(System.String)">
+            <summary>
+            Specifies the event to close the DropDownButton popup.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.SplitButtonBuilder.Content(System.String)">
+            <summary>
+            Defines the content of the SplitButton primary action button can either be a text or HTML elements.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.SplitButtonBuilder.CreatePopupOnClick(System.Boolean)">
+            <summary>
+            Specifies the popup element creation on open.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.SplitButtonBuilder.CssClass(System.String)">
+            <summary>
+            Defines class/multiple classes separated by a space in the SplitButton element. The SplitButton
+            size and styles can be customized by using this.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.SplitButtonBuilder.Disabled(System.Boolean)">
+            <summary>
+            Specifies a value that indicates whether the SplitButton is disabled or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.SplitButtonBuilder.EnableHtmlSanitizer(System.Boolean)">
+            <summary>
+            Specifies whether to enable the rendering of untrusted HTML values in the DropDownButton component.
+            If 'enableHtmlSanitizer' set to true, the component will sanitize any suspected untrusted strings and scripts before rendering them.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.SplitButtonBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.SplitButtonBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.SplitButtonBuilder.IconCss(System.String)">
+            <summary>
+            Defines class/multiple classes separated by a space for the SplitButton that is used to include an
+            icon. SplitButton can also include font icon and sprite image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.SplitButtonBuilder.IconPosition(Syncfusion.EJ2.SplitButtons.SplitButtonIconPosition)">
+            <summary>
+            Positions the icon before/top of the text content in the SplitButton. The possible values are
+             Left: The icon will be positioned to the left of the text content.
+             Top: The icon will be positioned to the top of the text content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.SplitButtonBuilder.ItemTemplate(System.String)">
+            <summary>
+            Specifies the template content to be displayed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.SplitButtonBuilder.Items(System.Object)">
+            <summary>
+            Specifies action items with its properties which will be rendered as SplitButton secondary button popup.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.SplitButtonBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.SplitButtonBuilder.PopupWidth(System.String)">
+            <summary>
+            This property defines the width of the dropdown popup for the DropDownButton component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.SplitButtonBuilder.PopupWidth(System.Double)">
+            <summary>
+            This property defines the width of the dropdown popup for the DropDownButton component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.SplitButtonBuilder.Target(System.String)">
+            <summary>
+            Allows to specify the SplitButton popup item element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.SplitButtonBuilder.BeforeClose(System.String)">
+            <summary>
+            Triggers before closing the SplitButton popup.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.SplitButtonBuilder.BeforeItemRender(System.String)">
+            <summary>
+            Triggers while rendering each Popup item of SplitButton.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.SplitButtonBuilder.BeforeOpen(System.String)">
+            <summary>
+            Triggers before opening the SplitButton popup.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.SplitButtonBuilder.Click(System.String)">
+            <summary>
+            Triggers when the primary button of SplitButton has been clicked.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.SplitButtonBuilder.Close(System.String)">
+            <summary>
+            Triggers while closing the SplitButton popup.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.SplitButtonBuilder.Created(System.String)">
+            <summary>
+            Triggers once the component rendering is completed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.SplitButtonBuilder.Open(System.String)">
+            <summary>
+            Triggers while opening the SplitButton popup.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtons.SplitButtonBuilder.Select(System.String)">
+            <summary>
+            Triggers while selecting action item of SplitButton popup.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.SplitButtons.SplitButtonIconPosition">
+            <summary>
+            Defines the icon position of Split Button.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.SplitButtons.SpinPosition">
+            <summary>
+            Defines the spin position of progress button.
+            
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.SplitButtons.AnimationEffect">
+            <summary>
+            Defines the animation effect of progress button.
+            
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.EJ2">
+            <exclude />
+            <exclude />
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.DropDownButton(System.String)">
+            <summary>
+             Represents the Angular DropDownButton Component. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.DropDownButton(System.String,Syncfusion.EJ2.SplitButtons.DropDownButton)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.DropDownButton(System.String,Syncfusion.EJ2.SplitButtons.DropDownButton,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.ProgressButton(System.String)">
+            <summary>
+             Represents the Angular ProgressButton Component. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.ProgressButton(System.String,Syncfusion.EJ2.SplitButtons.ProgressButton)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.ProgressButton(System.String,Syncfusion.EJ2.SplitButtons.ProgressButton,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.SplitButton(System.String)">
+            <summary>
+             Represents the Angular SplitButton Component. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.SplitButton(System.String,Syncfusion.EJ2.SplitButtons.SplitButton)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.SplitButton(System.String,Syncfusion.EJ2.SplitButtons.SplitButton,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.SplitButtonsExtensions">
+            <summary>
+            Extension methods for SplitButtons components.
+            Resolves Html.EJS().X() calls after the project split by targeting EJ2Base,
+            which EJ2For&lt;TModel&gt; inherits — no view changes required.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtonsExtensions.DropDownButton(Syncfusion.EJ2.EJ2Base,System.String)">
+            <summary>DropDownButton component — id only.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtonsExtensions.DropDownButton(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.SplitButtons.DropDownButton)">
+            <summary>DropDownButton component — id + Model.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtonsExtensions.DropDownButton(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.SplitButtons.DropDownButton,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>DropDownButton component — id + Model + htmlAttr.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtonsExtensions.ProgressButton(Syncfusion.EJ2.EJ2Base,System.String)">
+            <summary>ProgressButton component — id only.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtonsExtensions.ProgressButton(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.SplitButtons.ProgressButton)">
+            <summary>ProgressButton component — id + Model.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtonsExtensions.ProgressButton(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.SplitButtons.ProgressButton,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>ProgressButton component — id + Model + htmlAttr.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtonsExtensions.SplitButton(Syncfusion.EJ2.EJ2Base,System.String)">
+            <summary>SplitButton component — id only.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtonsExtensions.SplitButton(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.SplitButtons.SplitButton)">
+            <summary>SplitButton component — id + Model.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.SplitButtonsExtensions.SplitButton(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.SplitButtons.SplitButton,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>SplitButton component — id + Model + htmlAttr.</summary>
+        </member>
+    </members>
+</doc>

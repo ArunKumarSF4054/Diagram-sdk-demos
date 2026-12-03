@@ -1,0 +1,417 @@
+{
+    "name": "Diagram",
+    "directory": "diagram",
+    "category": "Data Visualization",
+    "ftName": "diagram",
+    "type":"update",
+    "dataSourcePath":"src/diagram/diagram-data.js",
+    "samples": [
+        {
+            "url": "default-functionalities",
+            "name": "Flow Chart",
+            "description": "This sample visualizes the processing of an order placed using credit card with built-in flow shapes.",
+            "category": "Getting Started"
+        },
+        {
+            "url": "getting-started-node",
+            "name": "Nodes",
+            "description": "This sample visualizes the different stages of a software development life cycle using a circular flow diagram.",
+            "category": "Getting Started"
+        },
+        {
+            "url": "shape-gallery",
+            "name": "Shapes",
+            "description": "This sample illustrates list of built-in shapes available in our JavaScript Diagram Library which includes basic shapes, flow shapes, and BPMN shapes.",
+            "category": "Getting Started"
+        },
+        {
+            "url": "custom-shapes",
+            "name": "HTML Shapes",
+            "ignoreOnBuild": true,
+            "description":"This sample demonstrates how to host a HTML element inside a node. In this example, a Gauge control is hosted inside a HTML Node.",
+            "category": "Getting Started"
+        },
+        {
+            "url": "connector",
+            "name": "Connectors",
+            "description": "This sample visualizes the data flow in a marketing process using predefined diagram shapes and connectors.",
+            "category": "Getting Started"
+        },
+        {
+            "url": "line-routing",
+            "name": "Line Routing",
+            "description": "This sample visualizes the connectors that are automatically re-routing or moving away if any shape found on the connectors path.",
+            "category": "Getting Started"
+        },        
+        {
+            "url": "avoid-connector-overlap",
+            "name": "Avoid Connector Overlap",
+            "description": "This sample visualizes the connectors that automatically adjust to minimize visual overlap, ensuring clear and distinct representations of connections within the diagram.",
+            "category": "Getting Started"
+        },
+        {
+            "url": "getting-started-annotation",
+            "name": "Annotations",
+            "description": "This sample illustrates the competitive environment of a business through five forces chart and its described using nodes and annotations.",
+            "category": "Getting Started"
+        },
+        {
+            "url": "port",
+            "name": "Ports",
+            "description": "This sample visualizes process flow of publishing a book using connection points which are static points over shapes that allow creating connections onto it.",
+            "category": "Getting Started"
+        },
+        {
+            "url": "swimlane",
+            "name": "Swimlane",
+            "description": "This sample  Different types of connectors and decorators are used to customize the appearance, path, and direction of the data flow.",
+            "category": "Getting Started"
+        },
+        {
+            "url": "container",
+            "name": "Container",
+            "description": "This sample  illustrates the Container shape usage, container and its child relationship.",
+            "category": "Getting Started"
+        },
+        {
+            "url": "grouping-and-ordering",
+            "name": "Grouping and Ordering",
+            "description": "This sample illustrates how to group, ungroup, and order commands with the diagram.",
+            "category": "Getting Started"
+        },
+        {
+            "url": "diagram-events",
+            "name": "Events",
+            "description": "This sample visualizes what are the client side events are available in our JavaScript Diagram Library.",
+            "category": "Getting Started"
+        },
+        {
+            "url": "history-manager",
+            "name": "History Manager",
+            "description": "This sample  Different types of connectors and decorators are used to customize the appearance, path, and direction of the data flow.",
+            "category": "Getting Started"
+        },
+        {
+            "url": "commands",
+            "name": "Commands",
+            "description": "This example illustrates the various commands supported in the diagram control.",
+            "category": "Getting Started"
+        },
+        {
+            "url": "constraints",
+            "name": "Constraints",
+            "description": "This sample illustrates how node constraints are used to restrict end-users from performing certain operations on nodes and connector constraints are used to restrict end-users from performing certain operation on connectors.",
+            "category": "Getting Started"
+        },
+        {
+            "url": "tooltip-Sample",
+            "name": "Tooltip",
+            "description": "This sample demonstrates how to add the extra information to the nodes and connectors and how to show the information through diagram's tooltip feature.",
+            "category": "Getting Started"
+        },
+        {
+            "url": "symbol-palette",
+            "name": "Symbol Palette",
+            "description": "This example illustrates predefining shapes in a palette that can be easily dragged and dropped into the drawing area.",
+            "category": "Getting Started"
+        },
+        {
+            "url": "zoom-and-pan",
+            "name": "Zooming and Panning",
+            "description": "This sample illustrates how to zoom and pan in the diagram.",
+            "category": "Interactive Features"
+        },
+        {
+            "url": "snapping",
+            "name": "Snapping",
+            "description": "This sample shows how diagram objects snap to the nearest intersection of gridlines or objects while being dragged or resized.",
+            "category": "Interactive Features"
+        },
+        {
+            "url": "scrolling",
+            "name": "Scrolling",
+            "description": "This example illustrates how to scroll a diagram using vertical and horizontal scrollbars. The scroll limit property helps limit the scrolling area.",
+            "category": "Interactive Features"
+        },
+        {
+            "url": "drawing-tool",
+            "name": "Drawing Tools",
+            "description": "This sample visualizes how to build a diagram interactively using drawing tools. Continuous draw option, snapping are enabled to easily draw diagrams.",
+            "category": "Interactive Features"
+        },
+        {
+            "url": "key-board-functions",
+            "name": "Keyboard Interaction",
+            "description": "This sample illustrates interaction with diagram control using shortcut keys. Command Manager support is used to manage keyboard interactions.",
+            "category": "Interactive Features"
+        },
+        {
+            "url": "quick-commands",
+            "name": "User Handles",
+            "description": "This sample visualizes a simple flow diagram along with options to execute the frequently used commands using user handles.",
+            "category": "Interactive Features"
+        },
+        {
+            "url": "overview",
+            "name": "Overview",
+            "description": "This sample visualizes an organizational structure along with an overview for easily navigating the large organizational structure using Overview Panel.",
+            "category": "Interactive Features"
+        },
+        {
+            "url": "organization-model",
+            "name": "Organizational Chart",
+            "description": "This sample illustrates a simple business management structure that is built from an external data source.",
+            "category": "Automatic Layouts"
+        },
+        {
+            "url": "flowchart-layout",
+            "name": "Flowchart Layout",
+            "description": "This sample illustrates the flowchart layout algorithm that is used to automatically arrange the flow shapes.",
+            "category": "Automatic Layouts"
+        },
+        {
+            "url": "mind-map",
+            "name": "Mind Map",
+            "description": "This sample demonstrates the concept of creativity using mind map layout algorithm. User handles are used to extend the mind map interactively.",
+            "category": "Automatic Layouts"
+        },
+        {
+            "url": "hierarchical-model",
+            "name": "Hierarchical Tree",
+            "description": "This sample illustrates a generating hierarchical tree from right to left orientation with external data source.",
+            "category": "Automatic Layouts"
+        },
+        {
+            "url": "complex-hierarchical-tree",
+            "name": "Complex Hierarchical Tree",
+            "description": "This sample demonstrates a complex hierarchical template that is built from an external data source using complex hierarchical tree algorithm.",
+            "category": "Automatic Layouts"
+        },
+        {
+            "url": "radial-tree",
+            "name": "Radial Tree",
+            "description": "This sample demonstrates a huge organizational structure using a compact layout model. Radial tree layout algorithm is used to build such a layout.",
+            "category": "Automatic Layouts"
+        },
+        {
+            "url": "symmetric-layout",
+            "name": "Symmetric Layout",
+            "description": "This sample visualizes a simple network template using symmetrical layout algorithm. It uses attractive and repulsive forces.",
+            "category": "Automatic Layouts"
+        },
+        {
+            "url": "right-to-left-tree",
+            "name": "RTL Tree",
+            "description": "This sample visualizes the concept of Artificical Intelligence using hierarchical tree layout algorithm",
+            "category": "Automatic Layouts"
+        },
+        {
+            "url": "pert-chart",
+            "name": "PERT chart",
+            "description": "This sample visualizes a project development process using Program Evaluation Review Technique (PERT).",
+            "category": "Automatic Layouts"
+        },
+        {
+            "url": "hierarchial-layout-with-multiple-roots",
+            "name": "Hierarchical Layout with multiple roots",
+            "description": "This sample illustrates the structure of an Electricity Sector using complex hierarchical layout with multiple roots. ",
+            "category": "Automatic Layouts"
+        },
+        {
+            "url": "local-data",
+            "name": "Local Data",
+            "description": "This sample visualizes the classifications of species using hierarchical tree layout algorithm. Data Manager support is used to bind data with the diagram.",
+            "category": "Data Binding"
+        },
+        {
+            "url": "remote-data",
+            "name": "Remote Data",
+            "ignoreOnBuild": true,
+            "description": "This sample demonstrates how to bind an remote data with the diagram using the Data Manager support.",
+            "category": "Data Binding"
+        },
+        {
+            "url": "visio-import-export",
+            "name": "Visio",
+            "description": "Syncfusion® EJ2 Diagram: Import and export Visio (VSDX), then edit with drag‑drop, group/ungroup, cut/copy/paste, text, and undo/redo.",
+            "category": "File Format",
+            "type": "preview"
+        },
+        {
+            "url": "virtualization",
+            "name": "Virtualization",
+            "description": "This sample demonstrates the default UI virtualization functionality. Scroll the diagram for UI virtualization.",
+            "category": "Performance"
+        },
+        {
+            "url": "serialization",
+            "name": "Serialization",
+            "description": "This sample visualizes building diagrams interactively and editing the saved diagrams. Symbol Palette is used to easily build diagrams.",
+            "category": "Save and Restore "
+        },
+        {
+            "url": "print-export",
+            "name": "Export and Print ",
+            "description": "This example shows how to print the diagram and how to export the diagram as image (*.jpg, *.png) and SVG format.",
+            "category": "Export and Print "
+        },
+        {
+            "url": "bpmn-editor",
+            "name": "BPMN Editor",
+            "description": "This sample visualizes the hotel booking reservation system and its built with ready made BPMN shapes.",
+            "category": "Use Case Diagram"
+        },
+        {
+            "url": "logic-circuit",
+            "name": "Logic Circuit Diagram",
+            "description": "This sample visualizes implementation of three input Boolean functions using universal logic gates and shape for logic gates designed with diagram's path node.",
+            "category": "Use Case Diagram"
+        },
+        {
+            "url": "entity-relationship-diagram",
+            "name": "Entity Relationship Diagram",
+            "description": "This sample demonstrates a healthcare appointment management ER diagram created using the Syncfusion® JavaScript Diagram.",
+            "category": "Use Case Diagram"
+        },
+        {
+            "url": "uml-activity",
+            "name": "UML Activity Diagram",
+            "description": "This sample visually represents the hotel booking reservation system. It is built with readymade BPMN shapes.",
+            "category": "Use Case Diagram"
+        },
+        {
+            "url": "sequence-diagram",
+            "name": "UML Sequence Diagram",
+            "description": "This sample presents a UML sequence diagram to depict interactions in a secure transaction process involving a user, transaction system, and fraud detection using diagram model.",
+            "category": "Use Case Diagram"
+        },
+        {
+            "url": "uml-class-diagram",
+            "name": "UML Class Diagram",
+            "description": "This sample represents the hospital management system using diagram's built-in UML class diagram shapes.",
+            "category": "Use Case Diagram"
+        },
+        {
+            "url": "shortest-path",
+            "name": "Shortest Path Visualizer",
+            "description": "Visualize shortest paths using Dijkstra’s algorithm in Syncfusion JavaScript Diagram. Interactive graph with animated connectors and dynamic node styling.",
+            "category": "Use Case Diagram"
+        },   
+        {
+            "url": "tournament-results",
+            "name": "Tournament Bracket",
+            "description": "Follow the UEFA Champions League journey with Syncfusion JavaScript Diagram. Interactive bracket with match details, animated progression, and champion highlights.",
+            "category": "Use Case Diagram"
+        },
+        {
+            "url": "seat-booking",
+            "name": "Ticket Booking",
+            "description": "Book cinema seats interactively with Syncfusion JavaScript Diagram. Select seats by tier, view real-time pricing, and confirm bookings with dynamic updates and responsive design.",
+            "category": "Use Case Diagram"
+        },
+        {
+            "url": "spiral-diagram",
+            "name": "Spiral Diagram",
+            "description": "Visualize the software development lifecycle with a spiral diagram in Syncfusion JavaScript. Interactive nodes, custom icons, and tooltips illustrate iterative project stages from ideation to deployment.",
+            "category": "Use Case Diagram"
+        },
+        {
+            "url": "puzzle",
+            "name": "Image Puzzle",
+            "description": "Play a sliding image puzzle with Syncfusion JavaScript Diagram. Drag tiles, track moves and time, and enjoy multiple themes with pause and clue options.",
+            "category": "Use Case Diagram"
+        },
+        {
+            "url": "periodic-table",
+            "name": "Periodic Table",
+            "description": "Explore the Periodic Table interactively with Syncfusion JavaScript Diagram. Color-coded elements, hover details, and dynamic highlighting by period and group make learning chemistry engaging.",
+            "category": "Use Case Diagram"
+        },
+        {
+            "url": "history-timeline",
+            "name": "History Timeline",
+            "description": "Explore Internet history with an interactive timeline built using Syncfusion JavaScript Diagram. Add, edit, and visualize key milestones with animated transitions and color-coded segments.",
+            "category": "Use Case Diagram"
+        },
+        {
+            "url": "funnel-diagram",
+            "name": "Funnel Diagram",
+            "description": "Infographic funnel diagram with customizable node shapes and colors, showing stage-wise conversion and cumulative rates to assess marketing performance.",
+            "category": "Use Case Diagram"
+        },
+        {
+            "url": "family-tree",
+            "name": "Family Tree Diagram",
+            "description": "Visualize family relationships with Syncfusion® EJ2 JavaScript Diagram. Arrange members in a complex hierarchical layout, showing names, tenure, and clear connections between spouses and children.",
+            "category": "Use Case Diagram"
+        },
+        {
+            "url": "serpentine-diagram",
+            "name": "Serpentine Diagram",
+            "description": "Visualizes a custom serpentine layout with the Diagram component, featuring 20 key medical breakthroughs that revolutionized healthcare (1796–1996).",
+            "category": "Use Case Diagram"
+        },
+        {
+            "url": "purchase-approval-workflow",
+            "name": "Purchase Approval Workflow",
+            "description": "This sample demonstrates an interactive purchase approval workflow that checks the budget first, then routes requests through manager approval, purchase processing, or rejection.",
+            "type": "new",
+            "category": "Real-time Diagrams"
+        },
+        {
+            "url": "angle-diagram",
+            "name": "Solar Panel Angle",
+            "description": "Demonstrate a smart solar panel tilt system using Syncfusion® EJ2 JavaScript Diagram. Interactively adjust panel angles, track efficiency, and optimize based on sun position and location.",
+            "category": "Real-time Diagrams"
+        },
+        {
+            "url": "pipeline-instrumentation-diagram",
+            "name": "P&ID Diagram",
+            "description": "Simulate a real-time chemical reactor P&ID using Syncfusion JavaScript Diagram. Control fluid flows, tank levels, and temperature with interactive elements and live animations.",
+            "category": "Real-time Diagrams"
+        },          
+        {
+            "url": "neural-network",
+            "name": "Neural Network",
+            "description": "Explore neural network architecture with Syncfusion JavaScript Diagram. Visualize layers, weights, and data flow with interactive nodes and animated connections.",
+            "category": "Real-time Diagrams"
+        },  
+        {
+            "url": "venn-diagram",
+            "name": "Venn Diagram",
+            "description": "This JavaScript Venn Diagram shows set relationships and overlapping data visualization for statistical analysis and logical comparisons.",
+            "category": "Real-time Diagrams"
+        },
+        {
+            "url": "network-diagram",
+            "name": "Network Diagram",
+            "description": "This sample visualizes graphical layout of a network diagram using diagram's Native(SVG) nodes feature.",
+            "category": "Real-time Diagrams"
+        },
+        {
+            "url": "fishbone-diagram",
+            "name": "Fishbone Diagram",
+            "description": "This sample visually represents a simple fishbone diagram (Ishikawa). Diagram nodes and annotations are used to define fishbone diagrams.",
+            "category": "Real-time Diagrams"
+        },
+        {
+            "url": "workflow-editor",
+            "name": "Workflow Diagram",
+            "description": "This sample visually represents a simple Workflow of a Travel Request Agency using Syncfusion<sup>®</sup> EJ2 TypeScript. The diagram includes BPMN nodes, connectors, and annotations to represent various diagram objects.",
+            "category": "Real-time Diagrams"
+        },
+        {
+            "url": "diagram-binding-treeview",
+            "name": "Diagram Binding with TreeView",
+            "description": "This example illustrates how to create a tree view and a diagram with a datasource. It provides support for selecting, adding, deleting, dragging and dropping, and editing annotations of the nodes during runtime. These actions will be reflected in the corresponding nodes of the tree view component.",
+            "category": "Real-time Diagrams"
+        },
+        {
+            "url": "flow-execution",
+            "name": "Flow Execution",
+            "description": "This sample  Different types of connectors and decorators are used to customize the appearance, path, and direction of the data flow.",
+            "category": "Real-time Diagrams"
+        }     
+        
+    ]
+}

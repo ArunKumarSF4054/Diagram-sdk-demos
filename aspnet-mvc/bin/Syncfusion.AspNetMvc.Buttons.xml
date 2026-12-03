@@ -1,0 +1,2998 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.AspNetMvc.Buttons</name>
+    </assembly>
+    <members>
+        <member name="P:Syncfusion.EJ2.Buttons.Button.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Button.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Button.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Button.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Button.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Button.Content">
+            <summary>
+            Defines the text `content` of the Button element.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Button.CssClass">
+            <summary>
+            Defines class/multiple classes separated by a space in the Button element. The Button types, styles, and
+            size can be defined by using
+            [`this`](https://ej2.syncfusion.com/documentation/button/how-to/create-a-block-button).
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Button.Disabled">
+            <summary>
+            Specifies a value that indicates whether the Button is `disabled` or not.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Button.EnableHtmlSanitizer">
+            <summary>
+            Specifies whether to enable the rendering of untrusted HTML values in the Button component.
+            If 'enableHtmlSanitizer' set to true, the component will sanitize any suspected untrusted strings and scripts before rendering them.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Button.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Button.EnableRepeat">
+            <summary>
+            Enables hold-to-repeat behavior on the Button when set to `true`.
+            While the button is held down (pointer or keyboard), repeated `clicked` events are fired
+            at the rate controlled by `repeatDelay` and `repeatInterval`.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Button.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Button.IconCss">
+            <summary>
+            Defines class/multiple classes separated by a space for the Button that is used to include an icon.
+            Buttons can also include font icon and sprite image.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Button.IconPosition">
+            <summary>
+            Positions the icon before/after the text content in the Button.
+            The possible values are:
+             Left: The icon will be positioned to the left of the text content.
+             Right: The icon will be positioned to the right of the text content.
+            </summary>
+            <value>
+            The default value is IconPosition.Left
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Button.IsPrimary">
+            <summary>
+            Allows the appearance of the Button to be enhanced and visually appealing when set to `true`.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Button.IsToggle">
+            <summary>
+            Makes the Button toggle, when set to `true`. When you click it, the state changes from normal to active.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Button.RepeatDelay">
+            <summary>
+            Specifies the delay in milliseconds before repeat firing begins after the initial press.
+            Only applicable when `enableRepeat` is `true`.
+            Changes to this property take effect on the next hold cycle.
+            </summary>
+            <value>
+            The default value is 400
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Button.RepeatInterval">
+            <summary>
+            Specifies the interval in milliseconds between repeated `clicked` fires during a hold.
+            When set to `0` (default), pointer repeat uses 100ms; keyboard repeat defers to the native OS rate.
+            Changes to this property take effect on the next hold cycle.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Button.Clicked">
+            <summary>
+            Triggers on every click fire — both the initial press and each repeat while the button is held.
+            The event argument carries `originalEvent` (the originating DOM event) and `isRepeat`
+            (`false` for the first press, `true` for subsequent repeat fires).
+            Only emitted when `enableRepeat` is `true`.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Button.Created">
+            <summary>
+            Triggers once the component rendering is completed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Button.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Buttons.ButtonBuilder">
+            <exclude />
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ButtonBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ButtonBuilder.Content(System.String)">
+            <summary>
+            Defines the text `content` of the Button element.
+            {% codeBlock src='button/content/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ButtonBuilder.CssClass(System.String)">
+            <summary>
+            Defines class/multiple classes separated by a space in the Button element. The Button types, styles, and
+            size can be defined by using
+            [`this`](https://ej2.syncfusion.com/documentation/button/how-to/create-a-block-button).
+            {% codeBlock src='button/cssClass/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ButtonBuilder.Disabled(System.Boolean)">
+            <summary>
+            Specifies a value that indicates whether the Button is `disabled` or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ButtonBuilder.EnableHtmlSanitizer(System.Boolean)">
+            <summary>
+            Specifies whether to enable the rendering of untrusted HTML values in the Button component.
+            If 'enableHtmlSanitizer' set to true, the component will sanitize any suspected untrusted strings and scripts before rendering them.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ButtonBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ButtonBuilder.EnableRepeat(System.Boolean)">
+            <summary>
+            Enables hold-to-repeat behavior on the Button when set to `true`.
+            While the button is held down (pointer or keyboard), repeated `clicked` events are fired
+            at the rate controlled by `repeatDelay` and `repeatInterval`.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ButtonBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ButtonBuilder.IconCss(System.String)">
+            <summary>
+            Defines class/multiple classes separated by a space for the Button that is used to include an icon.
+            Buttons can also include font icon and sprite image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ButtonBuilder.IconPosition(Syncfusion.EJ2.Buttons.IconPosition)">
+            <summary>
+            Positions the icon before/after the text content in the Button.
+            The possible values are:
+             Left: The icon will be positioned to the left of the text content.
+             Right: The icon will be positioned to the right of the text content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ButtonBuilder.IsPrimary(System.Boolean)">
+            <summary>
+            Allows the appearance of the Button to be enhanced and visually appealing when set to `true`.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ButtonBuilder.IsToggle(System.Boolean)">
+            <summary>
+            Makes the Button toggle, when set to `true`. When you click it, the state changes from normal to active.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ButtonBuilder.RepeatDelay(System.Double)">
+            <summary>
+            Specifies the delay in milliseconds before repeat firing begins after the initial press.
+            Only applicable when `enableRepeat` is `true`.
+            Changes to this property take effect on the next hold cycle.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ButtonBuilder.RepeatInterval(System.Double)">
+            <summary>
+            Specifies the interval in milliseconds between repeated `clicked` fires during a hold.
+            When set to `0` (default), pointer repeat uses 100ms; keyboard repeat defers to the native OS rate.
+            Changes to this property take effect on the next hold cycle.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ButtonBuilder.Clicked(System.String)">
+            <summary>
+            Triggers on every click fire — both the initial press and each repeat while the button is held.
+            The event argument carries `originalEvent` (the originating DOM event) and `isRepeat`
+            (`false` for the first press, `true` for subsequent repeat fires).
+            Only emitted when `enableRepeat` is `true`.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ButtonBuilder.Created(System.String)">
+            <summary>
+            Triggers once the component rendering is completed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ButtonBuilder.Click(System.String)">
+            <summary>
+            Allows Click Event
+            accepts string value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ButtonBuilder.Type(System.String)">
+            <summary>
+            Allows Type Property
+            accepts string value
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ButtonBuilder.HtmlAttributes(System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Buttons.IconPosition">
+            <summary>
+            Defines the icon position of button.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.IconPosition.Bottom">
+            <summary>
+            Positions the Icon at the bottom of the text content in the Button.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.IconPosition.Left">
+            <summary>
+            Positions the Icon at the left of the text content in the Button.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.IconPosition.Right">
+            <summary>
+            Positions the Icon at the right of the text content in the Button.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.IconPosition.Top">
+            <summary>
+            Positions the Icon at the top of the text content in the Button.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Buttons.LabelPosition">
+            <summary>
+            Defines the label position of CheckBox.
+            
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Buttons.RadioLabelPosition">
+            <summary>
+            Defines the label position of Radio Button.
+            
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Buttons.Selection">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Buttons.FabPosition">
+            <summary>
+            Defines the position of FAB (Floating Action Button) in target.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.FabPosition.BottomCenter">
+            <summary>
+            Places the FAB on the bottom-center position of the target.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.FabPosition.BottomLeft">
+            <summary>
+            Positions the FAB at the target's bottom left corner.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.FabPosition.BottomRight">
+            <summary>
+            Positions the FAB at the target's bottom right corner.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.FabPosition.MiddleCenter">
+            <summary>
+            Positions the FAB in the center of target.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.FabPosition.MiddleLeft">
+            <summary>
+            Positions the FAB in the middle of target's left side.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.FabPosition.MiddleRight">
+            <summary>
+            Positions the FAB in the middle of target's right side.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.FabPosition.TopCenter">
+            <summary>
+            Places the FAB on the top-center position of the target.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.FabPosition.TopLeft">
+            <summary>
+            Positions the FAB at the target's top left corner.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.FabPosition.TopRight">
+            <summary>
+            Positions the FAB at the target's top right corner.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Buttons.LinearDirection">
+            <summary>
+            Defines the speed dial action items display direction when mode is Linear.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.LinearDirection.Auto">
+            <summary>
+            Speed dial action items are displayed vertically above or below the button of Speed Dial based on the position.
+            If Position is TopRight, TopLeft, TopCenter, the items are displayed vertically below the button else above the button.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.LinearDirection.Down">
+            <summary>
+            Speed dial action items are displayed vertically below the button of Speed Dial.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.LinearDirection.Left">
+            <summary>
+            Speed dial action items are displayed horizontally on the button's left side.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.LinearDirection.Right">
+            <summary>
+            Speed dial action items are displayed horizontally on the button's right side.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.LinearDirection.Up">
+            <summary>
+            Speed dial action items are displayed vertically above the button of Speed Dial.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Buttons.SpeedDialMode">
+            <summary>
+            Defines the display mode of speed dial action items in SpeedDial
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.SpeedDialMode.Linear">
+            <summary>
+            SpeedDial items are displayed in linear order like list.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.SpeedDialMode.Radial">
+            <summary>
+            SpeedDial items are displayed like radial menu in radial direction (circular direction).
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Buttons.SpeedDialAnimationEffect">
+            <summary>
+            Defines the animation effect applied when open and close the speed dial items.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.SpeedDialAnimationEffect.Fade">
+            <summary>
+            SpeedDial open/close actions occur with the Fade animation effect.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.SpeedDialAnimationEffect.FadeZoom">
+            <summary>
+            SpeedDial open/close actions occur with the FadeZoom animation effect.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.SpeedDialAnimationEffect.FlipLeftDown">
+            <summary>
+            SpeedDial open/close actions occur with the FlipLeftDown animation effect.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.SpeedDialAnimationEffect.FlipLeftUp">
+            <summary>
+            SpeedDial open/close actions occur with the FlipLeftUp animation effect.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.SpeedDialAnimationEffect.FlipRightDown">
+            <summary>
+            SpeedDial open/close actions occur with the FlipRightDown animation effect.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.SpeedDialAnimationEffect.FlipRightUp">
+            <summary>
+            SpeedDial open/close actions occur with the FlipRightUp animation effect.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.SpeedDialAnimationEffect.FlipXDown">
+            <summary>
+            SpeedDial open/close actions occur with the FlipXDown animation effect.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.SpeedDialAnimationEffect.FlipXUp">
+            <summary>
+            SpeedDial open/close actions occur with the FlipXUp animation effect.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.SpeedDialAnimationEffect.FlipYLeft">
+            <summary>
+            SpeedDial open/close actions occur with the FlipYLeft animation effect.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.SpeedDialAnimationEffect.FlipYRight">
+            <summary>
+            SpeedDial open/close actions occur with the FlipYRight animation effect.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.SpeedDialAnimationEffect.None">
+            <summary>
+            SpeedDial open/close actions occur without any animation effect.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.SpeedDialAnimationEffect.SlideBottom">
+            <summary>
+            SpeedDial open/close actions occur with the SlideBottom animation effect.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.SpeedDialAnimationEffect.SlideLeft">
+            <summary>
+            SpeedDial open/close actions occur with the SlideLeft animation effect.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.SpeedDialAnimationEffect.SlideRight">
+            <summary>
+            SpeedDial open/close actions occur with the SlideRight animation effect.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.SpeedDialAnimationEffect.SlideTop">
+            <summary>
+            SpeedDial open/close actions occur with the SlideTop animation effect.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.SpeedDialAnimationEffect.Zoom">
+            <summary>
+            SpeedDial open/close actions occur with the Zoom animation effect.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Buttons.RadialDirection">
+            <summary>
+            Defines the speed dial action items  order, when mode is Radial.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.RadialDirection.AntiClockwise">
+            <summary>
+            SpeedDial items are shown in anti-clockwise direction.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.RadialDirection.Auto">
+            <summary>
+            SpeedDial items are shown clockwise or anti-clockwise based on the position.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Buttons.RadialDirection.Clockwise">
+            <summary>
+            SpeedDial items are arranged in clockwise direction.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.CheckBox.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.CheckBox.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.CheckBox.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.CheckBox.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.CheckBox.Checked">
+            <summary>
+            Specifies a value that indicates whether the CheckBox is `checked` or not.
+            When set to `true`, the CheckBox will be in `checked` state.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.CheckBox.CssClass">
+            <summary>
+            Defines class/multiple classes separated by a space in the CheckBox element.
+            You can add custom styles to the CheckBox by using this property.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.CheckBox.Disabled">
+            <summary>
+            Specifies a value that indicates whether the CheckBox is `disabled` or not.
+            When set to `true`, the CheckBox will be in `disabled` state.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.CheckBox.EnableHtmlSanitizer">
+            <summary>
+            Specifies whether to enable the rendering of untrusted HTML values in the CheckBox component.
+            If 'enableHtmlSanitizer' set to true, the component will sanitize any suspected untrusted strings and scripts before rendering them.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.CheckBox.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.CheckBox.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.CheckBox.HtmlAttributes">
+            <summary>
+            You can add the additional html attributes such as disabled, value etc., to the element.
+            If you configured both property and equivalent html attribute then the component considers the property value.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.CheckBox.Indeterminate">
+            <summary>
+            Specifies a value that indicates whether the CheckBox is in `indeterminate` state or not.
+            When set to `true`, the CheckBox will be in `indeterminate` state.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.CheckBox.Label">
+            <summary>
+            Defines the caption for the CheckBox, that describes the purpose of the CheckBox.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.CheckBox.LabelPosition">
+            <summary>
+            Positions label `before`/`after` the CheckBox.
+            The possible values are:
+             Before - The label is positioned to left of the CheckBox.
+             After - The label is positioned to right of the CheckBox.
+            </summary>
+            <value>
+            The default value is LabelPosition.After
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.CheckBox.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.CheckBox.Name">
+            <summary>
+            Defines `name` attribute for the CheckBox.
+            It is used to reference form data (CheckBox value) after a form is submitted.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.CheckBox.Value">
+            <summary>
+            Defines `value` attribute for the CheckBox.
+            It is a form data passed to the server when submitting the form.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.CheckBox.Change">
+            <summary>
+            Triggers when the CheckBox state has been changed by user interaction.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.CheckBox.Created">
+            <summary>
+            Triggers once the component rendering is completed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="T:Syncfusion.EJ2.Buttons.CheckBoxBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.CheckBoxBuilder.CssClass(System.String)">
+            <summary>
+            Defines class/multiple classes separated by a space in the CheckBox element.
+            You can add custom styles to the CheckBox by using this property.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.CheckBoxBuilder.Disabled(System.Boolean)">
+            <summary>
+            Specifies a value that indicates whether the CheckBox is `disabled` or not.
+            When set to `true`, the CheckBox will be in `disabled` state.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.CheckBoxBuilder.EnableHtmlSanitizer(System.Boolean)">
+            <summary>
+            Specifies whether to enable the rendering of untrusted HTML values in the CheckBox component.
+            If 'enableHtmlSanitizer' set to true, the component will sanitize any suspected untrusted strings and scripts before rendering them.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.CheckBoxBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.CheckBoxBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.CheckBoxBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            You can add the additional html attributes such as disabled, value etc., to the element.
+            If you configured both property and equivalent html attribute then the component considers the property value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.CheckBoxBuilder.Indeterminate(System.Boolean)">
+            <summary>
+            Specifies a value that indicates whether the CheckBox is in `indeterminate` state or not.
+            When set to `true`, the CheckBox will be in `indeterminate` state.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.CheckBoxBuilder.Label(System.String)">
+            <summary>
+            Defines the caption for the CheckBox, that describes the purpose of the CheckBox.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.CheckBoxBuilder.LabelPosition(Syncfusion.EJ2.Buttons.LabelPosition)">
+            <summary>
+            Positions label `before`/`after` the CheckBox.
+            The possible values are:
+             Before - The label is positioned to left of the CheckBox.
+             After - The label is positioned to right of the CheckBox.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.CheckBoxBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.CheckBoxBuilder.Name(System.String)">
+            <summary>
+            Defines `name` attribute for the CheckBox.
+            It is used to reference form data (CheckBox value) after a form is submitted.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.CheckBoxBuilder.Value(System.String)">
+            <summary>
+            Defines `value` attribute for the CheckBox.
+            It is a form data passed to the server when submitting the form.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.CheckBoxBuilder.Change(System.String)">
+            <summary>
+            Triggers when the CheckBox state has been changed by user interaction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.CheckBoxBuilder.Created(System.String)">
+            <summary>
+            Triggers once the component rendering is completed.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipCollection.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipCollection.AvatarIconCss">
+            <summary>
+            Specifies the icon CSS class for the avatar in the chip.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipCollection.AvatarText">
+            <summary>
+            Specifies the customized text value for the avatar in the chip.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipCollection.CssClass">
+            <summary>
+            Specifies the custom classes to be added to the chip element used to customize the ChipList component.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipCollection.Enabled">
+            <summary>
+            Specifies a value that indicates whether the chip component is enabled or not.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipCollection.HtmlAttributes">
+            <summary>
+            Specifies the additional HTML attributes, such as title, styles, class, id, and name, in a key-value pair format
+            and appended to the chip item element of the Chip component. If both the property and equivalent HTML attributes are configured,
+            then the component overrides the property value with the HTML attributes.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipCollection.LeadingIconCss">
+            <summary>
+            Specifies the leading icon CSS class for the chip.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipCollection.LeadingIconUrl">
+            <summary>
+            Specifies the leading icon url for the chip.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipCollection.Template">
+            <summary>
+            Specifies the template content to be rendered for each individual chip item. This template allows for the rendering of custom HTML elements, such as anchor tags, SVG icons, or other components, within each chip item.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipCollection.Text">
+            <summary>
+            Specifies the text content for the chip.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipCollection.TrailingIconCss">
+            <summary>
+            Specifies the trailing icon CSS class for the chip.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipCollection.TrailingIconUrl">
+            <summary>
+            Specifies the trailing icon url for the chip.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipCollection.Value">
+            <summary>
+            Defines the value of the chip.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipListChips.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListChips.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipListChips.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.AllowDragAndDrop">
+            <summary>
+            Specifies a boolean value that indicates whether the chip item can be dragged and reordered.
+            This enables drag-and-drop functionality within a single container or across multiple containers of chips when dragging is enabled.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.AvatarIconCss">
+            <summary>
+            Specifies the icon CSS class for the avatar in the chip.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.AvatarText">
+            <summary>
+            Specifies the customized text value for the avatar in the chip.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.Chips">
+            <summary>
+            This chips property helps to render ChipList component.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.CssClass">
+            <summary>
+            Specifies the custom classes to be added to the chip element used to customize the ChipList component.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.DragArea">
+            <summary>
+            Specifies the target in which the draggable element can be moved and dropped.
+            By default, the draggable element movement occurs in the page.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.EnableDelete">
+            <summary>
+            Enables or disables the delete functionality of a chip.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.Enabled">
+            <summary>
+            Specifies a value that indicates whether the chip component is enabled or not.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as aria labels, title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.LeadingIconCss">
+            <summary>
+            Specifies the leading icon CSS class for the chip.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.LeadingIconUrl">
+            <summary>
+            Specifies the leading icon url for the chip.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.SelectedChips">
+            <summary>
+            Sets or gets the selected chip items in the chip list.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.Selection">
+            <summary>
+            Defines the selection type of the chip. The available types are:
+              1. Input chip
+              2. Choice chip
+              3. Filter chip
+              4. Action chip
+            </summary>
+            <value>
+            The default value is Selection.None
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.Text">
+            <summary>
+            Specifies the text content for the chip.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.TrailingIconCss">
+            <summary>
+            Specifies the trailing icon CSS class for the chip.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.TrailingIconUrl">
+            <summary>
+            Specifies the trailing icon url for the chip.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.BeforeClick">
+            <summary>
+            Triggers before the click event of the chip is fired.
+            This event can be used to prevent the further process and restrict the click action over a chip.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.Click">
+            <summary>
+            Triggers when a chip is clicked.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.Created">
+            <summary>
+            Triggers when the component is created successfully.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.Delete">
+            <summary>
+            Fires before removing the chip element.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.Deleted">
+            <summary>
+            Triggers when the chip item is removed.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.DragStart">
+            <summary>
+            Fires when a chip item starts moving due to a drag action.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.DragStop">
+            <summary>
+            Fires when a chip item is reordered after completing a drag action.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.ChipList.Dragging">
+            <summary>
+            Fires while a chip item is being dragged.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="T:Syncfusion.EJ2.Buttons.ChipListBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.AllowDragAndDrop(System.Boolean)">
+            <summary>
+            Specifies a boolean value that indicates whether the chip item can be dragged and reordered.
+            This enables drag-and-drop functionality within a single container or across multiple containers of chips when dragging is enabled.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.AvatarIconCss(System.String)">
+            <summary>
+            Specifies the icon CSS class for the avatar in the chip.
+            {% codeBlock src='chips/avatarIconCss/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.AvatarText(System.String)">
+            <summary>
+            Specifies the customized text value for the avatar in the chip.
+            {% codeBlock src='chips/avatarText/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.Chips(System.Object)">
+            <summary>
+            This chips property helps to render ChipList component.
+            {% codeBlock src='chips/chips/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.Chips(System.String[])">
+            <summary>
+            This chips property helps to render ChipList component.
+            {% codeBlock src='chips/chips/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.Chips(System.Double[])">
+            <summary>
+            This chips property helps to render ChipList component.
+            {% codeBlock src='chips/chips/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.Chips(System.Collections.Generic.List{Syncfusion.EJ2.Buttons.ChipCollection})">
+            <summary>
+            This chips property helps to render ChipList component.
+            {% codeBlock src='chips/chips/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.CssClass(System.String)">
+            <summary>
+            Specifies the custom classes to be added to the chip element used to customize the ChipList component.
+            {% codeBlock src='chips/cssClass/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.DragArea(System.String)">
+            <summary>
+            Specifies the target in which the draggable element can be moved and dropped.
+            By default, the draggable element movement occurs in the page.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.EnableDelete(System.Boolean)">
+            <summary>
+            Enables or disables the delete functionality of a chip.
+            {% codeBlock src='chips/enableDelete/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.Enabled(System.Boolean)">
+            <summary>
+            Specifies a value that indicates whether the chip component is enabled or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as aria labels, title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            {% codeBlock src='chiplist/htmlAttributes/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.LeadingIconCss(System.String)">
+            <summary>
+            Specifies the leading icon CSS class for the chip.
+            {% codeBlock src='chips/leadingIconCss/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.LeadingIconUrl(System.String)">
+            <summary>
+            Specifies the leading icon url for the chip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.SelectedChips(System.Object)">
+            <summary>
+            Sets or gets the selected chip items in the chip list.
+            {% codeBlock src='chips/selectedChips/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.SelectedChips(System.String[])">
+            <summary>
+            Sets or gets the selected chip items in the chip list.
+            {% codeBlock src='chips/selectedChips/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.SelectedChips(System.Double[])">
+            <summary>
+            Sets or gets the selected chip items in the chip list.
+            {% codeBlock src='chips/selectedChips/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.SelectedChips(System.Double)">
+            <summary>
+            Sets or gets the selected chip items in the chip list.
+            {% codeBlock src='chips/selectedChips/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.Selection(Syncfusion.EJ2.Buttons.Selection)">
+            <summary>
+            Defines the selection type of the chip. The available types are:
+              1. Input chip
+              2. Choice chip
+              3. Filter chip
+              4. Action chip
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.Text(System.String)">
+            <summary>
+            Specifies the text content for the chip.
+            {% codeBlock src='chips/text/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.TrailingIconCss(System.String)">
+            <summary>
+            Specifies the trailing icon CSS class for the chip.
+            {% codeBlock src='chips/trailingIconCss/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.TrailingIconUrl(System.String)">
+            <summary>
+            Specifies the trailing icon url for the chip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.BeforeClick(System.String)">
+            <summary>
+            Triggers before the click event of the chip is fired.
+            This event can be used to prevent the further process and restrict the click action over a chip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.Click(System.String)">
+            <summary>
+            Triggers when a chip is clicked.
+            {% codeBlock src='chips/click/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.Created(System.String)">
+            <summary>
+            Triggers when the component is created successfully.
+            {% codeBlock src='chips/created/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.Delete(System.String)">
+            <summary>
+            Fires before removing the chip element.
+            {% codeBlock src='chips/delete/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.Deleted(System.String)">
+            <summary>
+            Triggers when the chip item is removed.
+            {% codeBlock src='chips/deleted/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.DragStart(System.String)">
+            <summary>
+            Fires when a chip item starts moving due to a drag action.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.DragStop(System.String)">
+            <summary>
+            Fires when a chip item is reordered after completing a drag action.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipListBuilder.Dragging(System.String)">
+            <summary>
+            Fires while a chip item is being dragged.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipCollectionBuilder.AvatarIconCss(System.String)">
+            <summary>
+            Specifies the icon CSS class for the avatar in the chip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipCollectionBuilder.AvatarText(System.String)">
+            <summary>
+            Specifies the customized text value for the avatar in the chip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipCollectionBuilder.CssClass(System.String)">
+            <summary>
+            Specifies the custom classes to be added to the chip element used to customize the ChipList component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipCollectionBuilder.Enabled(System.Boolean)">
+            <summary>
+            Specifies a value that indicates whether the chip component is enabled or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipCollectionBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Specifies the additional HTML attributes, such as title, styles, class, id, and name, in a key-value pair format
+            and appended to the chip item element of the Chip component. If both the property and equivalent HTML attributes are configured,
+            then the component overrides the property value with the HTML attributes.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipCollectionBuilder.LeadingIconCss(System.String)">
+            <summary>
+            Specifies the leading icon CSS class for the chip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipCollectionBuilder.LeadingIconUrl(System.String)">
+            <summary>
+            Specifies the leading icon url for the chip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipCollectionBuilder.Template(System.String)">
+            <summary>
+            Specifies the template content to be rendered for each individual chip item. This template allows for the rendering of custom HTML elements, such as anchor tags, SVG icons, or other components, within each chip item.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipCollectionBuilder.Text(System.String)">
+            <summary>
+            Specifies the text content for the chip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipCollectionBuilder.TrailingIconCss(System.String)">
+            <summary>
+            Specifies the trailing icon CSS class for the chip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipCollectionBuilder.TrailingIconUrl(System.String)">
+            <summary>
+            Specifies the trailing icon url for the chip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipCollectionBuilder.Value(System.String)">
+            <summary>
+            Defines the value of the chip.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.ChipCollectionBuilder.Value(System.Double)">
+            <summary>
+            Defines the value of the chip.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Fab.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Fab.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Fab.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Fab.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Fab.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Fab.Content">
+            <summary>
+            Defines the text `content` of the Button element.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Fab.CssClass">
+            <summary>
+            Defines class/multiple classes separated by a space in the Button element. The Button types, styles, and
+            size can be defined by using
+            [`this`](https://ej2.syncfusion.com/documentation/button/how-to/create-a-block-button).
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Fab.Disabled">
+            <summary>
+            Specifies a value that indicates whether the Button is `disabled` or not.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Fab.EnableHtmlSanitizer">
+            <summary>
+            Specifies whether to enable the rendering of untrusted HTML values in the Button component.
+            If 'enableHtmlSanitizer' set to true, the component will sanitize any suspected untrusted strings and scripts before rendering them.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Fab.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Fab.EnableRepeat">
+            <summary>
+            Enables hold-to-repeat behavior on the Button when set to `true`.
+            While the button is held down (pointer or keyboard), repeated `clicked` events are fired
+            at the rate controlled by `repeatDelay` and `repeatInterval`.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Fab.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Fab.IconCss">
+            <summary>
+            Defines class/multiple classes separated by a space for the Button that is used to include an icon.
+            Buttons can also include font icon and sprite image.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Fab.IconPosition">
+            <summary>
+            Positions the icon before/after the text content in the Button.
+            The possible values are:
+             Left: The icon will be positioned to the left of the text content.
+             Right: The icon will be positioned to the right of the text content.
+            </summary>
+            <value>
+            The default value is IconPosition.Left
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Fab.IsPrimary">
+            <summary>
+            Defines whether to apply primary style for FAB.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Fab.IsToggle">
+            <summary>
+            Makes the Button toggle, when set to `true`. When you click it, the state changes from normal to active.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Fab.Position">
+            <summary>
+            Defines the position of the FAB relative to target.
+            The possible values are:
+             TopLeft: Positions the FAB at the target's top left corner.
+             TopCenter: Positions the FAB at the target's top left corner.
+             TopRight: Positions the FAB at the target's top left corner.
+             MiddleLeft: Positions the FAB at the target's top left corner.
+             MiddleCenter: Positions the FAB at the target's top left corner.
+             MiddleRight: Positions the FAB at the target's top left corner.
+             BottomLeft: Positions the FAB at the target's top left corner.
+             BottomCenter: Places the FAB on the bottom-center position of the target.
+             BottomRight: Positions the FAB at the target's bottom right corner.
+            </summary>
+            <value>
+            The default value is FabPosition.BottomRight
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Fab.RepeatDelay">
+            <summary>
+            Specifies the delay in milliseconds before repeat firing begins after the initial press.
+            Only applicable when `enableRepeat` is `true`.
+            Changes to this property take effect on the next hold cycle.
+            </summary>
+            <value>
+            The default value is 400
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Fab.RepeatInterval">
+            <summary>
+            Specifies the interval in milliseconds between repeated `clicked` fires during a hold.
+            When set to `0` (default), pointer repeat uses 100ms; keyboard repeat defers to the native OS rate.
+            Changes to this property take effect on the next hold cycle.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Fab.Target">
+            <summary>
+            Defines the selector that points to an element in which the FAB will be positioned.
+            By default, FAB is positioned based on viewport of browser.
+            The target element must have relative position, else FAB will get positioned based on the closest element which has relative position.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Fab.Visible">
+            <summary>
+            Defines whether the fab is visible or hidden.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Fab.Clicked">
+            <summary>
+            Triggers on every click fire — both the initial press and each repeat while the button is held.
+            The event argument carries `originalEvent` (the originating DOM event) and `isRepeat`
+            (`false` for the first press, `true` for subsequent repeat fires).
+            Only emitted when `enableRepeat` is `true`.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Fab.Created">
+            <summary>
+            Triggers once the component rendering is completed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Fab.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Buttons.FabBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.FabBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.FabBuilder.Content(System.String)">
+            <summary>
+            Defines the text `content` of the Button element.
+            {% codeBlock src='button/content/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.FabBuilder.CssClass(System.String)">
+            <summary>
+            Defines class/multiple classes separated by a space in the Button element. The Button types, styles, and
+            size can be defined by using
+            [`this`](https://ej2.syncfusion.com/documentation/button/how-to/create-a-block-button).
+            {% codeBlock src='button/cssClass/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.FabBuilder.Disabled(System.Boolean)">
+            <summary>
+            Specifies a value that indicates whether the Button is `disabled` or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.FabBuilder.EnableHtmlSanitizer(System.Boolean)">
+            <summary>
+            Specifies whether to enable the rendering of untrusted HTML values in the Button component.
+            If 'enableHtmlSanitizer' set to true, the component will sanitize any suspected untrusted strings and scripts before rendering them.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.FabBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.FabBuilder.EnableRepeat(System.Boolean)">
+            <summary>
+            Enables hold-to-repeat behavior on the Button when set to `true`.
+            While the button is held down (pointer or keyboard), repeated `clicked` events are fired
+            at the rate controlled by `repeatDelay` and `repeatInterval`.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.FabBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.FabBuilder.IconCss(System.String)">
+            <summary>
+            Defines class/multiple classes separated by a space for the Button that is used to include an icon.
+            Buttons can also include font icon and sprite image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.FabBuilder.IconPosition(Syncfusion.EJ2.Buttons.IconPosition)">
+            <summary>
+            Positions the icon before/after the text content in the Button.
+            The possible values are:
+             Left: The icon will be positioned to the left of the text content.
+             Right: The icon will be positioned to the right of the text content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.FabBuilder.IsPrimary(System.Boolean)">
+            <summary>
+            Defines whether to apply primary style for FAB.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.FabBuilder.IsToggle(System.Boolean)">
+            <summary>
+            Makes the Button toggle, when set to `true`. When you click it, the state changes from normal to active.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.FabBuilder.Position(Syncfusion.EJ2.Buttons.FabPosition)">
+            <summary>
+            Defines the position of the FAB relative to target.
+            The possible values are:
+             TopLeft: Positions the FAB at the target's top left corner.
+             TopCenter: Positions the FAB at the target's top left corner.
+             TopRight: Positions the FAB at the target's top left corner.
+             MiddleLeft: Positions the FAB at the target's top left corner.
+             MiddleCenter: Positions the FAB at the target's top left corner.
+             MiddleRight: Positions the FAB at the target's top left corner.
+             BottomLeft: Positions the FAB at the target's top left corner.
+             BottomCenter: Places the FAB on the bottom-center position of the target.
+             BottomRight: Positions the FAB at the target's bottom right corner.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.FabBuilder.RepeatDelay(System.Double)">
+            <summary>
+            Specifies the delay in milliseconds before repeat firing begins after the initial press.
+            Only applicable when `enableRepeat` is `true`.
+            Changes to this property take effect on the next hold cycle.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.FabBuilder.RepeatInterval(System.Double)">
+            <summary>
+            Specifies the interval in milliseconds between repeated `clicked` fires during a hold.
+            When set to `0` (default), pointer repeat uses 100ms; keyboard repeat defers to the native OS rate.
+            Changes to this property take effect on the next hold cycle.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.FabBuilder.Target(System.String)">
+            <summary>
+            Defines the selector that points to an element in which the FAB will be positioned.
+            By default, FAB is positioned based on viewport of browser.
+            The target element must have relative position, else FAB will get positioned based on the closest element which has relative position.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.FabBuilder.Visible(System.Boolean)">
+            <summary>
+            Defines whether the fab is visible or hidden.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.FabBuilder.Clicked(System.String)">
+            <summary>
+            Triggers on every click fire — both the initial press and each repeat while the button is held.
+            The event argument carries `originalEvent` (the originating DOM event) and `isRepeat`
+            (`false` for the first press, `true` for subsequent repeat fires).
+            Only emitted when `enableRepeat` is `true`.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.FabBuilder.Created(System.String)">
+            <summary>
+            Triggers once the component rendering is completed.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.RadioButton.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.RadioButton.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.RadioButton.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.RadioButton.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.RadioButton.Checked">
+            <summary>
+            Specifies a value that indicates whether the RadioButton is `checked` or not.
+            When set to `true`, the RadioButton will be in `checked` state.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.RadioButton.CssClass">
+            <summary>
+            Defines class/multiple classes separated by a space in the RadioButton element.
+            You can add custom styles to the RadioButton by using this property.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.RadioButton.Disabled">
+            <summary>
+            Specifies a value that indicates whether the RadioButton is `disabled` or not.
+            When set to `true`, the RadioButton will be in `disabled` state.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.RadioButton.EnableHtmlSanitizer">
+            <summary>
+            Specifies whether to enable the rendering of untrusted HTML values in the Radio Button component.
+            If 'enableHtmlSanitizer' set to true, the component will sanitize any suspected untrusted strings and scripts before rendering them.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.RadioButton.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.RadioButton.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.RadioButton.HtmlAttributes">
+            <summary>
+            You can add the additional html attributes such as disabled, value etc., to the element.
+            If you configured both property and equivalent html attribute then the component considers the property value.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.RadioButton.Label">
+            <summary>
+            Defines the caption for the RadioButton, that describes the purpose of the RadioButton.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.RadioButton.LabelPosition">
+            <summary>
+            Positions label `before`/`after` the RadioButton.
+            The possible values are:
+             Before: The label is positioned to left of the RadioButton.
+             After: The label is positioned to right of the RadioButton.
+            </summary>
+            <value>
+            The default value is RadioLabelPosition.After
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.RadioButton.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.RadioButton.Name">
+            <summary>
+            Defines `name` attribute for the RadioButton.
+            It is used to reference form data (RadioButton value) after a form is submitted.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.RadioButton.Value">
+            <summary>
+            Defines `value` attribute for the RadioButton.
+            It is a form data passed to the server when submitting the form.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.RadioButton.Change">
+            <summary>
+            Event trigger when the RadioButton state has been changed by user interaction.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.RadioButton.Created">
+            <summary>
+            Triggers once the component rendering is completed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="T:Syncfusion.EJ2.Buttons.RadioButtonBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.RadioButtonBuilder.CssClass(System.String)">
+            <summary>
+            Defines class/multiple classes separated by a space in the RadioButton element.
+            You can add custom styles to the RadioButton by using this property.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.RadioButtonBuilder.Disabled(System.Boolean)">
+            <summary>
+            Specifies a value that indicates whether the RadioButton is `disabled` or not.
+            When set to `true`, the RadioButton will be in `disabled` state.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.RadioButtonBuilder.EnableHtmlSanitizer(System.Boolean)">
+            <summary>
+            Specifies whether to enable the rendering of untrusted HTML values in the Radio Button component.
+            If 'enableHtmlSanitizer' set to true, the component will sanitize any suspected untrusted strings and scripts before rendering them.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.RadioButtonBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.RadioButtonBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.RadioButtonBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            You can add the additional html attributes such as disabled, value etc., to the element.
+            If you configured both property and equivalent html attribute then the component considers the property value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.RadioButtonBuilder.Label(System.String)">
+            <summary>
+            Defines the caption for the RadioButton, that describes the purpose of the RadioButton.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.RadioButtonBuilder.LabelPosition(Syncfusion.EJ2.Buttons.RadioLabelPosition)">
+            <summary>
+            Positions label `before`/`after` the RadioButton.
+            The possible values are:
+             Before: The label is positioned to left of the RadioButton.
+             After: The label is positioned to right of the RadioButton.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.RadioButtonBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.RadioButtonBuilder.Name(System.String)">
+            <summary>
+            Defines `name` attribute for the RadioButton.
+            It is used to reference form data (RadioButton value) after a form is submitted.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.RadioButtonBuilder.Value(System.String)">
+            <summary>
+            Defines `value` attribute for the RadioButton.
+            It is a form data passed to the server when submitting the form.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.RadioButtonBuilder.Change(System.String)">
+            <summary>
+            Event trigger when the RadioButton state has been changed by user interaction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.RadioButtonBuilder.Created(System.String)">
+            <summary>
+            Triggers once the component rendering is completed.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDialRadialSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDialRadialSettings.Direction">
+            <summary>
+            Defines speed dial action items placement order.
+            The possible values are
+             Clockwise
+             AntiClockwise
+             Auto
+            </summary>
+            <value>
+            The default value is RadialDirection.Auto
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDialRadialSettings.EndAngle">
+            <summary>
+            Defines end angle of speed dial items placement. The accepted value range is 0 to 360.
+            When a value is outside the accepted value range, then the provided value is ignored, and the angle is calculated based on the position.
+            </summary>
+            <value>
+            The default value is -1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDialRadialSettings.Offset">
+            <summary>
+            Defines distance of speed dial items placement from the button of Speed Dial.
+            </summary>
+            <value>
+            The default value is "100px"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDialRadialSettings.StartAngle">
+            <summary>
+            Defines start angle of speed dial items placement. The accepted value range is 0 to 360.
+            When a value is outside the accepted value range, then the provided value is ignored, and the angle is calculated based on the position.
+            </summary>
+            <value>
+            The default value is -1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDialRadialSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDialRadialSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.Animation">
+            <summary>
+            Provides options to customize the animation applied while opening and closing the popup of speed dial
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.CloseIconCss">
+            <summary>
+            Defines one or more CSS classes to include an icon or image to denote the speed dial is opened and displaying menu items.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.Content">
+            <summary>
+            Defines the content for the button of SpeedDial.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.CssClass">
+            <summary>
+            Defines one or more CSS classes to customize the appearance of SpeedDial.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.Direction">
+            <summary>
+            Defines the speed dial item display direction when mode is linear .
+            The possible values are
+             Up
+             Down
+             Left
+             Right
+             Auto
+            </summary>
+            <value>
+            The default value is LinearDirection.Auto
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.Disabled">
+            <summary>
+            Defines whether to enable or disable the SpeedDial.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.IconPosition">
+            <summary>
+            Defines the position of icon in the button of speed dial.
+            The possible values are:
+             Left
+             Right
+            </summary>
+            <value>
+            The default value is IconPosition.Left
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.IsPrimary">
+            <summary>
+            Specifies whether the SpeedDial acts as the primary.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.ItemTemplate">
+            <summary>
+            Defines the template content for the speed dial item.
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.Items">
+            <summary>
+            Defines the list of SpeedDial items.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.Modal">
+            <summary>
+            Defines whether the speed dial popup can be displayed as modal or modal less.
+            When enabled, the Speed dial creates an overlay that disables interaction with other elements other than speed dial items.
+            If user clicks anywhere other than speed dial items then popup will get closed.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.Mode">
+            <summary>
+            Defines the display mode of speed dial action items.
+            The possible values are:
+             Linear
+             Radial
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is SpeedDialMode.Linear
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.OpenIconCss">
+            <summary>
+            Defines one or more CSS classes to include an icon or image for the button of SpeedDial when it's closed.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.OpensOnHover">
+            <summary>
+            Defines whether to open the popup when the button of SpeedDial is hovered.
+            By default, SpeedDial opens popup on click action.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.PopupTemplate">
+            <summary>
+            Defines a template content for popup of SpeedDial.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.Position">
+            <summary>
+            Defines the position of the button of Speed Dial relative to target.
+            Defines the position of the FAB relative to target.
+            The possible values are:
+             TopLeft: Positions the FAB at the target's top left corner.
+             TopCenter: Positions the FAB at the target's top left corner.
+             TopRight: Positions the FAB at the target's top left corner.
+             MiddleLeft: Positions the FAB at the target's top left corner.
+             MiddleCenter: Positions the FAB at the target's top left corner.
+             MiddleRight: Positions the FAB at the target's top left corner.
+             BottomLeft: Positions the FAB at the target's top left corner.
+             BottomCenter: Places the FAB on the bottom-center position of the target.
+             BottomRight: Positions the FAB at the target's bottom right corner.
+            </summary>
+            <value>
+            The default value is FabPosition.BottomRight
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.RadialSettings">
+            <summary>
+            Provides the options to customize the speed dial action buttons when mode of speed dial is radial
+            <code><![CDATA[
+            ]]></code>
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.Target">
+            <summary>
+            Defines the selector that points to the element in which the button of SpeedDial will be positioned.
+            By default button is positioned based on viewport of browser.
+            The target element must have relative position, else Button will get positioned based on the closest element which has relative position.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.Visible">
+            <summary>
+            Defines whether the SpeedDial is visible or hidden.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.BeforeClose">
+            <summary>
+            Event callback that is raised before the speed dial popup is closed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.BeforeItemRender">
+            <summary>
+            Event callback that is raised before rendering the speed dial item.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.BeforeOpen">
+            <summary>
+            Event callback that is raised before the speed dial popup is opened.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.Clicked">
+            <summary>
+            Event callback that is raised when a speed dial action item is clicked.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.Created">
+            <summary>
+            Event callback that is raised after rendering the speed dial.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.OnClose">
+            <summary>
+            Event callback that is raised when the SpeedDial popup is closed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.OnOpen">
+            <summary>
+            Event callback that is raised when the SpeedDial popup is opened.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDial.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDialAnimationSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDialAnimationSettings.Delay">
+            <summary>
+            Defines the delay before starting the animation.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDialAnimationSettings.Duration">
+            <summary>
+            Defines the duration in milliseconds that the animation takes to open or close the popup.
+            </summary>
+            <value>
+            The default value is 400
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDialAnimationSettings.Effect">
+            <summary>
+            Defines  the type of animation effect used for opening and closing of the Speed Dial items.
+            </summary>
+            <value>
+            The default value is SpeedDialAnimationEffect.Fade
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDialAnimationSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDialAnimationSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="T:Syncfusion.EJ2.Buttons.SpeedDialBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.Animation(Syncfusion.EJ2.Buttons.SpeedDialAnimationSettings)">
+            <summary>
+            Provides options to customize the animation applied while opening and closing the popup of speed dial
+            {% codeBlock src='speeddial/animation/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.CloseIconCss(System.String)">
+            <summary>
+            Defines one or more CSS classes to include an icon or image to denote the speed dial is opened and displaying menu items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.Content(System.String)">
+            <summary>
+            Defines the content for the button of SpeedDial.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.CssClass(System.String)">
+            <summary>
+            Defines one or more CSS classes to customize the appearance of SpeedDial.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.Direction(Syncfusion.EJ2.Buttons.LinearDirection)">
+            <summary>
+            Defines the speed dial item display direction when mode is linear .
+            The possible values are
+             Up
+             Down
+             Left
+             Right
+             Auto
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.Disabled(System.Boolean)">
+            <summary>
+            Defines whether to enable or disable the SpeedDial.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.IconPosition(Syncfusion.EJ2.Buttons.IconPosition)">
+            <summary>
+            Defines the position of icon in the button of speed dial.
+            The possible values are:
+             Left
+             Right
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.IsPrimary(System.Boolean)">
+            <summary>
+            Specifies whether the SpeedDial acts as the primary.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.ItemTemplate(System.String)">
+            <summary>
+            Defines the template content for the speed dial item.
+            {% codeBlock src='speeddial/itemTemplate/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.Items(System.Collections.Generic.List{Syncfusion.EJ2.Buttons.SpeedDialItem})">
+            <summary>
+            Defines the list of SpeedDial items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.Modal(System.Boolean)">
+            <summary>
+            Defines whether the speed dial popup can be displayed as modal or modal less.
+            When enabled, the Speed dial creates an overlay that disables interaction with other elements other than speed dial items.
+            If user clicks anywhere other than speed dial items then popup will get closed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.Mode(Syncfusion.EJ2.Buttons.SpeedDialMode)">
+            <summary>
+            Defines the display mode of speed dial action items.
+            The possible values are:
+             Linear
+             Radial
+            {% codeBlock src='speeddial/mode/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.OpenIconCss(System.String)">
+            <summary>
+            Defines one or more CSS classes to include an icon or image for the button of SpeedDial when it's closed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.OpensOnHover(System.Boolean)">
+            <summary>
+            Defines whether to open the popup when the button of SpeedDial is hovered.
+            By default, SpeedDial opens popup on click action.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.PopupTemplate(System.String)">
+            <summary>
+            Defines a template content for popup of SpeedDial.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.Position(Syncfusion.EJ2.Buttons.FabPosition)">
+            <summary>
+            Defines the position of the button of Speed Dial relative to target.
+            Defines the position of the FAB relative to target.
+            The possible values are:
+             TopLeft: Positions the FAB at the target's top left corner.
+             TopCenter: Positions the FAB at the target's top left corner.
+             TopRight: Positions the FAB at the target's top left corner.
+             MiddleLeft: Positions the FAB at the target's top left corner.
+             MiddleCenter: Positions the FAB at the target's top left corner.
+             MiddleRight: Positions the FAB at the target's top left corner.
+             BottomLeft: Positions the FAB at the target's top left corner.
+             BottomCenter: Places the FAB on the bottom-center position of the target.
+             BottomRight: Positions the FAB at the target's bottom right corner.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.RadialSettings(Syncfusion.EJ2.Buttons.SpeedDialRadialSettings)">
+            <summary>
+            Provides the options to customize the speed dial action buttons when mode of speed dial is radial
+            {% codeBlock src='speeddial/radialSettings/index.md' %}{% endcodeBlock %}
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.Target(System.String)">
+            <summary>
+            Defines the selector that points to the element in which the button of SpeedDial will be positioned.
+            By default button is positioned based on viewport of browser.
+            The target element must have relative position, else Button will get positioned based on the closest element which has relative position.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.Visible(System.Boolean)">
+            <summary>
+            Defines whether the SpeedDial is visible or hidden.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.BeforeClose(System.String)">
+            <summary>
+            Event callback that is raised before the speed dial popup is closed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.BeforeItemRender(System.String)">
+            <summary>
+            Event callback that is raised before rendering the speed dial item.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.BeforeOpen(System.String)">
+            <summary>
+            Event callback that is raised before the speed dial popup is opened.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.Clicked(System.String)">
+            <summary>
+            Event callback that is raised when a speed dial action item is clicked.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.Created(System.String)">
+            <summary>
+            Event callback that is raised after rendering the speed dial.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.OnClose(System.String)">
+            <summary>
+            Event callback that is raised when the SpeedDial popup is closed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialBuilder.OnOpen(System.String)">
+            <summary>
+            Event callback that is raised when the SpeedDial popup is opened.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDialItem.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDialItem.Disabled">
+            <summary>
+            Defines whether to enable or disable the SpeedDialItem.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDialItem.IconCss">
+            <summary>
+            Defines one or more CSS classes to include an icon or image in speed dial item.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDialItem.Id">
+            <summary>
+            Defines a unique value for the SpeedDialItem which can be used to identify the item in event args.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDialItem.Text">
+            <summary>
+            Defines the text content of SpeedDialItem.
+            Text won't be visible when mode is Radial.
+            Also, in Linear mode, text won't be displayed when direction is Left or Right.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDialItem.Title">
+            <summary>
+            Defines the title of SpeedDialItem to display tooltip.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDialItem.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDialItems.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialItems.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.SpeedDialItems.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialRadialSettingsBuilder.Direction(Syncfusion.EJ2.Buttons.RadialDirection)">
+            <summary>
+            Defines speed dial action items placement order.
+            The possible values are
+             Clockwise
+             AntiClockwise
+             Auto
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialRadialSettingsBuilder.EndAngle(System.Int32)">
+            <summary>
+            Defines end angle of speed dial items placement. The accepted value range is 0 to 360.
+            When a value is outside the accepted value range, then the provided value is ignored, and the angle is calculated based on the position.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialRadialSettingsBuilder.Offset(System.String)">
+            <summary>
+            Defines distance of speed dial items placement from the button of Speed Dial.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialRadialSettingsBuilder.StartAngle(System.Int32)">
+            <summary>
+            Defines start angle of speed dial items placement. The accepted value range is 0 to 360.
+            When a value is outside the accepted value range, then the provided value is ignored, and the angle is calculated based on the position.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialAnimationSettingsBuilder.Delay(System.Int32)">
+            <summary>
+            Defines the delay before starting the animation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialAnimationSettingsBuilder.Duration(System.Int32)">
+            <summary>
+            Defines the duration in milliseconds that the animation takes to open or close the popup.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialAnimationSettingsBuilder.Effect(Syncfusion.EJ2.Buttons.SpeedDialAnimationEffect)">
+            <summary>
+            Defines  the type of animation effect used for opening and closing of the Speed Dial items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialItemBuilder.Disabled(System.Boolean)">
+            <summary>
+            Defines whether to enable or disable the SpeedDialItem.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialItemBuilder.IconCss(System.String)">
+            <summary>
+            Defines one or more CSS classes to include an icon or image in speed dial item.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialItemBuilder.Id(System.String)">
+            <summary>
+            Defines a unique value for the SpeedDialItem which can be used to identify the item in event args.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialItemBuilder.Text(System.String)">
+            <summary>
+            Defines the text content of SpeedDialItem.
+            Text won't be visible when mode is Radial.
+            Also, in Linear mode, text won't be displayed when direction is Left or Right.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SpeedDialItemBuilder.Title(System.String)">
+            <summary>
+            Defines the title of SpeedDialItem to display tooltip.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Switch.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Switch.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Switch.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Switch.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Switch.Checked">
+            <summary>
+            Specifies a value that indicates whether the Switch is `checked` or not.
+            When set to `true`, the Switch will be in `checked` state.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Switch.CssClass">
+            <summary>
+            You can add custom styles to the Switch by using this property.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Switch.Disabled">
+            <summary>
+            Specifies a value that indicates whether the Switch is `disabled` or not.
+            When set to `true`, the Switch will be in `disabled` state.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Switch.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Switch.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Switch.HtmlAttributes">
+            <summary>
+            You can add the additional html attributes such as disabled, value etc., to the element.
+            If you configured both property and equivalent html attribute then the component considers the property value.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Switch.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Switch.Name">
+            <summary>
+            Defines `name` attribute for the Switch.
+            It is used to reference form data (Switch value) after a form is submitted.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Switch.OffLabel">
+            <summary>
+            Specifies a text that indicates the Switch is in unchecked state.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Switch.OnLabel">
+            <summary>
+            Specifies a text that indicates the Switch is in checked state.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Switch.Value">
+            <summary>
+            Defines `value` attribute for the Switch.
+            It is a form data passed to the server when submitting the form.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Switch.BeforeChange">
+            <summary>
+            This event is triggered before the state of the switch is changed in the Switch component.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Switch.Change">
+            <summary>
+            Triggers when Switch state has been changed by user interaction.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Buttons.Switch.Created">
+            <summary>
+            Triggers once the component rendering is completed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="T:Syncfusion.EJ2.Buttons.SwitchBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SwitchBuilder.CssClass(System.String)">
+            <summary>
+            You can add custom styles to the Switch by using this property.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SwitchBuilder.Disabled(System.Boolean)">
+            <summary>
+            Specifies a value that indicates whether the Switch is `disabled` or not.
+            When set to `true`, the Switch will be in `disabled` state.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SwitchBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SwitchBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SwitchBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            You can add the additional html attributes such as disabled, value etc., to the element.
+            If you configured both property and equivalent html attribute then the component considers the property value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SwitchBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SwitchBuilder.Name(System.String)">
+            <summary>
+            Defines `name` attribute for the Switch.
+            It is used to reference form data (Switch value) after a form is submitted.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SwitchBuilder.OffLabel(System.String)">
+            <summary>
+            Specifies a text that indicates the Switch is in unchecked state.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SwitchBuilder.OnLabel(System.String)">
+            <summary>
+            Specifies a text that indicates the Switch is in checked state.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SwitchBuilder.Value(System.String)">
+            <summary>
+            Defines `value` attribute for the Switch.
+            It is a form data passed to the server when submitting the form.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SwitchBuilder.BeforeChange(System.String)">
+            <summary>
+            This event is triggered before the state of the switch is changed in the Switch component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SwitchBuilder.Change(System.String)">
+            <summary>
+            Triggers when Switch state has been changed by user interaction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Buttons.SwitchBuilder.Created(System.String)">
+            <summary>
+            Triggers once the component rendering is completed.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.EJ2">
+            <exclude />
+            <exclude />
+            <exclude />
+            <exclude />
+            <exclude />
+            <exclude />
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Button(System.String)">
+            <summary>
+             Represents the Angular Button Component. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Button(System.String,Syncfusion.EJ2.Buttons.Button)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Button(System.String,Syncfusion.EJ2.Buttons.Button,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.CheckBox(System.String)">
+            <summary>
+             Represents the Angular CheckBox Component. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.CheckBox(System.String,Syncfusion.EJ2.Buttons.CheckBox)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.CheckBox(System.String,Syncfusion.EJ2.Buttons.CheckBox,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.ChipList(System.String)">
+            <summary>
+             Represents the Essential JS 2 Angular ChipList Component. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.ChipList(System.String,Syncfusion.EJ2.Buttons.ChipList)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.ChipList(System.String,Syncfusion.EJ2.Buttons.ChipList,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Fab(System.String)">
+            <summary>
+             Represents the Angular Fab Component. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Fab(System.String,Syncfusion.EJ2.Buttons.Fab)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Fab(System.String,Syncfusion.EJ2.Buttons.Fab,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.RadioButton(System.String)">
+            <summary>
+             Represents the Angular RadioButton Component. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.RadioButton(System.String,Syncfusion.EJ2.Buttons.RadioButton)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.RadioButton(System.String,Syncfusion.EJ2.Buttons.RadioButton,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.SpeedDial(System.String)">
+            <summary>
+             Represents the Angular SpeedDial Component. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.SpeedDial(System.String,Syncfusion.EJ2.Buttons.SpeedDial)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.SpeedDial(System.String,Syncfusion.EJ2.Buttons.SpeedDial,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Switch(System.String)">
+            <summary>
+             Represents the Angular Switch Component. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Switch(System.String,Syncfusion.EJ2.Buttons.Switch)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.Switch(System.String,Syncfusion.EJ2.Buttons.Switch,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.CheckBoxForExtension">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.RadioButtonForExtension">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.SwitchForExtension">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.ButtonsExtensions">
+            <summary>
+            Extension methods for EJ2Base that expose Buttons component builders.
+            Drop this file into your Buttons project — no changes to existing Helper files needed.
+            Requires: Output, Context, and getContext() to be public on EJ2Base in the Base assembly.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ButtonsExtensions.Button(Syncfusion.EJ2.EJ2Base,System.String)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.ButtonsExtensions.Button(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Buttons.Button)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.ButtonsExtensions.Button(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Buttons.Button,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.ButtonsExtensions.CheckBox(Syncfusion.EJ2.EJ2Base,System.String)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.ButtonsExtensions.CheckBox(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Buttons.CheckBox)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.ButtonsExtensions.CheckBox(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Buttons.CheckBox,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.ButtonsExtensions.ChipList(Syncfusion.EJ2.EJ2Base,System.String)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.ButtonsExtensions.ChipList(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Buttons.ChipList)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.ButtonsExtensions.ChipList(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Buttons.ChipList,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.ButtonsExtensions.Fab(Syncfusion.EJ2.EJ2Base,System.String)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.ButtonsExtensions.Fab(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Buttons.Fab)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.ButtonsExtensions.Fab(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Buttons.Fab,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.ButtonsExtensions.RadioButton(Syncfusion.EJ2.EJ2Base,System.String)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.ButtonsExtensions.RadioButton(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Buttons.RadioButton)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.ButtonsExtensions.RadioButton(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Buttons.RadioButton,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.ButtonsExtensions.SpeedDial(Syncfusion.EJ2.EJ2Base,System.String)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.ButtonsExtensions.SpeedDial(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Buttons.SpeedDial)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.ButtonsExtensions.SpeedDial(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Buttons.SpeedDial,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.ButtonsExtensions.Switch(Syncfusion.EJ2.EJ2Base,System.String)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.ButtonsExtensions.Switch(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Buttons.Switch)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.ButtonsExtensions.Switch(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Buttons.Switch,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+    </members>
+</doc>

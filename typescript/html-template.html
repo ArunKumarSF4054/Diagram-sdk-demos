@@ -1,0 +1,781 @@
+<div class="control-section">
+    <style>
+        .workflow-sample {
+            width: 100%;
+            height: 560px;
+            background: #edf2f7;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .workflow-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 245px;
+            height: 100%;
+        }
+
+        .diagram-pane {
+            position: relative;
+            min-width: 0;
+            background: #edf2f7;
+        }
+
+        .property-actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 8px;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #edf1f5;
+}
+
+.property-actions button {
+    min-height: 40px;
+    border: 0;
+    border-radius: 9px;
+    padding: 9px 13px;
+    font-size: 12px;
+    font-weight: 650;
+    line-height: 1;
+    cursor: pointer;
+    transition:
+        transform 0.18s ease,
+        box-shadow 0.18s ease,
+        background-color 0.18s ease;
+}
+
+.property-actions button:hover {
+    transform: translateY(-1px);
+}
+
+.property-actions button:focus-visible {
+    outline: 2px solid #818cf8;
+    outline-offset: 2px;
+}
+
+.property-actions .primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    color: #fff;
+    background: #4f46e5;
+    box-shadow: 0 6px 14px rgba(79, 70, 229, 0.24);
+}
+
+.property-actions .secondary {
+    color: #334155;
+    background: #fff;
+    border: 1px solid #dbe3ec;
+    box-shadow: none;
+}
+        .primary {
+            color: #fff;
+            background: #4f46e5;
+            box-shadow: 0 8px 18px rgba(79, 70, 229, 0.3);
+        }
+
+        .secondary {
+            color: #334155;
+            background: #fff;
+            border: 1px solid #dbe3ec !important;
+        }
+
+        #diagram {
+            height: 100%;
+            overflow: hidden;
+        }
+
+        .properties {
+            padding: 12px;
+            border-left: 1px solid #dbe3ec;
+            background: #fff;
+            overflow: auto;
+        }
+
+        .panel-head {
+            padding-bottom: 8px;
+            margin-bottom: 8px;
+            border-bottom: 1px solid #edf1f5;
+        }
+
+        .panel-head > span {
+            font-size: 10px;
+            font-weight: 750;
+            letter-spacing: 0.09em;
+            text-transform: uppercase;
+            color: #6366f1;
+        }
+
+        .properties h2 {
+            margin: 4px 0 5px;
+            font-size: 19px;
+            letter-spacing: -0.02em;
+            color: #172033;
+        }
+
+        .panel-head p {
+            margin: 0;
+            color: #64748b;
+            font-size: 12px;
+            line-height: 1.5;
+        }
+
+        .field {
+            margin-top: 15px;
+        }
+
+        .field[hidden],
+        .property-switch[hidden] {
+            display: none;
+        }
+
+        .field label {
+            display: block;
+            margin-bottom: 6px;
+            color: #475569;
+            font-size: 12px;
+            font-weight: 650;
+        }
+        .field input,
+        .field select {
+            width: 100%;
+            height: 32px;
+            padding: 4px 9px;
+            border: 1px solid #cfd9e4;
+            border-radius: 7px;
+            outline: 0;
+            color: #1e293b;
+            background: #fff;
+            font-size: 12px;
+        }
+
+        .field textarea {
+            width: 100%;
+            min-height: 58px;
+            padding: 7px 9px;
+            border: 1px solid #cfd9e4;
+            border-radius: 7px;
+            outline: 0;
+            color: #1e293b;
+            background: #fff;
+            font-size: 12px;
+            resize: vertical;
+        }
+
+        .field input:focus,
+        .field select:focus,
+        .field textarea:focus {
+            border-color: #818cf8;
+            box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+        }
+
+        .property-switch,
+        .switch-row {
+            display: flex;
+            align-items: center;
+            position: relative;
+            gap: 12px;
+        }
+
+        .property-switch {
+            margin-top: 16px;
+            padding: 12px;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+        }
+
+        .property-switch > span,
+        .switch-row > span {
+            flex: 1;
+        }
+
+        .property-switch b,
+        .property-switch small,
+        .switch-row b,
+        .switch-row small {
+            display: block;
+        }
+
+        .property-switch b {
+            font-size: 12px;
+        }
+
+        .property-switch small {
+            margin-top: 2px;
+            color: #94a3b8;
+            font-size: 10px;
+        }
+
+        .property-switch input,
+        .switch-row input {
+            position: absolute;
+            right: 12px;
+            width: 38px;
+            height: 22px;
+            opacity: 0;
+            cursor: pointer;
+            z-index: 2;
+        }
+
+        .property-switch i,
+        .switch-row i {
+            width: 38px;
+            height: 22px;
+            border-radius: 99px;
+            background: #cbd5e1;
+            transition: 0.2s;
+        }
+
+        .property-switch i:after,
+        .switch-row i:after {
+            content: "";
+            display: block;
+            width: 16px;
+            height: 16px;
+            margin: 3px;
+            border-radius: 50%;
+            background: #fff;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+            transition: 0.2s;
+        }
+
+        .property-switch input:checked + i,
+        .switch-row input:checked + i {
+            background: #6366f1;
+        }
+
+        .property-switch input:checked + i:after,
+        .switch-row input:checked + i:after {
+            transform: translateX(16px);
+        }
+
+        .node-card {
+            width: 100%;
+            height: 100%;
+            padding: 16px 17px;
+            border: 1px solid #d9e2ec;
+            border-radius: 16px;
+            background: #fff;
+            box-shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
+            text-align: left;
+            overflow: hidden;
+            color: #1e293b;
+        }
+
+        .node-card.state-running {
+            border-color: #818cf8;
+            box-shadow: 0 10px 30px rgba(79, 70, 229, 0.15);
+        }
+
+        .node-card.state-approved,
+        .node-card.state-completed {
+            border-color: #a7e7cf;
+        }
+
+        .node-card.state-rejected {
+            border-color: #fecaca;
+        }
+
+        .card-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .node-icon {
+            display: grid;
+            place-items: center;
+            width: 34px;
+            height: 34px;
+            border-radius: 10px;
+            color: #4338ca;
+            background: #eef2ff;
+            font-size: 17px;
+            font-weight: 700;
+        }
+
+        .icon-approval {
+            color: #0369a1;
+            background: #e0f2fe;
+        }
+
+        .icon-action {
+            color: #a16207;
+            background: #fef3c7;
+        }
+
+        .icon-result {
+            color: #047857;
+            background: #d1fae5;
+        }
+
+        .state-pill {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 5px 8px;
+            border-radius: 99px;
+            color: #64748b;
+            background: #f1f5f9;
+            font-size: 9px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+
+        .state-pill i {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: #94a3b8;
+        }
+
+        .state-running .state-pill {
+            color: #4338ca;
+            background: #eef2ff;
+        }
+
+        .state-running .state-pill i {
+            background: #6366f1;
+        }
+
+        .state-approved .state-pill,
+        .state-completed .state-pill {
+            color: #047857;
+            background: #ecfdf5;
+        }
+
+        .state-approved .state-pill i,
+        .state-completed .state-pill i {
+            background: #10b981;
+        }
+
+        .state-rejected .state-pill {
+            color: #b91c1c;
+            background: #fef2f2;
+        }
+
+        .state-rejected .state-pill i {
+            background: #ef4444;
+        }
+
+        .eyebrow {
+            margin-top: 12px;
+            color: #7c8ba1;
+            font-size: 9px;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        .node-title {
+            margin-top: 4px;
+            font-size: 16px;
+            font-weight: 650;
+            letter-spacing: -0.01em;
+        }
+
+        .amount-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+            margin-top: 12px;
+        }
+
+        .amount-row strong {
+            color: #4338ca;
+            font-size: 21px;
+        }
+
+        .amount-row span {
+            color: #64748b;
+            font-size: 10px;
+        }
+
+        .control-label {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 12px;
+            color: #64748b;
+            font-size: 9px;
+        }
+
+        .node-range {
+            width: 100%;
+            height: 4px;
+            margin: 8px 0 3px;
+            accent-color: #6366f1;
+            cursor: pointer;
+        }
+
+        .switch-row {
+            margin-top: 11px;
+            padding-top: 11px;
+            border-top: 1px solid #edf1f5;
+        }
+
+        .switch-row b {
+            font-size: 10px;
+            font-weight: 650;
+        }
+
+        .switch-row small {
+            margin-top: 2px;
+            color: #94a3b8;
+            font-size: 8px;
+        }
+
+        .switch-row input {
+            right: 0;
+        }
+
+        .metric-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            margin-top: 17px;
+        }
+
+        .metric-grid span {
+            padding: 10px;
+            border-radius: 10px;
+            background: #f8fafc;
+        }
+
+        .metric-grid small {
+            display: block;
+            color: #94a3b8;
+            font-size: 8px;
+        }
+
+        .metric-grid b {
+            display: block;
+            margin-top: 4px;
+            font-size: 11px;
+            font-weight: 650;
+        }
+
+        .assignee {
+            display: flex;
+            gap: 9px;
+            align-items: center;
+            margin-top: 15px;
+            padding-top: 12px;
+            border-top: 1px solid #edf1f5;
+        }
+
+        .assignee > span {
+            display: grid;
+            place-items: center;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            color: #4338ca;
+            background: #e0e7ff;
+            font-size: 9px;
+            font-weight: 750;
+        }
+
+        .assignee small,
+        .assignee b {
+            display: block;
+            font-size: 9px;
+        }
+
+        .assignee small {
+            color: #94a3b8;
+        }
+
+        .assignee b {
+            margin-top: 2px;
+            font-weight: 650;
+        }
+
+        .type-result {
+            text-align: center;
+        }
+
+        .type-result .card-head,
+        .type-result .eyebrow,
+        .type-result .node-title {
+            display: none;
+        }
+
+        .result-visual {
+            display: grid;
+            place-items: center;
+            width: 44px;
+            height: 44px;
+            margin: 2px auto 10px;
+            border-radius: 50%;
+            color: #64748b;
+            background: #f1f5f9;
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        .result-visual.state-completed {
+            color: #047857;
+            background: #d1fae5;
+        }
+
+        .result-message {
+            font-size: 13px;
+            font-weight: 650;
+        }
+
+        .result-total {
+            margin-top: 8px;
+            color: #4338ca;
+            font-size: 21px;
+            font-weight: 720;
+        }
+
+        .result-caption,
+        .pending-summary {
+            margin-top: 4px;
+            color: #64748b;
+            font-size: 9px;
+            line-height: 1.45;
+        }
+
+        .pending-summary {
+            margin: 12px auto 0;
+            max-width: 205px;
+            padding: 10px;
+            border-radius: 9px;
+            background: #f8fafc;
+        }
+
+        .node-note,
+        .flow-note {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 108px;
+            height: 26px;
+            padding: 0 10px;
+            border: 1px solid #dbe3ec;
+            border-radius: 99px;
+            color: #64748b;
+            background: #fff;
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+            font-size: 9px;
+            font-weight: 650;
+            white-space: nowrap;
+        }
+
+        .flow-note {
+            min-width: 88px;
+            background: #f8fafc;
+        }
+
+        .node-note.state-running,
+        .flow-note.state-running {
+            color: #4338ca;
+            border-color: #c7d2fe;
+            background: #eef2ff;
+        }
+
+        .node-note.state-approved,
+        .node-note.state-completed,
+        .flow-note.state-approved,
+        .flow-note.state-completed {
+            color: #047857;
+            border-color: #a7f3d0;
+            background: #ecfdf5;
+        }
+
+        .node-note.state-rejected,
+        .flow-note.state-rejected {
+            color: #b91c1c;
+            border-color: #fecaca;
+            background: #fef2f2;
+        }
+
+        .node-card,
+        .node-card * {
+            user-select: none;
+        }
+
+        .user-action {
+            display: grid;
+            place-items: center;
+            width: 30px;
+            height: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.9);
+            border-radius: 50%;
+            box-shadow: 0 8px 20px rgba(15, 23, 42, 0.12);
+            font-size: 15px;
+            font-weight: 750;
+            background: #f8fafc;
+            color: #334155;
+        }
+
+        .action-approve {
+            background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+            color: #0f766e;
+            border-color: rgba(16, 185, 129, 0.45);
+        }
+
+        .action-reject {
+            background: linear-gradient(135deg, #fef2f2 0%, #fee2e2 100%);
+            color: #b91c1c;
+            border-color: rgba(239, 68, 68, 0.45);
+        }
+
+        .action-retry {
+            background: linear-gradient(135deg, #eef2ff 0%, #e0e7ff 100%);
+            color: #4338ca;
+            border-color: rgba(99, 102, 241, 0.45);
+        }
+
+        @media (max-width: 900px) {
+            .workflow-layout {
+                grid-template-columns: 1fr;
+                grid-template-rows: 680px auto;
+                height: auto;
+            }
+
+            .properties {
+                border-left: 0;
+                border-top: 1px solid #dbe3ec;
+            }
+
+        }
+    </style>
+
+    <div class="workflow-sample">
+        <div class="workflow-layout">
+            <div class="diagram-pane">
+                <div id="diagram"></div>
+            </div>
+
+            <aside class="properties" aria-label="Selected node properties">
+                <div class="property-actions">
+                    <button id="runWorkflow" class="primary" type="button">
+                        Run workflow
+                    </button>
+                    <button id="resetWorkflow" class="secondary" type="button">
+                        Reset
+                    </button>
+                </div>
+                <div class="panel-head">
+                    <h2 id="propertyHeading">Properties</h2>
+                </div>
+                <div class="field" id="titleProp">
+                    <label for="propertyTitle">Title</label>
+                    <input id="propertyTitle" type="text">
+                </div>
+                <div class="field" id="ownerProp">
+                    <label for="propertyOwner">Assignee</label>
+                    <input id="propertyOwner" type="text">
+                </div>
+                <div class="field" id="statusProp">
+                    <label for="propertyStatus">Status</label>
+                    <select id="propertyStatus">
+                        <option value="waiting">Waiting</option>
+                        <option value="running">Running</option>
+                        <option value="approved">Approved</option>
+                        <option value="rejected">Rejected</option>
+                        <option value="completed">Completed</option>
+                    </select>
+                </div>
+                <div class="field" id="quantityProp">
+                    <label for="propertyQuantity">Quantity</label>
+                    <input id="propertyQuantity" type="number" min="1" max="50">
+                </div>
+                <label class="property-switch" id="expeditedProp">
+                    <span><b>Expedited</b><small>Adds a 10% service fee</small></span>
+                    <input id="propertyExpedited" type="checkbox">
+                    <i></i>
+                </label>
+                <label class="property-switch" id="autoAssignProp">
+                    <span><b>Auto-assign</b><small>Assign licenses after purchase</small></span>
+                    <input id="propertyAutoAssign" type="checkbox">
+                    <i></i>
+                </label>
+            </aside>
+        </div>
+    </div>
+
+    <script id="node-template" type="text/x-template">
+        <div class="node-card type-${addInfo.type} state-${addInfo.status}">
+            <div class="card-head">
+                <span class="node-icon icon-${addInfo.type}" aria-hidden="true">${addInfo.icon}</span>
+                <span class="state-pill"><i></i>${addInfo.statusText}</span>
+            </div>
+            <div class="eyebrow">${addInfo.role}</div>
+            <div class="node-title">${addInfo.title}</div>
+
+            ${if(addInfo.type === 'request')}
+                <div class="amount-row"><strong>${addInfo.totalText}</strong><span>${addInfo.quantity} licenses</span></div>
+                <div class="control-label"><span>Quantity</span><b>${addInfo.quantity}</b></div>
+                <input class="node-range" data-node-id="request" data-action="quantity" type="range" min="1" max="50" value="${addInfo.quantity}" aria-label="License quantity">
+                <label class="switch-row">
+                    <span><b>Expedited delivery</b><small>Same-day processing · 10% fee</small></span>
+                    <input data-node-id="request" data-action="expedited" type="checkbox" ${if(addInfo.expedited)}checked${/if}>
+                    <i aria-hidden="true"></i>
+                </label>
+            ${else if(addInfo.type === 'approval')}
+                <div class="metric-grid">
+                    <span><small>Request total</small><b>${addInfo.totalText}</b></span>
+                    <span><small>${addInfo.metricLabel}</small><b>${addInfo.metricValue}</b></span>
+                </div>
+                <div class="assignee"><span>${addInfo.initials}</span><div><small>Reviewer</small><b>${addInfo.owner}</b></div></div>
+            ${else if(addInfo.type === 'action')}
+                <div class="metric-grid">
+                    <span><small>Licenses</small><b>${addInfo.quantity}</b></span>
+                    <span><small>Delivery</small><b>${addInfo.deliveryText}</b></span>
+                </div>
+                <label class="switch-row">
+                    <span><b>Auto-assign licenses</b><small>Assign after purchase</small></span>
+                    <input data-node-id="fulfillment" data-action="autoAssign" type="checkbox" ${if(addInfo.autoAssign)}checked${/if}>
+                    <i aria-hidden="true"></i>
+                </label>
+            ${else}
+                <div class="result-visual state-${addInfo.status}">${addInfo.resultIcon}</div>
+                <div class="result-message">${addInfo.resultMessage}</div>
+                ${if(addInfo.status === 'completed')}
+                    <div class="result-total">${addInfo.totalText}</div>
+                    <div class="result-caption">${addInfo.quantity} licenses purchased</div>
+                ${else}
+                    <div class="pending-summary">The purchase summary appears here after all approvals and provisioning are complete.</div>
+                ${/if}
+            ${/if}
+        </div>
+    </script>
+
+    <script id="annotation-template" type="text/x-template">
+        <div class="${if(addInfo.kind === 'flow')}flow-note${else}node-note${/if} state-${addInfo.status}">${addInfo.text}</div>
+    </script>
+
+    <script id="user-handle-template" type="text/x-template">
+        <div class="user-action action-${name}" title="${name}">
+            ${if(name === 'approve')}✓${else if(name === 'reject')}×${else}↻${/if}
+        </div>
+    </script>
+</div>
+
+<div id="action-description">
+    <p>
+        This sample demonstrates how to dynamically refresh node, annotation, and user handle templates at runtime
+        using the <code>refreshTemplate</code> API in the Syncfusion<sup>®</sup> JavaScript Diagram.
+    </p>
+</div>
+
+<div id="description">
+    <p>
+        This sample presents an interactive purchase approval process using HTML-based nodes, annotations, and custom
+        user handles. The templates are defined using the <code>nodeTemplate</code>,
+        <code>annotationTemplate</code>, and <code>userHandleTemplate</code> properties.
+    </p>
+    <p>
+        Select a node and update its properties, adjust the controls within the node, or run the approval process to
+        dynamically update the template content. The <code>refreshTemplate</code> method refreshes the corresponding
+        node, annotation, and user handle templates to reflect the latest data at runtime.
+    </p>
+    <br>
+</div>

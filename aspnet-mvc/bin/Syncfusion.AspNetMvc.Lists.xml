@@ -1,0 +1,659 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.AspNetMvc.Lists</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.EJ2.Lists.CheckBoxPosition">
+            <summary>
+            An enum type that denotes the position of checkbox of the ListView. Available options are as follows Left and Right;
+            
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Lists.SortOrder">
+            <summary>
+            Sorting Order
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListViewFieldSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListViewFieldSettings.Child">
+            <summary>
+            The `child` property is used for nested navigation of listed items.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListViewFieldSettings.Enabled">
+            <summary>
+            Specifies the enabled state of the ListView component.
+            And, we can disable the component using this property by setting its value as false.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListViewFieldSettings.GroupBy">
+            <summary>
+            The `groupBy` property is used to wraps the ListView elements into a group.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListViewFieldSettings.HtmlAttributes">
+            <summary>
+            The `htmlAttributes` allows additional attributes such as id, class, etc., and
+             accepts n number of attributes in a key-value pair format.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListViewFieldSettings.IconCss">
+            <summary>
+            The `iconCss` is used to customize the icon to the list items dynamically.
+             We can add a specific image to the icons using `iconCss` property.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListViewFieldSettings.Id">
+            <summary>
+            Specifies the id field mapped in dataSource.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListViewFieldSettings.IsChecked">
+            <summary>
+            The `isChecked` property is used to check whether the list items are in checked state or not.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListViewFieldSettings.IsVisible">
+            <summary>
+            The `isVisible` property is used to check whether the list items are in visible state or not.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListViewFieldSettings.SortBy">
+            <summary>
+            The `sortBy` property used to enable the sorting of list items to be ascending or descending order.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListViewFieldSettings.TableName">
+            <summary>
+            Specifies the `tableName` used to fetch data from a specific table in the server.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListViewFieldSettings.Text">
+            <summary>
+            The `text` property is used to map the text value from the data source for each list item.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListViewFieldSettings.Tooltip">
+            <summary>
+            The `tooltip` is used to display the information about the target element while hovering on list items.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListViewFieldSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListViewFieldSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.Animation">
+            <summary>
+            The `animation` property provides an option to apply the different
+             animations on the ListView component.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.CheckBoxPosition">
+            <summary>
+            The `checkBoxPosition` is used to set the position of check box in a list item.
+            By default, the `checkBoxPosition` is Left, which will appear before the text content in a list item.
+            </summary>
+            <value>
+            The default value is CheckBoxPosition.Left
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.CssClass">
+            <summary>
+            The `cssClass` property is used to add a user-preferred class name in the root element of the ListView,
+             using which we can customize the component (both CSS and functionality customization)
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.DataSource">
+            <summary>
+            The `dataSource` provides the data to render the ListView component which is mapped with the fields of ListView.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <!-- Badly formed XML comment ignored for member "P:Syncfusion.EJ2.Lists.ListView.DisableHtmlEncode" -->
+        <member name="P:Syncfusion.EJ2.Lists.ListView.Enable">
+            <summary>
+            If `enable` set to true, the list items are enabled.
+            And, we can disable the component using this property by setting its value as false.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.EnableHtmlSanitizer">
+            <summary>
+            Specifies whether to display or remove the untrusted HTML values in the ListView component.
+            If 'enableHtmlSanitizer' set to true, the component will sanitize any suspected untrusted strings and scripts before rendering them.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.EnableVirtualization">
+            <summary>
+            If `enableVirtualization` set to true, which will increase the ListView performance, while loading a large amount of data.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.Enabled">
+            <summary>
+            If `enabled` set to true, the list items are enabled.
+            And, we can disable the component using this property by setting its value as false.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.Fields">
+            <summary>
+            The `fields` is used to map keys from the dataSource which extracts the appropriate data from the dataSource
+             with specified mapped with the column fields to render the ListView.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.GroupTemplate">
+            <summary>
+            The ListView has an option to custom design the group header title with the help of `groupTemplate` property.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.HeaderTemplate">
+            <summary>
+            The ListView has an option to custom design the ListView header title with the help of `headerTemplate` property.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.HeaderTitle">
+            <summary>
+            The `headerTitle` is used to set the title of the ListView component.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.Height">
+            <summary>
+            Defines the height of the ListView component which accepts both string and number values.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.HtmlAttributes">
+            <summary>
+            The `htmlAttributes` allows additional attributes such as id, class, etc., and
+             accepts n number of attributes in a key-value pair format.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.Query">
+            <summary>
+            The `query` is used to fetch the specific data from dataSource by using where and select keywords.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.ShowCheckBox">
+            <summary>
+            If `showCheckBox` set to true, which will show or hide the checkbox.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.ShowHeader">
+            <summary>
+            If `showHeader` set to true, which will show or hide the header of the ListView component.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.ShowIcon">
+            <summary>
+            If `showIcon` set to true, which will show or hide the icon of the list item.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.SortOrder">
+            <summary>
+            The `sortOrder` is used to sort the data source. The available type of sort orders are,
+             `None` - The data source is not sorting.
+             `Ascending` - The data source is sorting with ascending order.
+             `Descending` - The data source is sorting with descending order.
+            </summary>
+            <value>
+            The default value is SortOrder.None
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.Template">
+            <summary>
+            The ListView component supports to customize the content of each list items with the help of `template` property.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.Width">
+            <summary>
+            Defines the width of the ListView component which accepts both string and number values.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.ActionBegin">
+            <summary>
+            Triggers when every ListView action starts.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.ActionComplete">
+            <summary>
+            Triggers when every ListView actions completed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.ActionFailure">
+            <summary>
+            Triggers, when the data fetch request from the remote server, fails.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.Scroll">
+            <summary>
+            Triggers when scrollbar of the ListView component reaches to the top or bottom.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.Lists.ListView.Select">
+            <summary>
+            Triggers when we select the list item in the component.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="T:Syncfusion.EJ2.Lists.ListViewBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.Animation(System.Object)">
+            <summary>
+            The `animation` property provides an option to apply the different
+             animations on the ListView component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.CheckBoxPosition(Syncfusion.EJ2.Lists.CheckBoxPosition)">
+            <summary>
+            The `checkBoxPosition` is used to set the position of check box in a list item.
+            By default, the `checkBoxPosition` is Left, which will appear before the text content in a list item.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.CssClass(System.String)">
+            <summary>
+            The `cssClass` property is used to add a user-preferred class name in the root element of the ListView,
+             using which we can customize the component (both CSS and functionality customization)
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.DataSource(System.Object)">
+            <summary>
+            The `dataSource` provides the data to render the ListView component which is mapped with the fields of ListView.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.DataSource(System.String[])">
+            <summary>
+            The `dataSource` provides the data to render the ListView component which is mapped with the fields of ListView.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.DataSource(System.Double[])">
+            <summary>
+            The `dataSource` provides the data to render the ListView component which is mapped with the fields of ListView.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Syncfusion.EJ2.Lists.ListViewBuilder.DisableHtmlEncode(System.Boolean)" -->
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.Enable(System.Boolean)">
+            <summary>
+            If `enable` set to true, the list items are enabled.
+            And, we can disable the component using this property by setting its value as false.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.EnableHtmlSanitizer(System.Boolean)">
+            <summary>
+            Specifies whether to display or remove the untrusted HTML values in the ListView component.
+            If 'enableHtmlSanitizer' set to true, the component will sanitize any suspected untrusted strings and scripts before rendering them.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.EnableVirtualization(System.Boolean)">
+            <summary>
+            If `enableVirtualization` set to true, which will increase the ListView performance, while loading a large amount of data.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.Enabled(System.Boolean)">
+            <summary>
+            If `enabled` set to true, the list items are enabled.
+            And, we can disable the component using this property by setting its value as false.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.Fields(Syncfusion.EJ2.Lists.ListViewFieldSettings)">
+            <summary>
+            The `fields` is used to map keys from the dataSource which extracts the appropriate data from the dataSource
+             with specified mapped with the column fields to render the ListView.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.GroupTemplate(System.String)">
+            <summary>
+            The ListView has an option to custom design the group header title with the help of `groupTemplate` property.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.HeaderTemplate(System.String)">
+            <summary>
+            The ListView has an option to custom design the ListView header title with the help of `headerTemplate` property.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.HeaderTitle(System.String)">
+            <summary>
+            The `headerTitle` is used to set the title of the ListView component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.Height(System.String)">
+            <summary>
+            Defines the height of the ListView component which accepts both string and number values.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.Height(System.Double)">
+            <summary>
+            Defines the height of the ListView component which accepts both string and number values.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            The `htmlAttributes` allows additional attributes such as id, class, etc., and
+             accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.Query(System.String)">
+            <summary>
+            The `query` is used to fetch the specific data from dataSource by using where and select keywords.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.ShowCheckBox(System.Boolean)">
+            <summary>
+            If `showCheckBox` set to true, which will show or hide the checkbox.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.ShowHeader(System.Boolean)">
+            <summary>
+            If `showHeader` set to true, which will show or hide the header of the ListView component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.ShowIcon(System.Boolean)">
+            <summary>
+            If `showIcon` set to true, which will show or hide the icon of the list item.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.SortOrder(Syncfusion.EJ2.Lists.SortOrder)">
+            <summary>
+            The `sortOrder` is used to sort the data source. The available type of sort orders are,
+             `None` - The data source is not sorting.
+             `Ascending` - The data source is sorting with ascending order.
+             `Descending` - The data source is sorting with descending order.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.Template(System.String)">
+            <summary>
+            The ListView component supports to customize the content of each list items with the help of `template` property.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.Width(System.String)">
+            <summary>
+            Defines the width of the ListView component which accepts both string and number values.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.Width(System.Double)">
+            <summary>
+            Defines the width of the ListView component which accepts both string and number values.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.ActionBegin(System.String)">
+            <summary>
+            Triggers when every ListView action starts.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.ActionComplete(System.String)">
+            <summary>
+            Triggers when every ListView actions completed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.ActionFailure(System.String)">
+            <summary>
+            Triggers, when the data fetch request from the remote server, fails.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.Scroll(System.String)">
+            <summary>
+            Triggers when scrollbar of the ListView component reaches to the top or bottom.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewBuilder.Select(System.String)">
+            <summary>
+            Triggers when we select the list item in the component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewFieldSettingsBuilder.Child(System.String)">
+            <summary>
+            The `child` property is used for nested navigation of listed items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewFieldSettingsBuilder.Enabled(System.String)">
+            <summary>
+            Specifies the enabled state of the ListView component.
+            And, we can disable the component using this property by setting its value as false.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewFieldSettingsBuilder.GroupBy(System.String)">
+            <summary>
+            The `groupBy` property is used to wraps the ListView elements into a group.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewFieldSettingsBuilder.HtmlAttributes(System.String)">
+            <summary>
+            The `htmlAttributes` allows additional attributes such as id, class, etc., and
+             accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewFieldSettingsBuilder.IconCss(System.String)">
+            <summary>
+            The `iconCss` is used to customize the icon to the list items dynamically.
+             We can add a specific image to the icons using `iconCss` property.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewFieldSettingsBuilder.Id(System.String)">
+            <summary>
+            Specifies the id field mapped in dataSource.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewFieldSettingsBuilder.IsChecked(System.String)">
+            <summary>
+            The `isChecked` property is used to check whether the list items are in checked state or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewFieldSettingsBuilder.IsVisible(System.String)">
+            <summary>
+            The `isVisible` property is used to check whether the list items are in visible state or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewFieldSettingsBuilder.SortBy(System.String)">
+            <summary>
+            The `sortBy` property used to enable the sorting of list items to be ascending or descending order.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewFieldSettingsBuilder.TableName(System.String)">
+            <summary>
+            Specifies the `tableName` used to fetch data from a specific table in the server.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewFieldSettingsBuilder.Text(System.String)">
+            <summary>
+            The `text` property is used to map the text value from the data source for each list item.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.Lists.ListViewFieldSettingsBuilder.Tooltip(System.String)">
+            <summary>
+            The `tooltip` is used to display the information about the target element while hovering on list items.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.EJ2">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.ListView(System.String)">
+            <summary>
+             Represents Angular ListView Component 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.ListView(System.String,Syncfusion.EJ2.Lists.ListView)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.ListView(System.String,Syncfusion.EJ2.Lists.ListView,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.ListsExtensions">
+            <summary>
+            Extension methods for Lists components.
+            Resolves Html.EJS().X() calls after the project split by targeting EJ2Base,
+            which EJ2For&lt;TModel&gt; inherits — no view changes required.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ListsExtensions.ListView(Syncfusion.EJ2.EJ2Base,System.String)">
+            <summary>ListView component — id only.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ListsExtensions.ListView(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Lists.ListView)">
+            <summary>ListView component — id + Model.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ListsExtensions.ListView(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.Lists.ListView,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>ListView component — id + Model + htmlAttr.</summary>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,1644 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.AspNetMvc.Base</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.EJ2.BindableAttribute">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.Common.AnimationEffect">
+            <summary>
+            Specifies the Animation effects.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.SlideLeftIn">
+            <summary>
+            Defines the Animation effect as SlideLeftIn.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.SlideRightIn">
+            <summary>
+            Defines the Animation effect as SlideRightIn.
+            </summary>]
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.FadeIn">
+            <summary>
+            Defines the Animation effect as FadeIn.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.FadeOut">
+            <summary>
+            Defines the Animation effect as FadeOut.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.FadeZoomIn">
+            <summary>
+            Defines the Animation effect as FadeZoomIn.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.FadeZoomOut">
+            <summary>
+            Defines the Animation effect as FadeZoomOut.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.ZoomIn">
+            <summary>
+            Defines the Animation effect as ZoomIn.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.ZoomOut">
+            <summary>
+            Defines the Animation effect as ZoomOut.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.SlideLeft">
+            <summary>
+            Defines the Animation effect as SlideLeft.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.SlideRight">
+            <summary>
+            Defines the Animation effect as SlideRight.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.FlipLeftDownIn">
+            <summary>
+            Defines the Animation effect as FlipLeftDownIn.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.FlipLeftDownOut">
+            <summary>
+            Defines the Animation effect as FlipLeftDownOut.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.FlipLeftUpIn">
+            <summary>
+            Defines the Animation effect as FlipLeftUpIn.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.FlipLeftUpOut">
+            <summary>
+            Defines the Animation effect as FlipLeftUpOut.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.FlipRightDownIn">
+            <summary>
+            Defines the Animation effect as FlipRightDownIn.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.FlipRightDownOut">
+            <summary>
+            Defines the Animation effect as FlipRightDownOut.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.FlipRightUpIn">
+            <summary>
+            Defines the Animation effect as FlipRightUpIn.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.FlipRightUpOut">
+            <summary>
+            Defines the Animation effect as FlipRightUpOut.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.FlipXDownIn">
+            <summary>
+            Defines the Animation effect as FlipXDownIn.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.FlipXDownOut">
+            <summary>
+            Defines the Animation effect as FlipXDownOut.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.FlipXUpIn">
+            <summary>
+            Defines the Animation effect as FlipXUpIn.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.FlipXUpOut">
+            <summary>
+            Defines the Animation effect as FlipXUpOut.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.FlipYLeftIn">
+            <summary>
+            Defines the Animation effect as FlipYLeftIn.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.FlipYLeftOut">
+            <summary>
+            Defines the Animation effect as FlipYLeftOut.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.FlipYRightIn">
+            <summary>
+            Defines the Animation effect as FlipYRightIn.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.FlipYRightOut">
+            <summary>
+            Defines the Animation effect as FlipYRightOut.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.SlideBottomIn">
+            <summary>
+            Defines the Animation effect as SlideBottomIn.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.SlideBottomOut">
+            <summary>
+            Defines the Animation effect as SlideBottomOut.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.SlideDown">
+            <summary>
+            Defines the Animation effect as SlideDown.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.SlideUp">
+            <summary>
+            Defines the Animation effect as SlideUp.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.SlideLeftOut">
+            <summary>
+            Defines the Animation effect as SlideLeftOut.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.SlideRightOut">
+            <summary>
+            Defines the Animation effect as SlideRightOut.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.SlideTopIn">
+            <summary>
+            Defines the Animation effect as SlideTopIn.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.SlideTopOut">
+            <summary>
+            Defines the Animation effect as SlideTopOut.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.Common.AnimationEffect.None">
+            <summary>
+            Defines the Animation effect as None.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.ControlBuilder">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.DataManager">
+            <exclude />
+        </member>
+        <member name="P:Syncfusion.EJ2.DataManager.EnablePersistence">
+            <summary>
+            `enablePersistence` defines persistence property for data manager.
+             Helps to determine whether the queries need to be persisted on page refresh or not.
+             The following code example implements the persistence for data manager.
+            </summary>
+            
+        </member>
+        <member name="P:Syncfusion.EJ2.DataManager.Id">
+            <summary>
+            `id` defines the unique id for data manager.
+             Helps to store and retrieve queries of different data manager instances with unique id.
+            The following code example implements the unique id for data manager.
+            </summary>
+            
+        </member>
+        <member name="P:Syncfusion.EJ2.DataManager.IgnoreOnPersist">
+            <summary>
+            `ignoreOnPersist` defines the queries which needs to be ignored while persisting query in data manager.
+             provide the values like 'onSortBy', 'onPage' as list string object to ignore those queries on persist.
+            
+            The following code example implements the queries need to be ignored on persist.
+            </summary>
+            
+        </member>
+        <member name="T:Syncfusion.EJ2.DataManagerBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.DataManagerBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            `enablePersistence` defines persistence property for data manager.
+             Helps to determine whether the queries need to be persisted on page refresh or not.
+             The following code example implements the persistence for data manager.
+            </summary>
+            
+        </member>
+        <member name="M:Syncfusion.EJ2.DataManagerBuilder.Id(System.String)">
+            <summary>
+            `id` defines the unique id for data manager.
+             Helps to store and retrieve queries of different data manager instances with unique id.
+            The following code example implements the unique id for data manager.
+            </summary>
+            
+        </member>
+        <member name="M:Syncfusion.EJ2.DataManagerBuilder.IgnoreOnPersist(System.Object)">
+            <summary>
+            `ignoreOnPersist` defines the queries which needs to be ignored while persisting query in data manager.
+             provide the values like 'onSortBy', 'onPage' as list string object to ignore those queries on persist.
+            
+            The following code example implements the queries need to be ignored on persist.
+            </summary>
+            
+        </member>
+        <member name="T:Syncfusion.EJ2.EJ2Base">
+            <exclude />
+            <exclude />
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2Base.DataManager(System.String)">
+            <summary>
+             Represents the DataManager Checkbox Component. 
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.EJTagHelper">
+            <exclude /> 
+        </member>
+        <member name="M:Syncfusion.EJ2.EJTagHelper.MapDataAnnotation">
+            <summary>
+            Virtual method defined for handling the data annotation other than forms controls.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.FileManager.Base.AccessDetails">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.FileManager.Base.AccessRule">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.FileManager.Base.Permission">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.FileManager.Base.AccessPermission">
+            <exclude />
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.Base.AccessPermission.Copy">
+            <summary>
+            Gets or sets access to copy a file or folder.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.Base.AccessPermission.Download">
+            <summary>
+            Gets or sets permission to download a file or folder.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.Base.AccessPermission.Write">
+            <summary>
+            Gets or sets permission to write a file or folder.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.Base.AccessPermission.WriteContents">
+            <summary>
+            Gets or sets permission to write the content of folder.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.Base.AccessPermission.Read">
+            <summary>
+            Gets or sets access to read a file or folder.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.Base.AccessPermission.Upload">
+            <summary>
+            Gets or sets permission to upload to the folder.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.FileManager.Base.AccessPermission.Message">
+            <summary>
+            Gets or sets the access message.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.FileManager.Base.IAmazonS3FileProviderBase">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.FileManager.Base.IAmazonS3MVCFileProviderBase">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.FileManager.Base.IAzureFileProviderBase">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.FileManager.Base.ErrorDetails">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.FileManager.Base.FileDetails">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.FileManager.Base.FileManagerDirectoryContent">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.FileManager.Base.FileManagerParams">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.FileManager.Base.FileManagerResponse">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.FileManager.Base.IFileProviderBase">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.FileManager.Base.IFirebaseRealtimeFileProviderBase">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.FileManager.Base.IFTPFileProviderBase">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.FileManager.Base.ImageSize">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.FileManager.Base.IPhysicalFileProviderBase">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.FileManager.Base.ISQLFileProviderBase">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.FileManager.PhysicalFileProvider.PhysicalFileProvider">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.Base.Sort">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.Base.SearchFilter">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.Base.Aggregate">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.Base.WhereFilter">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.Base.CRUDModel`1">
+            <exclude />
+        </member>
+        <member name="P:Syncfusion.EJ2.Base.CRUDModel`1.Action">
+            <summary>
+            Specifies the action initiated the request. 
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Base.CRUDModel`1.Table">
+            <summary>
+            Specifies the Table name(if any) to be updated.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Base.CRUDModel`1.KeyColumn">
+            <summary>
+            Specifies the Primary key column name.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Base.CRUDModel`1.Key">
+            <summary>
+            Specifies the Primary key value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Base.CRUDModel`1.Value">
+            <summary>
+            Specifies the modified/added record.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Base.CRUDModel`1.Added">
+            <summary>
+            Specifies the List&lt;&gt; added records while batch editing.
+            </summary>
+            <remarks>The Added property will holds values on batch editing only</remarks>
+        </member>
+        <member name="P:Syncfusion.EJ2.Base.CRUDModel`1.Changed">
+            <summary>
+            Specifies the List&lt;&gt; updated records while batch editing.
+            </summary>
+            <remarks>The Changed property will holds values on batch editing only</remarks>
+        </member>
+        <member name="P:Syncfusion.EJ2.Base.CRUDModel`1.Deleted">
+            <summary>
+            Specifies the List&lt;&gt; deleted records while batch editing.
+            </summary>
+            <remarks>The Deleted property will holds values on batch editing only</remarks>
+        </member>
+        <member name="P:Syncfusion.EJ2.Base.CRUDModel`1.Payload">
+            <summary>
+            Remote persistent selection payload (optional).
+            Serialized as "payload".
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Base.CRUDModel`1.Params">
+            <summary>
+            Holds the additional parameters passed.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Base.CRUDModel">
+            <summary>
+            Used to model bind the values while performing CRUD operation using DataManager. 
+            </summary>   
+            <exclude />
+        </member>
+        <member name="P:Syncfusion.EJ2.Base.CRUDModel.Action">
+            <summary>
+            Specifies the action initiated the request. 
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Base.CRUDModel.Table">
+            <summary>
+            Specifies the Table name(if any) to be updated.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Base.CRUDModel.KeyColumn">
+            <summary>
+            Specifies the Primary key column name.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Base.CRUDModel.Key">
+            <summary>
+            Specifies the Primary key value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Base.CRUDModel.Value">
+            <summary>
+            Specifies the modified/added record.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Base.CRUDModel.Added">
+            <summary>
+            Specifies the list of added records while batch editing.
+            </summary>
+            <remarks>The Added property will holds values on batch editing only</remarks>
+        </member>
+        <member name="P:Syncfusion.EJ2.Base.CRUDModel.Changed">
+            <summary>
+            Specifies the list of updated records while batch editing.
+            </summary>
+            <remarks>The Changed property will holds values on batch editing only</remarks>
+        </member>
+        <member name="P:Syncfusion.EJ2.Base.CRUDModel.Deleted">
+            <summary>
+            Specifies the list of deleted records while batch editing.
+            </summary>
+            <remarks>The Deleted property will holds values on batch editing only</remarks>
+        </member>
+        <member name="P:Syncfusion.EJ2.Base.CRUDModel.Payload">
+            <summary>
+            Remote persistent selection payload (optional).
+            Serialized as "payload".
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Base.CRUDModel.Params">
+            <summary>
+            Holds the additional parameters passed.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Base.DataManagerRequest">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.Base.Group">
+            <exclude />
+        </member>
+        <member name="P:Syncfusion.EJ2.Base.Group.Aggregates">
+            <summary>
+            Specifies the aggregates of this group.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Base.Group.Count">
+            <summary>
+            Specifies the count of items in this group.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Base.Group.Field">
+            <summary>
+            Specifies the field value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Base.Group.Items">
+            <summary>
+            Specifies the items of the group.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Base.Group.Key">
+            <summary>
+            Specifies the group key value
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.Base.Group.StartIndex">
+            <summary>
+            Specifies the start index of row
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Base.OnDemandGroupInfo">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.Base.PayloadModel">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.Base.DataOperations">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.Base.EnumerableOperation">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.Base.QueryableOperation">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.Base.Utils">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Base.Utils.EscapeString(System.String)">
+            <summary>
+            Escape special charaters in string literals.
+            </summary>
+            <param name="input">The input object.</param>        
+            <returns>escaped string</returns>       
+        </member>
+        <member name="M:Syncfusion.EJ2.Base.Utils.getValue(System.String,System.Object)">
+            <summary>
+            Gets the property / Complex property value from list of object. 
+            </summary>
+            <param name="nameSpace"></param>
+            <param name="from"></param>
+            <returns>object</returns>
+        </member>
+        <member name="T:Syncfusion.EJ2.Linq.ListSortDirection">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.Linq.SortOrder">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.Linq.SortedColumn">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.Linq.ExpressionVisitor">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.Linq.AndAlsoModifier">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.Linq.QueryBase`1">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.Linq.QueryProviderBase">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.Linq.TypeSystem">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.Linq.DataSetExtensions">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.DataSetExtensions.EscapeLikeValue(System.String)">
+            <summary>
+            Insert [ wildcard ] in LIKE Queries.
+            http://msdn.microsoft.com/en-us/library/ms179859.aspx
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Linq.NamespaceDoc">
+            <summary>
+            Provides classes that simplify programming by providing ready-made solution to process
+            the IEnumerable and IQueryable operations.
+            </summary>
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.Linq.EnumerableExtensions">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.Linq.FunctionalExtensions">
+            <summary>
+            Functional method extensions
+            </summary>
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.FunctionalExtensions.CreateNewInstanceConstructor(System.Type,System.String,System.Type)">
+            <summary>
+            Creates the new instance constructor.
+            </summary>
+            <param name="type">The type.</param>
+            <param name="fullName">The full name.</param>
+            <param name="targetType">Type of the target.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.FunctionalExtensions.ForEach``1(System.Collections.IEnumerable,System.Action{``0})">
+            <summary>
+            Iterates over an IEnumerable instance to a delegated function
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="items">The items.</param>
+            <param name="action">The action.</param>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.FunctionalExtensions.ForEach``1(System.Collections.Generic.IEnumerable{``0},System.Action{``0})">
+            <summary>
+            Iterates over a generic IEnumerable instance to a delegated function
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="items">The items.</param>
+            <param name="action">The action.</param>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.FunctionalExtensions.IterateIndex``1(``0[],System.Action{System.Int32,``0})">
+            <summary>
+            Iterates the index.
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="items">The items.</param>
+            <param name="action">The action.</param>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.FunctionalExtensions.IterateIndex``1(System.Collections.Generic.IEnumerable{``0},System.Action{System.Int32,``0})">
+            <summary>
+            Iterates the index.
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="items">The items.</param>
+            <param name="action">The action.</param>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.FunctionalExtensions.True``1">
+            <summary>
+            Trues this instance.
+            </summary>
+            <typeparam name="T"></typeparam>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.FunctionalExtensions.False``1">
+            <summary>
+            Falses this instance.
+            </summary>
+            <typeparam name="T"></typeparam>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.FunctionalExtensions.Or``1(System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}})">
+            <summary>
+            Ors the specified expr1.
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="expr1">The expr1.</param>
+            <param name="expr2">The expr2.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.FunctionalExtensions.And``1(System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}})">
+            <summary>
+            Ands the specified expr1.
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="expr1">The expr1.</param>
+            <param name="expr2">The expr2.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.FunctionalExtensions.Fold``2(System.Collections.Generic.IEnumerable{``1},System.Func{``0,``1,``0},``0)">
+            <summary>
+            Folds the specified list.
+            </summary>
+            <typeparam name="T"></typeparam>
+            <typeparam name="U"></typeparam>
+            <param name="list">The list.</param>
+            <param name="func">The func.</param>
+            <param name="acc">The acc.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.FunctionalExtensions.FoldLeft``2(System.Collections.Generic.IEnumerable{``1},System.Func{``0,``1,``0},``0)">
+            <summary>
+            Folds the left.
+            </summary>
+            <typeparam name="T"></typeparam>
+            <typeparam name="U"></typeparam>
+            <param name="list">The list.</param>
+            <param name="func">The func.</param>
+            <param name="acc">The acc.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.FunctionalExtensions.FoldRight``2(System.Collections.Generic.IEnumerable{``1},System.Func{``0,``1,``0},``0)">
+            <summary>
+            Folds the right.
+            </summary>
+            <typeparam name="T"></typeparam>
+            <typeparam name="U"></typeparam>
+            <param name="list">The list.</param>
+            <param name="func">The func.</param>
+            <param name="acc">The acc.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.FunctionalExtensions.MoveTo(System.Collections.IList,System.Int32,System.Int32)">
+            <summary>
+            Moves to.
+            </summary>
+            <param name="list">The list.</param>
+            <param name="src">The SRC.</param>
+            <param name="dest">The dest.</param>
+        </member>
+        <member name="T:Syncfusion.EJ2.Linq.QueryableExtensions">
+            <summary>
+            Provides extension methods for Queryable source. 
+            <para></para>
+            <para></para>
+            <para>var fonts = FontFamily.Families.AsQueryable(); </para>
+            <para></para>
+            <para></para>
+            <para>We would normally write Expressions as, </para>
+            <para></para>
+            <code lang="C#">var names = new string[] {&quot;Tony&quot;, &quot;Al&quot;,
+            &quot;Sean&quot;, &quot;Elia&quot;}.AsQueryable();
+            names.OrderBy(n=&gt;n);</code>
+            <para></para>
+            <para></para>
+            <para>This would sort the names based on alphabetical order. Like so, the
+            Queryable extensions are a set of extension methods that define functions which
+            will generate expressions based on the supplied values to the functions.</para>
+            </summary>
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.QueryableExtensions.AndPredicate(System.Linq.Expressions.Expression,System.Linq.Expressions.Expression)">
+            <summary>
+            Generates an AND binary expression for the given Binary expressions.
+            <para></para>
+            </summary>
+            <param name="expr1"></param>
+            <param name="expr2"></param>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.QueryableExtensions.GroupBy(System.Linq.IQueryable,System.String,System.String,System.Type)">
+            <summary>
+            Generates the GroupBy Expression
+            </summary>
+            <param name="groupByName"></param>
+            <param name="sortAction"></param>
+            <param name="source"></param>
+            <param name="sourceType"></param>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.QueryableExtensions.OrderBy(System.Linq.IQueryable,System.String,System.Type)">
+            <summary>
+            Generates a OrderBy query for the Queryable source.
+            <para></para>
+            <code lang="C#">            DataClasses1DataContext db = new
+            DataClasses1DataContext();
+                        var orders = db.Orders.Skip(0).Take(10).ToList();
+                        var queryable = orders.AsQueryable();
+                        var sortedOrders =
+            queryable.OrderBy(&quot;ShipCountry&quot;);</code>
+            <para></para>
+            </summary>
+            <param name="source"></param>
+            <param name="propertyName"></param>
+            <param name="sourceType"></param>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.QueryableExtensions.GetLambdaWithComplexPropertyNullCheck(System.Collections.IEnumerable,System.String,System.Linq.Expressions.ParameterExpression,System.Type)">
+            <summary>
+            Generates lambda expression for the complex properties
+            </summary>
+            <param name="source"></param>
+            <param name="propertyName"></param>
+            <param name="paramExpression"></param>
+            <param name="sourceType"></param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.EJ2.Linq.QueryableExtensions.DataMemberBinder">
+            <summary>
+            Defines the data member binder for getting dynamic object property.
+            </summary>
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.QueryableExtensions.GetValueFromIDynamicMetaObject(System.Object,System.String,System.Boolean)">
+            <summary>
+            Returns the property value of a specified object of type <see cref="T:System.Dynamic.DynamicObject"/> or <see cref="T:System.Dynamic.ExpandoObject"/>.
+            </summary>
+            <param name="propertyName">The string containing the name of the public property.</param>
+            <param name="obj">The object whose property value will be returned.</param>
+            <param name="reflectComplexProperty">true, if need to reflect complex property. </param>
+            <returns>The property value of the specified object.</returns>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.QueryableExtensions.GetValueFromExpandoObject(System.Collections.Generic.IDictionary{System.String,System.Object},System.String,System.Boolean)">
+            <summary>
+            Returns the property value of a specified object of type <see cref="T:System.Dynamic.ExpandoObject"/>.
+            </summary>
+            <param name="propertyName">The string containing the name of the public property.</param>
+            <param name="obj">The object whose property value will be returned.</param>
+            <param name="reflectComplexProperty">true, if need to reflect complex property. </param>
+            <returns>The property value of the specified object.</returns>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.QueryableExtensions.OrderBy``1(System.Linq.IQueryable,System.Collections.Generic.IComparer{``0},System.Type)">
+            <summary>
+            Generates an OrderBy query for the IComparer defined. 
+            <para></para>
+            <para> </para>
+            <code lang="C#">   public class OrdersComparer :
+            IComparer&lt;Order&gt;
+                {
+                    public int Compare(Order x, Order y)
+                    {
+                        return string.Compare(x.ShipCountry, y.ShipCountry);
+                    }
+                }</code>
+            <para></para>
+            <para><code lang="C#">var sortedOrders =
+            db.Orders.Skip(0).Take(5).ToList().OrderBy(o =&gt; o, new
+            OrdersComparer());</code></para>
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="source"></param>
+            <param name="comparer"></param>
+            <param name="sourceType"></param>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.QueryableExtensions.OrderByDescending``1(System.Linq.IQueryable,System.Collections.Generic.IComparer{``0},System.Type)">
+            <summary>
+            Generates an OrderByDescending query for the IComparer defined. 
+            <para></para>
+            <para> </para>
+            <code lang="C#">   public class OrdersComparer :
+            IComparer&lt;Order&gt;
+                {
+                    public int Compare(Order x, Order y)
+                    {
+                        return string.Compare(x.ShipCountry, y.ShipCountry);
+                    }
+                }</code>
+            <para></para>
+            <para><code lang="C#">var sortedOrders =
+            db.Orders.Skip(0).Take(5).ToList().OrderByDescending(o =&gt; o, new
+            OrdersComparer());</code></para>
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="source"></param>
+            <param name="comparer"></param>
+            <param name="sourceType"></param>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.QueryableExtensions.OrderByDescending(System.Linq.IQueryable,System.String,System.Type)">
+            <summary>
+            Generates a OrderByDescending query for the Queryable source.
+            <para></para>
+            <code lang="C#">            DataClasses1DataContext db = new
+            DataClasses1DataContext();
+                        var orders = db.Orders.Skip(0).Take(10).ToList();
+                        var queryable = orders.AsQueryable();
+                        var sortedOrders =
+            queryable.OrderByDescending(&quot;ShipCountry&quot;);</code>
+            <para></para>
+            </summary>
+            <param name="source"></param>
+            <param name="propertyName"></param>
+            <param name="sourceType"></param>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.QueryableExtensions.GetValueExpression(System.Linq.Expressions.ParameterExpression,System.String,System.Type,System.Collections.IEnumerable)">
+            <summary>
+            Generate expression from simple and complex property
+            </summary>        
+            <param name="propertyName"></param>
+            <param name="sourceType"></param>
+            <param name="paramExpression"></param>
+            <param name="datas"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.QueryableExtensions.OrPredicate(System.Linq.Expressions.Expression,System.Linq.Expressions.Expression)">
+            <summary>
+            Generates an OR binary expression for the given Binary expressions.
+            <para></para>
+            </summary>
+            <param name="expr1"></param>
+            <param name="expr2"></param>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.QueryableExtensions.Parameter(System.Linq.IQueryable)">
+            <summary>
+            Creates a ParameterExpression that is required when building a series of
+            predicates for the WHERE filter.
+            <para></para>
+            <code lang="C#">        DataClasses1DataContext db = new
+            DataClasses1DataContext();
+                    var orders = db.Orders.Skip(0).Take(100).ToList();
+                    var queryable = orders.AsQueryable();
+                    var parameter =
+            queryable.Parameter();</code>
+            <para></para>
+            <para></para>Use this same parameter passed to generate different predicates and
+            finally to generate the Lambda.
+            </summary>
+            <remarks>
+            If we specify a parameter for every predicate, then the Lambda expression scope
+            will be out of the WHERE query that gets generated.
+            </remarks>
+            <param name="source"></param>        
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.QueryableExtensions.Predicate(System.Linq.IQueryable,System.Linq.Expressions.ParameterExpression,System.String,System.Object,Syncfusion.Data.FilterType,Syncfusion.Data.FilterBehavior,System.Boolean,System.Type,System.Boolean)">
+            <summary>
+            Predicate is a Binary expression that needs to be built for a single or a series
+            of values that needs to be passed on to the WHERE expression. 
+            <para></para>
+            <para></para>
+            <code lang="C#">var binaryExp = queryable.Predicate(parameter,
+            &quot;EmployeeID&quot;, &quot;4&quot;, true);</code>
+            </summary>
+            <remarks>
+            First create a ParameterExpression using the Parameter extension function, then
+            use the same ParameterExpression to generate the predicates.
+            </remarks>
+            <param name="source"></param>
+            <param name="paramExpression"></param>
+            <param name="propertyName"></param>
+            <param name="constValue"></param>
+            <param name="filterType"></param>
+            <param name="filterBehaviour"></param>
+            <param name="isCaseSensitive"></param>
+            <param name="sourceType"></param>
+            <param name="ignoreAccent"></param>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.QueryableExtensions.Select(System.Linq.IQueryable,System.String,System.Type)">
+            <summary>
+            Generates a Select query for a single property value.
+            </summary>
+            <param name="source"></param>
+            <param name="propertyName"></param>
+            <param name="sourceType">Type</param>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.QueryableExtensions.Select(System.Linq.IQueryable,System.String[])">
+            <summary>
+            Generates a Select query based on the properties passed. 
+            <para></para>
+            <code lang="C#">            DataClasses1DataContext db = new
+            DataClasses1DataContext();
+                        var orders = db.Orders.Skip(0).Take(10).ToList();
+                        var queryable = orders.AsQueryable();
+                        var selector = queryable.Select(new string[]{
+            &quot;OrderID&quot;, &quot;ShipCountry&quot; });</code>
+            </summary>
+            <param name="source"></param>
+            <param name="properties"></param>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.QueryableExtensions.Select(System.Linq.IQueryable,System.Collections.Generic.IEnumerable{System.String},System.Type)">
+            <summary>
+            Generates a Select query based on the properties passed. 
+            <para></para>
+            <code lang="C#">            DataClasses1DataContext db = new
+            DataClasses1DataContext();
+                        var orders = db.Orders.Skip(0).Take(10).ToList();
+                        var queryable = orders.AsQueryable();
+                        var selector = queryable.Select(new List&lt;string&gt;() {
+            &quot;OrderID&quot;, &quot;ShipCountry&quot; });</code>
+            <para></para>
+            <para>It returns a dynamic class generated thru ReflectionEmit, Use reflection
+            to identify the properties and values.</para>
+            </summary>
+            <param name="source"></param>
+            <param name="properties"></param>
+            <param name="sourceType"></param>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.QueryableExtensions.Skip(System.Linq.IQueryable,System.Int32,System.Type)">
+            <summary>
+            Generates a SKIP expression in the IQueryable source.
+            </summary>
+            <param name="source">The source.</param>
+            <param name="constValue">The const value.</param>
+            <param name="sourceType">Type</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.QueryableExtensions.GetDelegateInvokeExpressionAggregateFunc``1(System.Linq.Expressions.ParameterExpression,System.String,System.Delegate)">
+            <summary>
+            Use this method with a cached delegate, this improves performance when using complex Expressions.
+            </summary>
+            <typeparam name="TResult"></typeparam>
+            <param name="paramExp"></param>
+            <param name="propertyName"></param>
+            <param name="expressionFunc"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.QueryableExtensions.GetQueryableSumMethod(System.Type)">
+            <summary>
+            Get the exact Sum method from Queryable based on body type.
+            </summary>        
+            <param name="bodyType"></param>
+            <returns>exact method info</returns>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.QueryableExtensions.GetQueryableAverageMethod(System.Type)">
+            <summary>
+            Get the exact Average method from Queryable based on body type
+            </summary>        
+            <param name="bodyType"></param>
+            <returns>exact method info</returns>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.QueryableExtensions.Take(System.Linq.IQueryable,System.Int32,System.Type)">
+            <summary>
+            Generates a TAKE expression in the IQueryable source.
+            </summary>
+            <param name="source">The source.</param>
+            <param name="constValue">The const value.</param>
+            <param name="sourceType">Type</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.QueryableExtensions.ThenBy(System.Linq.IQueryable,System.String,System.Type)">
+            <summary>
+            Generates a ThenBy query for the Queryable source. 
+            <para></para>
+            <code lang="C#">            DataClasses1DataContext db = new
+            DataClasses1DataContext();
+                        var orders = db.Orders.Skip(0).Take(10).ToList();
+                        var queryable = orders.AsQueryable();
+                        var sortedOrders = queryable.OrderBy(&quot;ShipCountry&quot;);
+                        sortedOrders = sortedOrders.ThenBy(&quot;ShipCity&quot;);</code>
+            </summary>
+            <param name="source"></param>
+            <param name="propertyName"></param>
+            <param name="sourceType"></param>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.QueryableExtensions.ThenBy``1(System.Linq.IQueryable,System.Collections.Generic.IComparer{``0},System.Type)">
+            <summary>
+            Generates an ThenBy query for the IComparer defined. 
+            <para></para>
+            <para> </para>
+            <code lang="C#">   public class OrdersComparer :
+            IComparer&lt;Order&gt;
+                {
+                    public int Compare(Order x, Order y)
+                    {
+                        return string.Compare(x.ShipCountry, y.ShipCountry);
+                    }
+                }</code>
+            <para></para>
+            <para><code lang="C#">var sortedOrders =
+            db.Orders.Skip(0).Take(5).ToList().ThenBy(o =&gt; o, new
+            OrdersComparer());</code></para>
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="source"></param>
+            <param name="comparer"></param>
+            <param name="sourceType"></param>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.QueryableExtensions.ThenByDescending``1(System.Linq.IQueryable,System.Collections.Generic.IComparer{``0},System.Type)">
+            <summary>
+            Generates an ThenByDescending query for the IComparer defined. 
+            <para></para>
+            <para> </para>
+            <code lang="C#">   public class OrdersComparer :
+            IComparer&lt;Order&gt;
+                {
+                    public int Compare(Order x, Order y)
+                    {
+                        return string.Compare(x.ShipCountry, y.ShipCountry);
+                    }
+                }</code>
+            <para></para>
+            <para><code lang="C#">var sortedOrders =
+            db.Orders.Skip(0).Take(5).ToList().ThenByDescending(o =&gt; o, new
+            OrdersComparer());</code></para>
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="source"></param>
+            <param name="comparer"></param>
+            <param name="sourceType"></param>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.QueryableExtensions.ThenByDescending(System.Linq.IQueryable,System.String,System.Type)">
+            <summary>
+            Generates a ThenByDescending query for the Queryable source. 
+            <para></para>
+            <code lang="C#">            DataClasses1DataContext db = new
+            DataClasses1DataContext();
+                        var orders = db.Orders.Skip(0).Take(10).ToList();
+                        var queryable = orders.AsQueryable();
+                        var sortedOrders = queryable.OrderBy(&quot;ShipCountry&quot;);
+                        sortedOrders = sortedOrders.ThenByDescending(&quot;ShipCity&quot;);</code>
+            </summary>
+            <param name="source"></param>
+            <param name="propertyName"></param>
+            <param name="sourceType"></param>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.QueryableExtensions.Where(System.Linq.IQueryable,System.String,System.Object,Syncfusion.Data.FilterType,System.Boolean,System.Type)">
+            <summary>
+            Generates the where expression.
+            <para></para>
+            <code lang="C#">            var nw = new Northwind(@&quot;Data Source =
+            Northwind.sdf&quot;);
+                        IQueryable queryable = nw.Orders.AsQueryable();
+                        var filters = queryable.Where(&quot;ShipCountry&quot;,
+            &quot;z&quot;, FilterType.Contains);
+                        foreach (Orders item in filters)
+                        {
+                            Console.WriteLine(&quot;{0}/{1}&quot;, item.OrderID,
+            item.ShipCountry);
+                        }</code>
+            </summary>
+            <param name="source"></param>
+            <param name="propertyName">Name of the property.</param>
+            <param name="value"></param>
+            <param name="filterType"></param>
+            <param name="isCaseSensitive"></param>
+            <param name="sourceType"></param>
+        </member>
+        <member name="M:Syncfusion.EJ2.Linq.QueryableExtensions.Where(System.Linq.IQueryable,System.Linq.Expressions.ParameterExpression,System.Linq.Expressions.Expression)">
+            <summary>
+            Use this function to generate WHERE expression based on Predicates. The
+            AndPredicate and OrPredicate should be used in combination to build the
+            predicate expression which is finally passed on to this function for creating a
+            Lambda. 
+            <para></para>
+            <para></para>
+            <para></para>DataClasses1DataContext db = new DataClasses1DataContext();
+            <para></para>            var orders = db.Orders.Skip(0).Take(100).ToList();
+            <para></para>            var queryable = orders.AsQueryable();
+            <para></para>            var parameter =
+            queryable.Parameter(&quot;ShipCountry&quot;);
+            <para></para>            var binaryExp = queryable.Predicate(parameter,
+            <para></para>&quot;ShipCountry&quot;, &quot;USA&quot;, true);
+            <para></para>            var filteredOrders = queryable.Where(parameter,
+            binaryExp);
+            <para></para>            foreach (var order in filteredOrders)
+            <para></para>            {
+            <para></para>                Console.WriteLine(order);
+            <para></para>            }
+            <para></para>
+            <para></para>
+            <para></para>Build Predicates for Contains / StartsWith / EndsWith,
+            <para></para>
+            <para></para>            IQueryable queryable = nw.Orders.AsQueryable();
+            <para></para>            var parameter = queryable.Parameter();
+            <para></para>            var exp1 = queryable.Predicate(parameter,
+            &quot;ShipCountry&quot;, &quot;h&quot;, FilterType.Contains);
+            <para></para>            var exp2 = queryable.Predicate(parameter,
+            &quot;ShipCountry&quot;, &quot;a&quot;, FilterType.StartsWith);
+            <para></para>            var andExp = exp2.OrPredicate(exp1);
+            <para></para>            var filters = queryable.Where(parameter, andExp);
+            <para></para>            foreach (Orders item in filters)
+            <para></para>            {
+            <para></para>                Console.WriteLine(&quot;{0}/{1}&quot;,
+            item.OrderID, item.ShipCountry);
+            <para></para>            }
+            <para></para>
+            </summary>
+            <param name="source"></param>
+            <param name="paramExpression"></param>
+            <param name="predicateExpression"></param>
+        </member>
+        <member name="T:Syncfusion.EJ2.Linq.GroupResult">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.Linq.SortDescriptionIndex">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.Linq.StringExtensions">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.HtmlMVCExtension">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.EJ2For`1">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.InitiateEJSFor">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.InitiateEJSFor.ValidCharacters">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.MvcTemplate`1">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.ScriptRenderer">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.EJSScriptRenderContext">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.LicenseValidator">
+            <summary>
+            Provides the equivalent validation message content for licensing related violations.
+            </summary>
+            <exclude />
+        </member>
+        <member name="F:Syncfusion.EJ2.LicenseValidator.PlatformNamespaces">
+            <summary>
+            Maps each Platform to the list of namespace prefixes that belong to it.
+            A single class name can match multiple platforms, 
+            so the validator collects ALL matches and
+            forwards them together to FusionLicenseProvider.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.LicenseValidator.IgnoredControllist">
+            <summary>
+            Defines the list of controls to be ignored during processing.
+            This property is used to exclude specific controls that are present 
+            under certain namespaces (for example, <c>Syncfusion.Ej2.Charts</c>).
+            
+            Ignored controls include chart types such as <c>BulletChart</c>, 
+            <c>SmithChart</c>, and <c>Sparkline</c>, as well as input controls 
+            like <c>AutoComplete</c>, <c>ComboBox</c>, <c>ListBox</c>, and <c>Mention</c>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.LicenseValidator.ValidateLicense">
+             <summary>
+             Walks <see cref="F:Syncfusion.EJ2.LicenseValidator.PlatformNamespaces"/>, collects every <see cref="T:Syncfusion.Licensing.Platform"/>
+             whose namespace list contains a prefix that matches <see cref="P:Syncfusion.EJ2.LicenseValidator.LicClassName"/>,
+             and passes the full matched set to
+             <see cref="!:FusionLicenseProvider.GetLicenseType(Platform[], string)"/>.
+            
+             Falls back to <see cref="F:Syncfusion.Licensing.Platform.ASPNETCore"/> when nothing matches.
+             </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.Internal.EJSUtil">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.Dynamic.DynamicHelper">
+            <summary>
+            This class responsible to reflect dynamic and expando object. Also maintains cache for faster reflection.
+            </summary>
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.Dynamic.DynamicHelper.Dispose">
+            <summary>
+            Disposes all the resources used by the <see cref="T:Syncfusion.Dynamic.DynamicHelper"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Dynamic.DynamicHelper.Dispose(System.Boolean)">
+            <summary>
+            Disposes all the resources used by the <see cref="T:Syncfusion.Dynamic.DynamicHelper"/> class.
+            </summary>
+            <param name="isDisposing">Indicates whether the call is from Dispose method or from a finalizer.</param>
+        </member>
+        <member name="T:Syncfusion.Dynamic.DynamicHelper.CallSiteMember">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.Data.FilterType">
+            <summary>
+            Specifies the FilterType to be used in LINQ methods.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Data.FilterType.LessThan">
+            <summary>
+            Performs LessThan operation.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Data.FilterType.LessThanOrEqual">
+            <summary>
+            Performs LessThan Or Equal operation.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Data.FilterType.Equals">
+            <summary>
+            Checks Equals on the operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Data.FilterType.NotEquals">
+            <summary>
+            Checks for Not Equals on the operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Data.FilterType.GreaterThanOrEqual">
+            <summary>
+            Checks for Greater Than or Equal on the operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Data.FilterType.GreaterThan">
+            <summary>
+            Checks for Greater Than on the operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Data.FilterType.StartsWith">
+            <summary>
+            Checks for StartsWith on the string operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Data.FilterType.DoesNotStartWith">
+            <summary>
+            Checks for Does Not StartsWith on the string operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Data.FilterType.EndsWith">
+            <summary>
+            Checks for EndsWith on the string operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Data.FilterType.DoesNotEndWith">
+            <summary>
+            Checks for Does Not EndsWith on the string operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Data.FilterType.Contains">
+            <summary>
+            Checks for Contains on the string operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Data.FilterType.DoesNotContain">
+            <summary>
+            Checks for Does Not Contains on the string operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Data.FilterType.IsEmpty">
+            <summary>
+            Checks for Empty on the string operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Data.FilterType.IsNull">
+            <summary>
+            Checks for Null on the string operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Data.FilterType.IsNotEmpty">
+            <summary>
+            Checks for Not Empty on the string operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Data.FilterType.IsNotNull">
+            <summary>
+            Checks for Not Null on the string operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Data.FilterType.Like">
+            <summary>
+            Checks for Like on the string operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Data.FilterType.Wildcard">
+            <summary>
+            Checks for WildCard on the string operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Data.FilterType.Undefined">
+            <summary>
+            Returns invalid type
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Data.FilterType.Between">
+            <summary>
+            Checks for Between two date on the operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Data.FilterType.In">
+            <summary>
+            Checks if a value exists within a specified list of values.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Data.FilterType.NotIn">
+            <summary>
+            Checks if a value does not exist within a specified list of values.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Data.FilterBehavior">
+            <summary>
+            Specifies the Filter Behaviour for the filter predicates.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Data.FilterBehavior.StronglyTyped">
+            <summary>
+            Parses only StronglyTyped values.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Data.FilterBehavior.StringTyped">
+            <summary>
+            Parses all values by converting them as string.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Data.ColumnFilter">
+            <summary>
+            Specifies the Filter Behaviour for the filter predicates.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Data.ColumnFilter.Value">
+            <summary>
+            Parses only StronglyTyped values.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Data.ColumnFilter.DisplayText">
+            <summary>
+            Parses all values by converting them as string.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Data.SortColumn">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.Data.ClassFactory">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.Data.DynamicProperty">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.Data.GroupContext">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.Data.NullableHelperInternal">
+            <summary>
+            A framework independent utility class for the new Nullable type in .NET Framework 2.0
+            </summary>
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.Data.NullableHelperInternal.IsComplexType(System.ComponentModel.PropertyDescriptor)">
+            <summary>
+            Indicates whether the specified PropertyDescriptor has nested properties.
+            </summary>
+            <param name="pd">The PropertyDescriptor to be checked.</param>
+            <returns>True if nested properties are found; False otherwise.</returns>
+        </member>
+        <member name="M:Syncfusion.Data.NullableHelperInternal.IsComplexType(System.Type)">
+            <summary>
+            Indicates whether the specified Type has nested properties.
+            </summary>
+            <param name="t">The Type to be checked.</param>
+            <returns>True if nested properties are found; False otherwise.</returns>
+        </member>
+        <member name="M:Syncfusion.Data.NullableHelperInternal.ChangeType(System.Object,System.Type)">
+            <summary>
+            Use this method instead of Convert.ChangeType. Makes Convert.ChangeType work with Nullable types.
+            </summary>
+            <param name="value"></param>
+            <param name="type"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Data.NullableHelperInternal.ChangeType(System.Object,System.Type,System.IFormatProvider)">
+            <summary>
+            Use this method instead of Convert.ChangeType. Makes Convert.ChangeType work with Nullable types.
+            </summary>
+            <param name="value"></param>
+            <param name="type"></param>
+            <param name="provider"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Data.NullableHelperInternal.FixDbNUllasNull(System.Object,System.Type)">
+            <summary>
+            Returns null if value is DBNull and specified type is a Nullable type. Otherwise the value is returned unchanged.
+            </summary>
+            <param name="value"></param>
+            <param name="type"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Data.NullableHelperInternal.GetUnderlyingType(System.Type)">
+            <summary>
+            Returns the underlying type of a Nullable type. For .NET 1.0 and 1.1 this method will always return null.
+            </summary>
+            <param name="type"></param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Data.NullableHelperInternal.TypeConverterHelper">
+            <exclude/>
+        </member>
+        <member name="T:Syncfusion.Data.ValueConvert">
+            <summary>
+            <see cref="T:Syncfusion.Data.ValueConvert"/> provides conversion routines for values
+            to convert them to another type and routines for formatting values.
+            </summary>
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.Data.ValueConvert.ChangeType(System.Object,System.Type,System.IFormatProvider)">
+            <overload>
+            Converts value from one type to another using an optional <see cref="T:System.IFormatProvider"/>.
+            </overload>
+            <summary>
+            Converts value from one type to another using an optional <see cref="T:System.IFormatProvider"/>.
+            </summary>
+            <param name="value">The original value.</param>
+            <param name="type">The target type.</param>
+            <param name="provider">A <see cref="T:System.IFormatProvider"/> used to format or parse the value.</param>
+            <returns>The new value in the target type.</returns>
+        </member>
+        <member name="M:Syncfusion.Data.ValueConvert.ChangeType(System.Object,System.Type,System.IFormatProvider,System.Boolean)">
+            <summary>
+            Converts value from one type to another using an optional <see cref="T:System.IFormatProvider"/>.
+            </summary>
+            <param name="value">The original value.</param>
+            <param name="type">The target type.</param>
+            <param name="provider">A <see cref="T:System.IFormatProvider"/> used to format or parse the value.</param>
+            <param name="returnDbNUllIfNotValid">Indicates whether exceptions should be avoided or catched and return value should be DBNull if
+            it cannot be converted to the target type.</param>
+            <returns>The new value in the target type.</returns>
+        </member>
+        <member name="M:Syncfusion.Data.ValueConvert.ChangeType(System.Object,System.Type,System.IFormatProvider,System.String,System.Boolean)">
+            <summary>
+            Converts value from one type to another using an optional <see cref="T:System.IFormatProvider"/>.
+            </summary>
+            <param name="value">The original value.</param>
+            <param name="type">The target type.</param>
+            <param name="provider">A <see cref="T:System.IFormatProvider"/> used to format or parse the value.</param>
+            <param name="format">Format string.</param>
+            <param name="returnDbNUllIfNotValid">Indicates whether exceptions should be avoided or catched and return value should be DBNull if
+            it cannot be converted to the target type.</param>
+            <returns>The new value in the target type.</returns>
+        </member>
+        <member name="M:Syncfusion.Data.ValueConvert.Parse(System.String,System.Type,System.IFormatProvider)">
+            <summary>
+            Overloaded. Parses the given text using the resultTypes "Parse" method or using a type converter.
+            </summary>
+            <param name="s">The text to parse.</param>
+            <param name="resultType">The requested result type.</param>
+            <param name="provider">A <see cref="T:System.IFormatProvider"/> used to format or parse the value. Can be NULL.</param>
+            <returns>The new value in the target type.</returns>
+        </member>
+        <member name="M:Syncfusion.Data.ValueConvert.Parse(System.String,System.Type,System.IFormatProvider,System.String)">
+            <summary>
+            Parses the given text using the resultTypes "Parse" method or using a type converter.
+            </summary>
+            <param name="s">The text to parse.</param>
+            <param name="resultType">The requested result type.</param>
+            <param name="provider">A <see cref="T:System.IFormatProvider"/> used to format or parse the value. Can be NULL.</param>
+            <param name="format">A format string used in a <see cref="M:System.Object.ToString"/> call. Right now
+            format is only interpreted to enable roundtripping for formatted dates.
+            </param>
+            <returns>The new value in the target type.</returns>
+        </member>
+        <member name="M:Syncfusion.Data.ValueConvert.Parse(System.String,System.Type,System.IFormatProvider,System.String,System.Boolean)">
+            <summary>
+            Parse the given text using the resultTypes "Parse" method or using a type converter.
+            </summary>
+            <param name="s">The text to parse.</param>
+            <param name="resultType">The requested result type.</param>
+            <param name="provider">A <see cref="T:System.IFormatProvider"/> used to format or parse the value. Can be NULL.</param>
+            <param name="format">A format string used in a <see cref="M:System.Object.ToString"/> call. Right now
+            format is only interpreted to enable roundtripping for formatted dates.
+            </param>
+            <param name="returnDbNUllIfNotValid">Indicates whether DbNull should be returned if value cannot be parsed. Otherwise an exception is thrown.</param>
+            <returns>The new value in the target type.</returns>
+        </member>
+        <member name="M:Syncfusion.Data.ValueConvert.Parse(System.String,System.Type,System.IFormatProvider,System.String[],System.Boolean)">
+            <summary>
+            Parse the given text using the resultTypes "Parse" method or using a type converter.
+            </summary>
+            <param name="s">The text to parse.</param>
+            <param name="resultType">The requested result type.</param>
+            <param name="provider">A <see cref="T:System.IFormatProvider"/> used to format or parse the value. Can be NULL.</param>
+            <param name="formats">A string array holding permissible formats used in a <see cref="M:System.Object.ToString"/> call. Right now
+            formats is only interpreted to enable roundtripping for formatted dates.
+            </param>
+            <param name="returnDbNUllIfNotValid">Indicates whether DbNull should be returned if value cannot be parsed. Otherwise an exception is thrown.</param>
+            <returns>The new value in the target type.</returns>
+        </member>
+        <member name="M:Syncfusion.Data.ValueConvert.FormatValue(System.Object,System.Type,System.String,System.Globalization.CultureInfo,System.Globalization.NumberFormatInfo)">
+            <summary>
+            Generates display text using the specified format, culture info and number format.
+            </summary>
+            <param name="value">The value to format.</param>
+            <param name="valueType">The value type on which formatting is based. The original value will first be converted to this type.</param>
+            <param name="format">The format like in ToString(string format).</param>
+            <param name="ci">The <see cref="T:System.Globalization.CultureInfo"/> for formatting the value.</param>
+            <param name="nfi">The <see cref="T:System.Globalization.NumberFormatInfo"/> for formatting the value.</param>
+            <returns>The string with the formatted text for the value.</returns>
+        </member>
+        <member name="P:Syncfusion.Data.ValueConvert.AllowFormatValueTrimEnd">
+            <summary>
+            Indicates whether <see cref="M:Syncfusion.Data.ValueConvert.FormatValue(System.Object,System.Type,System.String,System.Globalization.CultureInfo,System.Globalization.NumberFormatInfo)"/> should trim whitespace characters from
+            the end of the formatted text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Data.ValueConvert.GetDefaultValue(System.Type)">
+            <summary>
+            Returns a representative value for any given type. 
+            </summary>
+            <param name="type">The <see cref="T:System.Type"/>.</param>
+            <returns>A value with the specified type.</returns>
+        </member>
+        <member name="M:Syncfusion.Data.ValueConvert.ParseValueWithTypeInformation(System.String,System.Object@)">
+            <summary>
+            Overloaded. Parses the given string including type information. String can be in format %lt;type&gt; 'value'
+            </summary>
+            <param name="valueAsString"></param>
+            <param name="retVal"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Data.ValueConvert.ParseValueWithTypeInformation(System.String,System.Object@,System.Boolean)">
+            <summary>
+            Parses the given string including type information. String can be in format %lt;type&gt; 'value'
+            </summary>
+            <param name="valueAsString"></param>
+            <param name="retVal"></param>
+            <param name="allowConvertFromBase64">Indicates whether TypeConverter should be checked whether the type to be
+            parsed supports conversion to/from byte array (e.g. an Image)</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Data.ValueConvert.TryConvertFromBase64String(System.Type,System.String,System.Object@)">
+            <summary>
+            Indicates whether the TypeConverter associated with the type supports conversion to/from a byte array (e.g. an Image). 
+            If that is the case the string is converted to a byte array from a base64 string.
+            </summary>
+            <param name="type"></param>
+            <param name="valueAsString"></param>
+            <param name="retVal"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Data.ValueConvert.FormatValueWithTypeInformation(System.Object)">
+            <summary>
+            Overloaded. Formats the given value as string including type information. String will be in format %lt;type&gt; 'value'
+            </summary>
+            <param name="value"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Data.ValueConvert.FormatValueWithTypeInformation(System.Object,System.Boolean)">
+            <summary>
+            Formats the given value as string including type information. String will be in format %lt;type&gt; 'value'
+            </summary>
+            <param name="value"></param>
+            <param name="allowConvertToBase64">Indicates whether TypeConverter should be checked whether the type to be
+            parsed supports conversion to/from byte array (e.g. an Image)</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Data.ValueConvert.TryConvertToBase64String(System.Object)">
+            <summary>
+            Indicates whether the TypeConverter associated with the type supports conversion to/from a byte array (e.g. an Image). 
+            If that is the case the string is converted to a base64 string from a byte array.
+            </summary>
+            <param name="value"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Data.ValueConvert.GetTypeName(System.Type)">
+            <summary>
+            Returns the type name. If type is not in mscorlib, the assembly name is appended.
+            </summary>
+            <param name="type"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Data.ValueConvert.GetType(System.String)">
+            <summary>
+            Returns the type from the specified name. If an assembly name is appended the list of currently loaded
+            assemblies in the current AppDomain are checked.
+            </summary>
+            <param name="typeName"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Data.ValueConvert.IsEmpty(System.String)">
+            <summary>
+            Indicates whether string is null or empty.
+            </summary>
+            <param name="str"></param>
+            <returns></returns>
+        </member>
+    </members>
+</doc>
