@@ -1,0 +1,57 @@
+<Project>
+  <ItemGroup>
+
+    <PackageReference Include="Syncfusion.Compression.Base" Version="*">
+    </PackageReference>
+    <PackageReference Include="Syncfusion.GridCommon.WPF" Version="*">
+    </PackageReference>
+    <PackageReference Include="Syncfusion.Pdf.Base" Version="*">
+    </PackageReference>
+    <PackageReference Include="Syncfusion.SfDiagram.WPF" Version="*">
+    </PackageReference>
+    <PackageReference Include="Syncfusion.SfDiagramRibbon.WPF" Version="*">
+    </PackageReference>
+    <PackageReference Include="Syncfusion.SfTreeView.WPF" Version="*">
+    </PackageReference>
+    <PackageReference Include="Syncfusion.Themes.MaterialDark.WPF" Version="*">
+    </PackageReference>
+    <PackageReference Include="Syncfusion.Themes.MaterialDarkBlue.WPF" Version="*">
+    </PackageReference>
+    <PackageReference Include="Syncfusion.Themes.MaterialLight.WPF" Version="*">
+    </PackageReference>
+    <PackageReference Include="Syncfusion.Themes.MaterialLightBlue.WPF" Version="*">
+    </PackageReference>
+    <PackageReference Include="Syncfusion.Themes.Office2019Black.WPF" Version="*">
+    </PackageReference>
+    <PackageReference Include="Syncfusion.Themes.Office2019Colorful.WPF" Version="*">
+    </PackageReference>
+    <PackageReference Include="Syncfusion.Themes.Office2019White.WPF" Version="*">
+    </PackageReference>
+    <PackageReference Include="Syncfusion.Themes.Office2019DarkGray.WPF" Version="*">
+    </PackageReference>
+    <PackageReference Include="Syncfusion.Themes.Office2019HighContrast.WPF" Version="*">
+    </PackageReference>
+    <PackageReference Include="Syncfusion.Tools.WPF" Version="*">
+    </PackageReference>
+    <PackageReference Include="Syncfusion.SfInput.WPF" Version="*">
+    </PackageReference>
+    <PackageReference Include="Syncfusion.SfNavigationDrawer.WPF" Version="*">
+    </PackageReference>
+    <PackageReference Include="Syncfusion.Themes.FluentDark.WPF" Version="*">
+    </PackageReference>
+    <PackageReference Include="Syncfusion.Themes.FluentLight.WPF" Version="*">
+    </PackageReference>
+    <PackageReference Include="Syncfusion.Themes.Material3Light.WPF" Version="*">
+    </PackageReference>
+    <PackageReference Include="Syncfusion.Themes.Material3Dark.WPF" Version="*">
+    </PackageReference>
+    <PackageReference Include="Syncfusion.Themes.Office2019HighContrastWhite.WPF" Version="*">
+    </PackageReference>
+    <PackageReference Include="Syncfusion.Themes.SystemTheme.WPF" Version="*">
+    </PackageReference>
+    <PackageReference Include="Syncfusion.Themes.Windows11Dark.WPF" Version="*">
+    </PackageReference>
+    <PackageReference Include="Syncfusion.Themes.Windows11Light.WPF" Version="*">
+    </PackageReference>
+  </ItemGroup>
+</Project>
