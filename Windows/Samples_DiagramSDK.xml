@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Products>
+  <ShowcaseSample Name="Diagram Builder" SourcePath="showcase\Diagram Builder\CS" RowSpan="1" ImagePath="showcase\DiagramBuilder.png" IsNETCoreSupported="True"/>
+  <!--Region DataVisualization UI Components-->
+  <Product Name="Diagram" Category="Diagram" EnableSecondLevel="True">
+<Sample Name="Nodes" Category="Getting Started" SourcePath="diagram\Getting Started\Nodes" ImagePath="diagram\Images\Nodes.png" IsNETCoreSupported="True"/>
+<Sample Name="Connectors" Category="Getting Started" SourcePath="diagram\Getting Started\Connectors" ImagePath="diagram\Images\Connectors.png" IsNETCoreSupported="True"/>
+<Sample Name="Controls Galore" Category="Getting Started" SourcePath="diagram\Getting Started\Contols Galore" ImagePath="diagram\Images\Controls Galore.png" IsNETCoreSupported="True"/>
+<Sample Name="Labels" Category="Getting Started" SourcePath="diagram\Getting Started\Labels" ImagePath="diagram\Images\Labels.png" IsNETCoreSupported="True"/>
+<Sample Name="Ports" Category="Getting Started" SourcePath="diagram\Getting Started\Ports" ImagePath="diagram\Images\Ports.png" IsNETCoreSupported="True"/>
+<Sample Name="Layers" Category="Getting Started" SourcePath="diagram\Getting Started\Layers" ImagePath="diagram\Images\Layers.png" IsNETCoreSupported="True"/>
+<Sample Name="Gridlines" Category="Getting Started" SourcePath="diagram\Getting Started\Grid" ImagePath="diagram\Images\Grid.png" IsNETCoreSupported="True"/>
+<Sample Name="Overview" Category="Getting Started" SourcePath="diagram\Getting Started\Overview" ImagePath="diagram\Images\Overview.png" IsNETCoreSupported="True"/>
+<Sample Name="Multiple Views" Category="Getting Started" SourcePath="diagram\Getting Started\Multiple Views" ImagePath="diagram\Images\Multiple Views.png" IsNETCoreSupported="True"/>
+<Sample Name="Line Routing and Bridging" Category="Getting Started" SourcePath="diagram\Getting Started\Line Routing and Bridging" ImagePath="diagram\Images\Line Routing and Bridging.png" IsNETCoreSupported="True"/>
+<Sample Name="Dynamic Properties" Category="Getting Started" SourcePath="diagram\Getting Started\Dynamic Properties" ImagePath="diagram\Images\DynamicProperties.png" IsNETCoreSupported="True"/>
+<Sample Name="Custom Symbol" Category="Getting Started" SourcePath="diagram\Getting Started\Custom Symbol" ImagePath="diagram\Images\Custom Symbol.png" IsNETCoreSupported="True"/>
+<Sample Name="Custom Selection Handle" Category="Getting Started" SourcePath="diagram\Getting Started\Custom Selection Handle" ImagePath="diagram\Images\Custom Selection Handle.png" IsNETCoreSupported="True"/>
+<Sample Name="Custom Command" Category="Getting Started" SourcePath="diagram\Getting Started\Custom Command" ImagePath="diagram\Images\Custom Command.png" IsNETCoreSupported="True"/>
+<Sample Name="Grouping and Ordering" Category="Getting Started" SourcePath="diagram\Getting Started\Grouping and Ordering" ImagePath="diagram\Images\Grouping and Ordering.png" IsNETCoreSupported="True"/>
+<Sample Name="Zooming and Panning" Category="Getting Started" SourcePath="diagram\Getting Started\Zooming and Panning" ImagePath="diagram\Images\Zooming and Panning.png" IsNETCoreSupported="True"/>
+<Sample Name="Scripting" Category="Getting Started" SourcePath="diagram\Getting Started\Scripting" ImagePath="diagram\Images\Scripting.png"/>
+<Sample Name="Expander" Category="Getting Started" SourcePath="diagram\Getting Started\Expander" ImagePath="diagram\Images\Expander.png" IsNETCoreSupported="True"/>
+<Sample Name="Simple Drill Down" Category="Getting Started" SourcePath="diagram\Getting Started\Simple Drill Down" ImagePath="diagram\Images\Simple Drill Down.png" IsNETCoreSupported="True"/>
+<Sample Name="Diagram Events" Category="Getting Started" SourcePath="diagram\Getting Started\Diagram Events" ImagePath="diagram\Images\Diagram Events.png" IsNETCoreSupported="True"/>
+<Sample Name="Model Events" Category="Getting Started" SourcePath="diagram\Getting Started\ModelEvents" ImagePath="diagram\Images\Model Events.png" IsNETCoreSupported="True"/>
+<Sample Name="Save to Database" Category="Getting Started" SourcePath="diagram\Getting Started\Save to Database" ImagePath="diagram\Images\Save to Database.png"/>
+<Sample Name="Serialization" Category="Getting Started" SourcePath="diagram\Getting Started\Serialization" ImagePath="diagram\Images\Serialization.png" IsNETCoreSupported="True"/>
+<Sample Name="Localizing" Category="Getting Started" SourcePath="diagram\Getting Started\Localizing Demo" ImagePath="diagram\Images\Localizing Demo.png" />
+<Sample Name="Commands" Category="Getting Started" SourcePath="diagram\Getting Started\Commands" ImagePath="diagram\Images\Commands.png" IsNETCoreSupported="True"/>
+<Sample Name="Export Image" Category="Getting Started" SourcePath="diagram\Getting Started\Export Image" ImagePath="diagram\Images\Export Image.png" IsNETCoreSupported="True"/>
+<Sample Name="Palette Groupbar" Category="Getting Started" SourcePath="diagram\Getting Started\PaletteGroupbar" ImagePath="diagram\Images\PaletteGroupbar.png" IsNETCoreSupported="True"/>
+<Sample Name="Print" Category="Getting Started" SourcePath="diagram\Getting Started\Print Demo" ImagePath="diagram\Images\Print Demo.png" IsNETCoreSupported="True"/>
+<Sample Name="Flow Diagram" Category="Use Case Diagrams" SourcePath="diagram\Use Case Diagrams\Flow Diagram" ImagePath="diagram\Images\Flow Diagram.png" IsNETCoreSupported="True"/>
+<Sample Name="Swim lane Diagram" Category="Use Case Diagrams" SourcePath="diagram\Use Case Diagrams\Swim lane Diagram" ImagePath="diagram\Images\Swim lane Diagram.png" IsNETCoreSupported="True"/>
+<Sample Name="Fishbone Diagram" Category="Use Case Diagrams" SourcePath="diagram\Use Case Diagrams\Fishbone Diagram" ImagePath="diagram\Images\Fishbone Diagram.png" IsNETCoreSupported="True"/>
+<Sample Name="Network Diagram" Category="Use Case Diagrams" SourcePath="diagram\Use Case Diagrams\Network Diagram" ImagePath="diagram\Images\Network Diagram.png" IsNETCoreSupported="True"/>
+<Sample Name="Circuit Diagram" Category="Use Case Diagrams" SourcePath="diagram\Use Case Diagrams\Circuit Diagram" ImagePath="diagram\Images\Circuit Diagram.png" IsNETCoreSupported="True"/>
+<Sample Name="Floor Plan Diagram" Category="Use Case Diagrams" SourcePath="diagram\Use Case Diagrams\Floor Plan Diagram" ImagePath="diagram\Images\Floor Plan Diagram.png" IsNETCoreSupported="True"/>
+<Sample Name="Database Diagram" Category="Use Case Diagrams" SourcePath="diagram\Use Case Diagrams\Database Diagram" ImagePath="diagram\Images\Database Diagram.png" IsNETCoreSupported="True"/>
+<Sample Name="Class Diagram" Category="Use Case Diagrams" SourcePath="diagram\Use Case Diagrams\Class Diagram" ImagePath="diagram\Images\Class Diagram.png"/>
+<Sample Name="Sequence Diagram" Category="Use Case Diagrams" SourcePath="diagram\Use Case Diagrams\Sequence Diagram" ImagePath="diagram\Images\Sequence Diagram.png" IsNETCoreSupported="True"/>
+<Sample Name="Seat Reservation" Category="Use Case Diagrams" SourcePath="diagram\Use Case Diagrams\Seat Reservation" ImagePath="diagram\Images\Seat Reservation.png" IsNETCoreSupported="True"/>
+<Sample Name="Directed Tree Layout" Category="Layout Algorithm" SourcePath="diagram\Layout Algorithm\Directed Tree Layout" ImagePath="diagram\Images\Directed Tree Layout.png" IsNETCoreSupported="True"/>
+<Sample Name="Hierarchical Layout" Category="Layout Algorithm" SourcePath="diagram\Layout Algorithm\Hierarchical Layout" ImagePath="diagram\Images\Hierarchical Layout.png" IsNETCoreSupported="True"/>
+<Sample Name="Org Chart Layout" Category="Layout Algorithm" SourcePath="diagram\Layout Algorithm\Org Chart Layout" ImagePath="diagram\Images\Org Chart Layout.png" IsNETCoreSupported="True"/>
+<Sample Name="Radial Tree Layout" Category="Layout Algorithm" SourcePath="diagram\Layout Algorithm\Radial Tree Layout" ImagePath="diagram\Images\Radial Tree Layout.png" IsNETCoreSupported="True"/>
+<Sample Name="Symmetric Layout" Category="Layout Algorithm" SourcePath="diagram\Layout Algorithm\Symmetric Layout" ImagePath="diagram\Images\Symmetric Layout.png" IsNETCoreSupported="True"/>
+<Sample Name="Table Layout" Category="Layout Algorithm" SourcePath="diagram\Layout Algorithm\Table Layout" ImagePath="diagram\Images\Table Layout.png" IsNETCoreSupported="True"/>
+<Sample Name="Sub Graph Layout" Category="Layout Algorithm" SourcePath="diagram\Layout Algorithm\Sub Graph Layout" ImagePath="diagram\Images\Sub Graph Layout.png" IsNETCoreSupported="True"/>
+<Sample Name="Force Directed Tree Layout" Category="Layout Algorithm" SourcePath="diagram\Layout Algorithm\Force Directed layout" ImagePath="diagram\Images\Force Directed Tree Layout.png" IsNETCoreSupported="True"/>
+<Sample Name="XML Binding" Category="Data Binding" SourcePath="diagram\Data Binding\XML Binding" ImagePath="diagram\Images\XML Binding.png" IsNETCoreSupported="True"/>
+<Sample Name="Database Binding" Category="Data Binding" SourcePath="diagram\Data Binding\Database Binding" ImagePath="diagram\Images\Database Binding.png" IsNETCoreSupported="True"/>
+<Sample Name="Data Binding" Category="Data Binding" SourcePath="diagram\Data Binding\Diagram Data Binding" ImagePath="diagram\Images\Diagram Data Binding.png" IsNETCoreSupported="True"/>
+<Sample Name="Business Object Binding" Category="Data Binding" SourcePath="diagram\Data Binding\Business Object Binding" ImagePath="diagram\Images\Business Object Binding.png" IsNETCoreSupported="True"/>
+<Sample Name="Datasource Binding" Category="Data Binding" SourcePath="diagram\Data Binding\Datasource Binding" ImagePath="diagram\Images\Datasource Binding.png" IsNETCoreSupported="True"/>
+<Sample Name="Map Diagram" Category="Static Diagrams" SourcePath="diagram\Static Diagrams\Map Diagram" ImagePath="diagram\Images\Map Diagram.png" IsNETCoreSupported="True"/>
+<Sample Name="Clock" Category="Static Diagrams" SourcePath="diagram\Static Diagrams\Clock" ImagePath="diagram\Images\Clock.png" IsNETCoreSupported="True"/>
+<Sample Name="Venn Diagram" Category="Static Diagrams" SourcePath="diagram\Static Diagrams\Venn Diagram" ImagePath="diagram\Images\Venn Diagram.png" IsNETCoreSupported="True"/>
+<Sample Name="State Diagram" Category="Static Diagrams" SourcePath="diagram\Static Diagrams\State Diagram" ImagePath="diagram\Images\State Diagram.png" IsNETCoreSupported="True"/>
+</Product>
+
+ <!--End of Region Copilot UI & Smart components--> 
+
+
+</Products>
